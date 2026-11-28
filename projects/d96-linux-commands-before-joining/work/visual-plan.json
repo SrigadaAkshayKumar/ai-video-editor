@@ -1,0 +1,992 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.55,
+   "type": "title_slide",
+   "text": "Linux before Day One",
+   "eyebrow": "Crack IT · Day 96",
+   "style_hint": "5 habits every fresher needs"
+  },
+  {
+   "start": 5.2,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Blank terminal, day one",
+   "side": "left"
+  },
+  {
+   "start": 13.9,
+   "duration": 5.9,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Five Linux habits",
+   "current_step": 4,
+   "items": [
+    {
+     "label": "Where am I"
+    },
+    {
+     "label": "grep"
+    },
+    {
+     "label": "tail"
+    },
+    {
+     "label": "less"
+    },
+    {
+     "label": "rm (careful)"
+    }
+   ]
+  },
+  {
+   "start": 20.3,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "One command, whole folder",
+   "side": "left"
+  },
+  {
+   "start": 24.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Know where you are",
+   "eyebrow": "Habit 1",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 28.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Folders you can't see",
+   "side": "left"
+  },
+  {
+   "start": 31.3,
+   "duration": 11.7,
+   "type": "flow_diagram",
+   "text": "Three commands",
+   "items": [
+    {
+     "label": "pwd",
+     "sublabel": "where I stand"
+    },
+    {
+     "label": "ls",
+     "sublabel": "what is here"
+    },
+    {
+     "label": "cd",
+     "sublabel": "move on"
+    }
+   ]
+  },
+  {
+   "start": 47,
+   "duration": 3.9,
+   "type": "number_roll",
+   "value": 2,
+   "suffix": " s",
+   "text": "to check pwd + ls"
+  },
+  {
+   "start": 52,
+   "duration": 4,
+   "type": "side_note",
+   "text": "pwd, then ls, every time",
+   "side": "left"
+  },
+  {
+   "start": 56.6,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Wrong folder = accident",
+   "side": "right"
+  },
+  {
+   "start": 59.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Learn grep",
+   "eyebrow": "Habit 2",
+   "numeral": "02",
+   "section": 1
+  },
+  {
+   "start": 63.3,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "grep = search inside files",
+   "side": "left"
+  },
+  {
+   "start": 67,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Order 456 failed?",
+   "side": "right"
+  },
+  {
+   "start": 73.6,
+   "duration": 2.9,
+   "type": "flow_diagram",
+   "text": "grep recipe",
+   "items": [
+    {
+     "label": "grep",
+     "sublabel": ""
+    },
+    {
+     "label": "word",
+     "sublabel": ""
+    },
+    {
+     "label": "file",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 77,
+   "duration": 13,
+   "type": "checklist",
+   "text": "grep, three parts",
+   "items": [
+    {
+     "label": "grep word file",
+     "state": "yes"
+    },
+    {
+     "label": "-i ignores capitals",
+     "state": "yes"
+    },
+    {
+     "label": "-n shows line numbers",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 91.2,
+   "duration": 5.8,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "grep error",
+    "text": "misses Error"
+   },
+   "right": {
+    "label": "grep -i error",
+    "text": "finds both"
+   }
+  },
+  {
+   "start": 97.3,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Add -i by habit",
+   "side": "left"
+  },
+  {
+   "start": 100.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Watch logs live",
+   "eyebrow": "Habit 3",
+   "numeral": "03",
+   "section": 2
+  },
+  {
+   "start": 103.6,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Log = the app's diary",
+   "side": "left"
+  },
+  {
+   "start": 107.2,
+   "duration": 8.2,
+   "type": "flow_diagram",
+   "text": "tail -f",
+   "items": [
+    {
+     "label": "App",
+     "sublabel": "runs"
+    },
+    {
+     "label": "Log file",
+     "sublabel": "gets lines"
+    },
+    {
+     "label": "tail -f",
+     "sublabel": "follows"
+    },
+    {
+     "label": "You",
+     "sublabel": "see the error"
+    }
+   ]
+  },
+  {
+   "start": 119,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Error appears live",
+   "side": "right"
+  },
+  {
+   "start": 122.9,
+   "duration": 3.5,
+   "type": "big_statement",
+   "text": "Ctrl + C = stop",
+   "eyebrow": "stop"
+  },
+  {
+   "start": 127,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "grep + tail",
+   "side": "left"
+  },
+  {
+   "start": 131.2,
+   "duration": 4,
+   "type": "quote_pull",
+   "text": "Line 212 shows a timeout at 10:42",
+   "eyebrow": "A good update"
+  },
+  {
+   "start": 135.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read, don't change",
+   "eyebrow": "Habit 4",
+   "numeral": "04",
+   "section": 3
+  },
+  {
+   "start": 139,
+   "duration": 12,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "cat",
+    "text": "short files"
+   },
+   "right": {
+    "label": "less",
+    "text": "arrows, /word, q"
+   }
+  },
+  {
+   "start": 151.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Editor = one wrong key",
+   "side": "right"
+  },
+  {
+   "start": 156.8,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Shared server config",
+   "side": "left"
+  },
+  {
+   "start": 160.8,
+   "duration": 3.8,
+   "type": "big_statement",
+   "text": "Less cannot change anything",
+   "eyebrow": "cannot"
+  },
+  {
+   "start": 165,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The rm trap",
+   "eyebrow": "Habit 5",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 168.4,
+   "duration": 4.2,
+   "type": "big_statement",
+   "text": "No recycle bin",
+   "eyebrow": "No"
+  },
+  {
+   "start": 173,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Usually gone",
+   "side": "right"
+  },
+  {
+   "start": 175.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "rm -rf asks nothing",
+   "side": "left"
+  },
+  {
+   "start": 180.4,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Wrong folder, or a stray space",
+   "side": "right"
+  },
+  {
+   "start": 189,
+   "duration": 12.2,
+   "type": "checklist",
+   "text": "Three rules",
+   "items": [
+    {
+     "label": "pwd and ls first",
+     "state": "yes"
+    },
+    {
+     "label": "No rm -rf on shared servers",
+     "state": "yes"
+    },
+    {
+     "label": "Move to backup instead",
+     "state": "yes"
+    },
+    {
+     "label": "Tell your lead at once",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 202,
+   "duration": 4.6,
+   "type": "keyword_chip",
+   "text": "Early = recoverable",
+   "side": "right"
+  },
+  {
+   "start": 207.2,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Backups need early notice",
+   "side": "left"
+  },
+  {
+   "start": 210.6,
+   "duration": 6.1,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Sum up",
+   "current_step": 4,
+   "items": [
+    {
+     "label": "pwd, ls, cd"
+    },
+    {
+     "label": "grep"
+    },
+    {
+     "label": "tail"
+    },
+    {
+     "label": "less"
+    },
+    {
+     "label": "rm, with respect"
+    }
+   ]
+  },
+  {
+   "start": 217.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "No server needed",
+   "side": "left"
+  },
+  {
+   "start": 221,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Free Linux on your laptop",
+   "side": "right"
+  },
+  {
+   "start": 226.6,
+   "duration": 7.4,
+   "type": "stat_trio",
+   "text": "Your practice plan",
+   "items": [
+    {
+     "label": "minutes a day",
+     "sublabel": "",
+     "value": 20
+    },
+    {
+     "label": "days",
+     "sublabel": "",
+     "value": 7
+    },
+    {
+     "label": "habits",
+     "sublabel": "",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "start": 234.5,
+   "duration": 4.5,
+   "type": "quote_pull",
+   "text": "Which habit was new? 1 to 5",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 239.3,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 9.2,
+   "index": 0
+  },
+  {
+   "start": 9.2,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 5,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 13.8,
+   "index": 1
+  },
+  {
+   "start": 13.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 HABITS",
+    "label": "first month on a server"
+   },
+   "end": 19.95,
+   "index": 2
+  },
+  {
+   "start": 19.95,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "RM",
+    "label": "one command, whole folder"
+   },
+   "end": 24.4,
+   "index": 3
+  },
+  {
+   "start": 24.4,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 28,
+   "index": 4
+  },
+  {
+   "start": 28,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 31.2,
+   "index": 5
+  },
+  {
+   "start": 31.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "pwd",
+    "label": "where am I?"
+   },
+   "end": 37.3,
+   "index": 6
+  },
+  {
+   "start": 37.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ls",
+    "label": "what is here"
+   },
+   "end": 40.9,
+   "index": 7
+  },
+  {
+   "start": 40.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "cd",
+    "label": "move on"
+   },
+   "end": 43.4,
+   "index": 8
+  },
+  {
+   "start": 43.4,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 46.8,
+   "index": 9
+  },
+  {
+   "start": 46.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 51,
+   "index": 10
+  },
+  {
+   "start": 51,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 56.3,
+   "index": 11
+  },
+  {
+   "start": 56.3,
+   "kind": "broll",
+   "src": "assets/broll/worried.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 59.4,
+   "index": 12
+  },
+  {
+   "start": 59.4,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 5,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 63,
+   "index": 13
+  },
+  {
+   "start": 63,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 65.85,
+   "index": 14
+  },
+  {
+   "start": 65.85,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "#456",
+    "label": "which request failed?"
+   },
+   "end": 70.9,
+   "index": 15
+  },
+  {
+   "start": 70.9,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 76.6,
+   "index": 16
+  },
+  {
+   "start": 76.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "-i",
+    "label": "ignore capitals"
+   },
+   "end": 84,
+   "index": 17
+  },
+  {
+   "start": 84,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "-n",
+    "label": "line numbers"
+   },
+   "end": 90.4,
+   "index": 18
+  },
+  {
+   "start": 90.4,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 97,
+   "index": 19
+  },
+  {
+   "start": 97,
+   "kind": "broll",
+   "src": "assets/broll/typing2.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 100.1,
+   "index": 20
+  },
+  {
+   "start": 100.1,
+   "kind": "broll",
+   "src": "assets/broll/cables.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 103.3,
+   "index": 21
+  },
+  {
+   "start": 103.3,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 10,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 106.8,
+   "index": 22
+  },
+  {
+   "start": 106.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "tail -f",
+    "label": "watch it live"
+   },
+   "end": 115.8,
+   "index": 23
+  },
+  {
+   "start": 115.8,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 30,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 122.7,
+   "index": 24
+  },
+  {
+   "start": 122.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "Ctrl + C",
+    "label": "stop watching"
+   },
+   "end": 126.7,
+   "index": 25
+  },
+  {
+   "start": 126.7,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 131.1,
+   "index": 26
+  },
+  {
+   "start": 131.1,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 135.5,
+   "index": 27
+  },
+  {
+   "start": 135.5,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 138.6,
+   "index": 28
+  },
+  {
+   "start": 138.6,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 4,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 144.5,
+   "index": 29
+  },
+  {
+   "start": 144.5,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 151.3,
+   "index": 30
+  },
+  {
+   "start": 151.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "EDITOR",
+    "label": "one wrong key"
+   },
+   "end": 156.5,
+   "index": 31
+  },
+  {
+   "start": 156.5,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 9,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 160.7,
+   "index": 32
+  },
+  {
+   "start": 160.7,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 165,
+   "index": 33
+  },
+  {
+   "start": 165,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "rm",
+    "label": "habit five"
+   },
+   "end": 168.2,
+   "index": 34
+  },
+  {
+   "start": 168.2,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "NO BIN",
+    "label": "no recycle bin"
+   },
+   "end": 172.7,
+   "index": 35
+  },
+  {
+   "start": 172.7,
+   "kind": "broll",
+   "src": "assets/broll/worried.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "fade",
+   "end": 175.6,
+   "index": 36
+  },
+  {
+   "start": 175.6,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "-r  -f",
+    "label": "no questions asked"
+   },
+   "end": 179.1,
+   "index": 37
+  },
+  {
+   "start": 179.1,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 188.5,
+   "index": 38
+  },
+  {
+   "start": 188.5,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 20,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 195,
+   "index": 39
+  },
+  {
+   "start": 195,
+   "kind": "broll",
+   "src": "assets/broll/worried.mp4",
+   "media_start": 14,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "fade",
+   "end": 201.5,
+   "index": 40
+  },
+  {
+   "start": 201.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TELL YOUR LEAD",
+    "label": "early = recoverable"
+   },
+   "end": 207,
+   "index": 41
+  },
+  {
+   "start": 207,
+   "kind": "broll",
+   "src": "assets/broll/home.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 210.4,
+   "index": 42
+  },
+  {
+   "start": 210.4,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 216.9,
+   "index": 43
+  },
+  {
+   "start": 216.9,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 220.4,
+   "index": 44
+  },
+  {
+   "start": 220.4,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 226.46,
+   "index": 45
+  },
+  {
+   "start": 226.46,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 231.4,
+   "index": 46
+  },
+  {
+   "start": 231.4,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 234.4,
+   "index": 47
+  },
+  {
+   "start": 234.4,
+   "kind": "broll",
+   "src": "assets/broll/typing2.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 242.1,
+   "index": 48
+  }
+ ],
+ "camera_moves": []
+}

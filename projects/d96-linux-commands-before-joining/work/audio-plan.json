@@ -1,0 +1,194 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "title_slide: Linux before Day One"
+  },
+  {
+   "time": 5.3,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Blank terminal, day one"
+  },
+  {
+   "time": 14,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "step_progress: Five Linux habits"
+  },
+  {
+   "time": 24.7,
+   "sfx": "sub_drop",
+   "gain": 3,
+   "reason": "chapter_open: Know where you are"
+  },
+  {
+   "time": 31.4,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: Three commands"
+  },
+  {
+   "time": 47.1,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "number_roll: to check pwd + ls"
+  },
+  {
+   "time": 52.1,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "side_note: pwd, then ls, every time"
+  },
+  {
+   "time": 56.7,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Wrong folder = accident"
+  },
+  {
+   "time": 59.5,
+   "sfx": "sub_drop",
+   "gain": 3,
+   "reason": "chapter_open: Learn grep"
+  },
+  {
+   "time": 73.7,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: grep recipe"
+  },
+  {
+   "time": 77.1,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "checklist: grep, three parts"
+  },
+  {
+   "time": 91.3,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "comparison: "
+  },
+  {
+   "time": 97.4,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Add -i by habit"
+  },
+  {
+   "time": 100.2,
+   "sfx": "sub_drop",
+   "gain": 3,
+   "reason": "chapter_open: Watch logs live"
+  },
+  {
+   "time": 107.3,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: tail -f"
+  },
+  {
+   "time": 122.95,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: Ctrl + C = stop"
+  },
+  {
+   "time": 127.1,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: grep + tail"
+  },
+  {
+   "time": 131.25,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "quote_pull: Line 212 shows a timeout at 10:42"
+  },
+  {
+   "time": 135.6,
+   "sfx": "sub_drop",
+   "gain": 3,
+   "reason": "chapter_open: Read, don't change"
+  },
+  {
+   "time": 139.1,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "comparison: "
+  },
+  {
+   "time": 156.9,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "side_note: Shared server config"
+  },
+  {
+   "time": 160.85,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: Less cannot change anything"
+  },
+  {
+   "time": 165,
+   "sfx": "sub_drop",
+   "gain": 3,
+   "reason": "chapter_open: The rm trap"
+  },
+  {
+   "time": 168.45,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: No recycle bin"
+  },
+  {
+   "time": 175.9,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: rm -rf asks nothing"
+  },
+  {
+   "time": 180.5,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "side_note: Wrong folder, or a stray space"
+  },
+  {
+   "time": 189.1,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "checklist: Three rules"
+  },
+  {
+   "time": 207.3,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "side_note: Backups need early notice"
+  },
+  {
+   "time": 210.7,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "step_progress: Sum up"
+  },
+  {
+   "time": 221.1,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Free Linux on your laptop"
+  },
+  {
+   "time": 226.7,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "stat_trio: Your practice plan"
+  }
+ ]
+}
