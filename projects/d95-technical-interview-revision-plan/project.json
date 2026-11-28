@@ -1,0 +1,103 @@
+{
+  "name": "d95-technical-interview-revision-plan",
+  "createdAt": "2026-11-28T12:32:48.704Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d95-technical-interview-revision-plan/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d95/d95-voice.wav",
+    "duration": 242.760042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d95-technical-interview-revision-plan/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d95/d95_technical_interview_revision_plan_voiceover.txt",
+    "words": 795,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d95-technical-interview-revision-plan/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Subject",
+    "Know",
+    "Day"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 23.12,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-11-28T12:34:29.800Z",
+      "words": 790,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-11-28T12:34:33.328Z",
+      "segments": 17,
+      "kept": 238.6
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-11-28T13:46:00.645Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d95-technical-interview-revision-plan/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-11-28T13:08:48.499Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-11-28T13:08:48.530Z",
+      "groups": 217
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-11-28T13:46:01.443Z",
+      "music": 0,
+      "sfx": 13
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-11-28T13:49:22.629Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d95-technical-interview-revision-plan/output/final-16x9.mp4",
+      "duration": 248.632
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.930102,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d95-technical-interview-revision-plan/work/cleancut.wav",
+    "duration": 238.593458,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

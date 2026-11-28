@@ -1,0 +1,756 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 6.15,
+   "type": "title_slide",
+   "text": "Interview in 7 days?",
+   "eyebrow": "Crack IT · Day 95",
+   "style_hint": "The 5 subjects to revise (and the one most skip)"
+  },
+  {
+   "start": 7,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Revise everything = know nothing",
+   "side": "left"
+  },
+  {
+   "start": 12,
+   "duration": 10.6,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Five subjects",
+   "current_step": 4,
+   "items": [
+    {
+     "label": "?"
+    },
+    {
+     "label": "?"
+    },
+    {
+     "label": "?"
+    },
+    {
+     "label": "?"
+    },
+    {
+     "label": "? (most skipped)"
+    }
+   ]
+  },
+  {
+   "start": 24,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Same five subjects",
+   "side": "left"
+  },
+  {
+   "start": 30.8,
+   "duration": 6.2,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Memorised",
+    "text": "Definition only"
+   },
+   "right": {
+    "label": "Understood",
+    "text": "Definition + why + example"
+   }
+  },
+  {
+   "start": 38.6,
+   "duration": 6,
+   "type": "quote_pull",
+   "text": "Why would you use this?",
+   "eyebrow": "What they really ask"
+  },
+  {
+   "start": 46.2,
+   "duration": 4,
+   "type": "side_note",
+   "text": "Explain it, don't recite it",
+   "side": "left"
+  },
+  {
+   "start": 53,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Language + O.O.P.",
+   "eyebrow": "Subject 1",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 60.2,
+   "duration": 11.6,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Know these",
+   "items": [
+    {
+     "label": "Classes and objects"
+    },
+    {
+     "label": "Inheritance"
+    },
+    {
+     "label": "Polymorphism"
+    },
+    {
+     "label": "Interface vs abstract class"
+    }
+   ]
+  },
+  {
+   "start": 72.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Data structures",
+   "eyebrow": "Subject 2",
+   "numeral": "02",
+   "section": 1
+  },
+  {
+   "start": 77,
+   "duration": 5.4,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Explain these",
+   "items": [
+    {
+     "label": "Arrays, linked lists"
+    },
+    {
+     "label": "Stacks, queues"
+    },
+    {
+     "label": "Hash maps"
+    }
+   ]
+  },
+  {
+   "start": 83,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "Sample: hash map",
+   "items": [
+    {
+     "label": "Key",
+     "sublabel": "name"
+    },
+    {
+     "label": "Hash",
+     "sublabel": "a number"
+    },
+    {
+     "label": "Bucket",
+     "sublabel": "slot"
+    },
+    {
+     "label": "Second key",
+     "sublabel": "same bucket"
+    }
+   ]
+  },
+  {
+   "start": 90.8,
+   "duration": 5.2,
+   "type": "timeline",
+   "side": "right",
+   "text": "Spend one day on each",
+   "items": [
+    {
+     "label": "Day 1",
+     "sublabel": "Language + O.O.P."
+    },
+    {
+     "label": "Day 2",
+     "sublabel": "Data structures"
+    }
+   ],
+   "current": 1
+  },
+  {
+   "start": 96.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Databases",
+   "eyebrow": "Subject 3",
+   "numeral": "03",
+   "section": 2
+  },
+  {
+   "start": 101.8,
+   "duration": 10.5,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Database basics",
+   "items": [
+    {
+     "label": "Primary and foreign key"
+    },
+    {
+     "label": "Join"
+    },
+    {
+     "label": "Where vs having"
+    },
+    {
+     "label": "Normalisation, one line"
+    }
+   ]
+  },
+  {
+   "start": 113,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Operating systems",
+   "eyebrow": "Subject 4",
+   "numeral": "04",
+   "section": 3
+  },
+  {
+   "start": 118,
+   "duration": 9.2,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Favourite questions",
+   "items": [
+    {
+     "label": "Process vs thread"
+    },
+    {
+     "label": "Deadlock"
+    },
+    {
+     "label": "Memory management"
+    }
+   ]
+  },
+  {
+   "start": 128.2,
+   "duration": 4,
+   "type": "side_note",
+   "text": "A trick for both",
+   "side": "left"
+  },
+  {
+   "start": 133,
+   "duration": 6.6,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "One line",
+    "text": "For a quick question"
+   },
+   "right": {
+    "label": "30 seconds",
+    "text": "With an example"
+   }
+  },
+  {
+   "start": 140.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Your own resume",
+   "eyebrow": "Subject 5",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 144.2,
+   "duration": 5.8,
+   "type": "quote_pull",
+   "text": "Every line on it is a question.",
+   "eyebrow": "The one most freshers skip"
+  },
+  {
+   "start": 150.4,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Skill on resume = fair game",
+   "side": "left"
+  },
+  {
+   "start": 155,
+   "duration": 12.5,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Four answers per project",
+   "items": [
+    {
+     "label": "Problem it solves"
+    },
+    {
+     "label": "What I built"
+    },
+    {
+     "label": "A problem I fixed"
+    },
+    {
+     "label": "What I would improve"
+    }
+   ]
+  },
+  {
+   "start": 171,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "Sample flow: typing a web address",
+   "items": [
+    {
+     "label": "Address",
+     "sublabel": "typed"
+    },
+    {
+     "label": "D.N.S.",
+     "sublabel": "finds server"
+    },
+    {
+     "label": "Server",
+     "sublabel": "replies"
+    },
+    {
+     "label": "Page",
+     "sublabel": "shows"
+    }
+   ]
+  },
+  {
+   "start": 180,
+   "duration": 16,
+   "type": "timeline",
+   "side": "left",
+   "text": "Your seven day plan",
+   "items": [
+    {
+     "label": "Day 1 · Language, O.O.P.",
+     "sublabel": ""
+    },
+    {
+     "label": "Day 2 · Data structures",
+     "sublabel": ""
+    },
+    {
+     "label": "Day 3 · Databases",
+     "sublabel": ""
+    },
+    {
+     "label": "Day 4 · Operating systems",
+     "sublabel": ""
+    },
+    {
+     "label": "Day 5 · Resume, project",
+     "sublabel": ""
+    },
+    {
+     "label": "Day 6 · Networks, mock",
+     "sublabel": ""
+    },
+    {
+     "label": "Day 7 · Rest, light revision",
+     "sublabel": ""
+    }
+   ],
+   "current": 6
+  },
+  {
+   "start": 197.2,
+   "duration": 6.4,
+   "type": "quote_pull",
+   "text": "No new topics the last night",
+   "eyebrow": "The trap"
+  },
+  {
+   "start": 204,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Sleep well, walk in calm",
+   "side": "left"
+  },
+  {
+   "start": 208,
+   "duration": 7.8,
+   "type": "quote_pull",
+   "text": "Say what you know, then how you would find out",
+   "eyebrow": "Honest thinking wins"
+  },
+  {
+   "start": 217,
+   "duration": 8.4,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Recap: five subjects",
+   "items": [
+    {
+     "label": "Language + O.O.P."
+    },
+    {
+     "label": "Data structures"
+    },
+    {
+     "label": "Databases"
+    },
+    {
+     "label": "Operating systems"
+    },
+    {
+     "label": "Your own resume"
+    }
+   ]
+  },
+  {
+   "start": 226.2,
+   "duration": 6.6,
+   "type": "quote_pull",
+   "text": "Your hardest subject?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 233.8,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 9.34,
+   "index": 0
+  },
+  {
+   "start": 9.34,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 16,
+   "index": 1
+  },
+  {
+   "start": 16,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 23.35,
+   "index": 2
+  },
+  {
+   "start": 23.35,
+   "kind": "broll",
+   "src": "assets/broll/class.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 32,
+   "index": 3
+  },
+  {
+   "start": 32,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 37.2,
+   "index": 4
+  },
+  {
+   "start": 37.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WHY?",
+    "label": "not just what"
+   },
+   "end": 45.75,
+   "index": 5
+  },
+  {
+   "start": 45.75,
+   "kind": "broll",
+   "src": "assets/broll/friends.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 52.92,
+   "index": 6
+  },
+  {
+   "start": 52.92,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 63,
+   "index": 7
+  },
+  {
+   "start": 63,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 72.6,
+   "index": 8
+  },
+  {
+   "start": 72.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SUBJECT 2",
+    "label": "data structures"
+   },
+   "end": 82.7,
+   "index": 9
+  },
+  {
+   "start": 82.7,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 90.5,
+   "index": 10
+  },
+  {
+   "start": 90.5,
+   "kind": "broll",
+   "src": "assets/broll/friends.mp4",
+   "media_start": 9,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 96.12,
+   "index": 11
+  },
+  {
+   "start": 96.12,
+   "kind": "broll",
+   "src": "assets/broll/server.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 104,
+   "index": 12
+  },
+  {
+   "start": 104,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 1,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 112.7,
+   "index": 13
+  },
+  {
+   "start": 112.7,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 121,
+   "index": 14
+  },
+  {
+   "start": 121,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 6,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 127.5,
+   "index": 15
+  },
+  {
+   "start": 127.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 LINE",
+    "label": "then 30 seconds"
+   },
+   "end": 134,
+   "index": 16
+  },
+  {
+   "start": 134,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 140,
+   "index": 17
+  },
+  {
+   "start": 140,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SUBJECT 5",
+    "label": "your own resume"
+   },
+   "end": 142.2,
+   "index": 18
+  },
+  {
+   "start": 142.2,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 153.98,
+   "index": 19
+  },
+  {
+   "start": 153.98,
+   "kind": "broll",
+   "src": "assets/broll/plan.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 161,
+   "index": 20
+  },
+  {
+   "start": 161,
+   "kind": "broll",
+   "src": "assets/broll/mock.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 167.9,
+   "index": 21
+  },
+  {
+   "start": 167.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NETWORKS",
+    "label": "the browser question"
+   },
+   "end": 178.23,
+   "index": 22
+  },
+  {
+   "start": 178.23,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 187,
+   "index": 23
+  },
+  {
+   "start": 187,
+   "kind": "broll",
+   "src": "assets/broll/plan.mp4",
+   "media_start": 12,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 196.5,
+   "index": 24
+  },
+  {
+   "start": 196.5,
+   "kind": "broll",
+   "src": "assets/broll/window.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 205,
+   "index": 25
+  },
+  {
+   "start": 205,
+   "kind": "broll",
+   "src": "assets/broll/mock.mp4",
+   "media_start": 10,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 216,
+   "index": 26
+  },
+  {
+   "start": 216,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 SUBJECTS",
+    "label": "one example each"
+   },
+   "end": 225.8,
+   "index": 27
+  },
+  {
+   "start": 225.8,
+   "kind": "broll",
+   "src": "assets/broll/friends.mp4",
+   "media_start": 5,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 232,
+   "index": 28
+  },
+  {
+   "start": 232,
+   "kind": "broll",
+   "src": "assets/broll/plan.mp4",
+   "media_start": 25,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 238.6,
+   "index": 29
+  }
+ ],
+ "camera_moves": []
+}
