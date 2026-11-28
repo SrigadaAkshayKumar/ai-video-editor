@@ -1,0 +1,111 @@
+{
+  "name": "d97-git-basics-before-joining",
+  "createdAt": "2026-11-28T17:21:57.691Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d97-git-basics-before-joining/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d97/d97-voice.wav",
+    "duration": 247.94,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d97-git-basics-before-joining/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d97/d97_git_basics_before_joining_voiceover.txt",
+    "words": 808,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d97-git-basics-before-joining/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Pull",
+    "Git",
+    "Habit",
+    "Look",
+    "Run",
+    "Main",
+    "Check",
+    "Write",
+    "Keep",
+    "If Git",
+    "Install Git"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.45,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-11-28T17:23:39.904Z",
+      "words": 807,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-11-28T17:23:45.359Z",
+      "segments": 16,
+      "kept": 241.7
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-11-28T17:50:34.343Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d97-git-basics-before-joining/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-11-28T17:50:37.652Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-11-28T17:50:37.686Z",
+      "groups": 213
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-11-28T17:50:46.570Z",
+      "music": 0,
+      "sfx": 44
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-11-28T17:55:13.154Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d97-git-basics-before-joining/output/final-16x9.mp4",
+      "duration": 251.728
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.994279,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d97-git-basics-before-joining/work/cleancut.wav",
+    "duration": 241.699875,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

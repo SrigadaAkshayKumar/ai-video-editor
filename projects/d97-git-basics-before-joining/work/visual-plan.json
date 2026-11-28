@@ -1,0 +1,1087 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.45,
+   "type": "title_slide",
+   "text": "Git before Day One",
+   "eyebrow": "Crack IT · Day 97",
+   "style_hint": "5 habits every fresher needs"
+  },
+  {
+   "start": 4.8,
+   "duration": 4.7,
+   "type": "keyword_chip",
+   "text": "Pull, branch, push?",
+   "side": "left"
+  },
+  {
+   "start": 13.4,
+   "duration": 7.2,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Five Git habits",
+   "current_step": 4,
+   "items": [
+    {
+     "label": "git status"
+    },
+    {
+     "label": "Own branch"
+    },
+    {
+     "label": "Small commits"
+    },
+    {
+     "label": "Pull, then push"
+    },
+    {
+     "label": "No force, no secrets"
+    }
+   ]
+  },
+  {
+   "start": 20.9,
+   "duration": 1.3,
+   "type": "keyword_chip",
+   "text": "Teammates see it",
+   "side": "left"
+  },
+  {
+   "start": 22.74,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Look before you act",
+   "eyebrow": "Habit 1",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 26.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Git keeps the history",
+   "side": "left"
+  },
+  {
+   "start": 31.8,
+   "duration": 5.7,
+   "type": "flow_diagram",
+   "text": "Start here",
+   "items": [
+    {
+     "label": "clone",
+     "sublabel": "get the project"
+    },
+    {
+     "label": "Your copy",
+     "sublabel": "full and yours"
+    },
+    {
+     "label": "git status",
+     "sublabel": "look first"
+    }
+   ]
+  },
+  {
+   "start": 38,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Run git status",
+   "side": "right"
+  },
+  {
+   "start": 40.6,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "Branch · changed files · ready to save",
+   "side": "left"
+  },
+  {
+   "start": 45.4,
+   "duration": 3.1,
+   "type": "number_roll",
+   "value": 2,
+   "suffix": " s",
+   "text": "to know where you stand"
+  },
+  {
+   "start": 49,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Status before every save",
+   "side": "left"
+  },
+  {
+   "start": 52.5,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Most confusion disappears",
+   "side": "right"
+  },
+  {
+   "start": 56.6,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Never work on main",
+   "eyebrow": "Habit 2",
+   "numeral": "02",
+   "section": 1
+  },
+  {
+   "start": 59.7,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "A branch = your lane",
+   "side": "left"
+  },
+  {
+   "start": 61.4,
+   "duration": 6.1,
+   "type": "flow_diagram",
+   "text": "Branch flow",
+   "items": [
+    {
+     "label": "main",
+     "sublabel": "shared"
+    },
+    {
+     "label": "your branch",
+     "sublabel": "your lane"
+    },
+    {
+     "label": "review",
+     "sublabel": "a senior checks"
+    },
+    {
+     "label": "merge",
+     "sublabel": "then it joins"
+    }
+   ]
+  },
+  {
+   "start": 67.8,
+   "duration": 6.5,
+   "type": "checklist",
+   "text": "Start a task",
+   "items": [
+    {
+     "label": "git switch -c name",
+     "state": "yes"
+    },
+    {
+     "label": "Task number in the name",
+     "state": "yes"
+    },
+    {
+     "label": "Check git status",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 74.7,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Wrong change stays in your lane",
+   "side": "right"
+  },
+  {
+   "start": 78.4,
+   "duration": 4.4,
+   "type": "big_statement",
+   "text": "Main stays safe",
+   "eyebrow": "review first"
+  },
+  {
+   "start": 83.4,
+   "duration": 4.9,
+   "type": "side_note",
+   "text": "Clone lands you on main",
+   "side": "left"
+  },
+  {
+   "start": 88.8,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Read the branch name",
+   "side": "right"
+  },
+  {
+   "start": 91.6,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Small commits",
+   "eyebrow": "Habit 3",
+   "numeral": "03",
+   "section": 2
+  },
+  {
+   "start": 94.8,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Two steps to save",
+   "side": "left"
+  },
+  {
+   "start": 97.6,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "git add, then git commit",
+   "side": "right"
+  },
+  {
+   "start": 101.1,
+   "duration": 8.7,
+   "type": "flow_diagram",
+   "text": "Saving",
+   "items": [
+    {
+     "label": "Change",
+     "sublabel": "you edited files"
+    },
+    {
+     "label": "git add",
+     "sublabel": "choose files"
+    },
+    {
+     "label": "git commit",
+     "sublabel": "with a message"
+    }
+   ]
+  },
+  {
+   "start": 110,
+   "duration": 9.4,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Bad",
+    "text": "changes · final fix"
+   },
+   "right": {
+    "label": "Good",
+    "text": "Add email check to sign up form"
+   }
+  },
+  {
+   "start": 119.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "One commit, one idea",
+   "side": "left"
+  },
+  {
+   "start": 123.6,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Small = easy to undo",
+   "side": "right"
+  },
+  {
+   "start": 127.6,
+   "duration": 2.8,
+   "type": "side_note",
+   "text": "Don't add files you didn't change",
+   "side": "left"
+  },
+  {
+   "start": 130.7,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Pull before you push",
+   "eyebrow": "Habit 4",
+   "numeral": "04",
+   "section": 3
+  },
+  {
+   "start": 133.9,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Teammates save too",
+   "side": "right"
+  },
+  {
+   "start": 136,
+   "duration": 6.7,
+   "type": "flow_diagram",
+   "text": "Stay in sync",
+   "items": [
+    {
+     "label": "git pull",
+     "sublabel": "get theirs"
+    },
+    {
+     "label": "git push",
+     "sublabel": "send yours"
+    }
+   ]
+  },
+  {
+   "start": 143,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Refused? You're behind",
+   "side": "left"
+  },
+  {
+   "start": 147.2,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "Do not panic",
+   "eyebrow": "run git pull"
+  },
+  {
+   "start": 150.5,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Git joins the two histories",
+   "side": "right"
+  },
+  {
+   "start": 154.7,
+   "duration": 6.5,
+   "type": "checklist",
+   "text": "Conflict",
+   "items": [
+    {
+     "label": "Open the file",
+     "state": "yes"
+    },
+    {
+     "label": "Read both versions",
+     "state": "yes"
+    },
+    {
+     "label": "Keep the right one",
+     "state": "yes"
+    },
+    {
+     "label": "Not sure? Ask the author",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 161.5,
+   "duration": 1.8,
+   "type": "side_note",
+   "text": "Ask the author",
+   "side": "left"
+  },
+  {
+   "start": 163.5,
+   "duration": 3.1,
+   "type": "quote_pull",
+   "text": "A 30 second question beats a broken build",
+   "eyebrow": "Ask first"
+  },
+  {
+   "start": 166.9,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Two never-dos",
+   "eyebrow": "Habit 5",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 170.2,
+   "duration": 3.3,
+   "type": "big_statement",
+   "text": "Never force push",
+   "eyebrow": "shared branch"
+  },
+  {
+   "start": 173.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "It overwrites server history",
+   "side": "right"
+  },
+  {
+   "start": 177.3,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Teammates' work can vanish",
+   "side": "left"
+  },
+  {
+   "start": 181.1,
+   "duration": 2,
+   "type": "side_note",
+   "text": "Hours of work lost",
+   "side": "right"
+  },
+  {
+   "start": 183.3,
+   "duration": 3.1,
+   "type": "big_statement",
+   "text": "Pull, not force",
+   "eyebrow": "the rule"
+  },
+  {
+   "start": 186.8,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Never commit secrets",
+   "side": "left"
+  },
+  {
+   "start": 190.2,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Deleting the file ≠ deleting history",
+   "side": "right"
+  },
+  {
+   "start": 194,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Anyone with access can find it",
+   "side": "left"
+  },
+  {
+   "start": 197.6,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Keep secrets out of code",
+   "side": "right"
+  },
+  {
+   "start": 201.6,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Tell your lead at once",
+   "side": "left"
+  },
+  {
+   "start": 204.7,
+   "duration": 5.2,
+   "type": "checklist",
+   "text": "Three rules",
+   "items": [
+    {
+     "label": "Pull instead of force",
+     "state": "yes"
+    },
+    {
+     "label": "Check the file list",
+     "state": "yes"
+    },
+    {
+     "label": "Report a mistake early",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 210.2,
+   "duration": 8.7,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Sum up",
+   "current_step": 4,
+   "items": [
+    {
+     "label": "git status"
+    },
+    {
+     "label": "Own branch"
+    },
+    {
+     "label": "Small commits"
+    },
+    {
+     "label": "Pull, then push"
+    },
+    {
+     "label": "No force, no secrets"
+    }
+   ]
+  },
+  {
+   "start": 219.3,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "No company project needed",
+   "side": "left"
+  },
+  {
+   "start": 222.3,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Free account, small project",
+   "side": "right"
+  },
+  {
+   "start": 225.7,
+   "duration": 5.3,
+   "type": "stat_trio",
+   "text": "Your practice plan",
+   "items": [
+    {
+     "label": "minutes a day",
+     "sublabel": "",
+     "value": 20
+    },
+    {
+     "label": "days",
+     "sublabel": "",
+     "value": 7
+    },
+    {
+     "label": "habits",
+     "sublabel": "",
+     "value": 5
+    }
+   ]
+  },
+  {
+   "start": 231.3,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Your first push won't scare you",
+   "side": "left"
+  },
+  {
+   "start": 234.2,
+   "duration": 4.8,
+   "type": "quote_pull",
+   "text": "Which habit was new? 1 to 5",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 239.3,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 4.6,
+   "index": 0
+  },
+  {
+   "start": 4.6,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 9.71,
+   "index": 1
+  },
+  {
+   "start": 9.71,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 13.24,
+   "index": 2
+  },
+  {
+   "start": 13.24,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 HABITS",
+    "label": "first month on a team"
+   },
+   "end": 17.46,
+   "index": 3
+  },
+  {
+   "start": 17.46,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "#5",
+    "label": "every teammate can see it"
+   },
+   "end": 22.26,
+   "index": 4
+  },
+  {
+   "start": 22.26,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 26,
+   "index": 5
+  },
+  {
+   "start": 26,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 31.66,
+   "index": 6
+  },
+  {
+   "start": 31.66,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CLONE",
+    "label": "your own full copy"
+   },
+   "end": 37.68,
+   "index": 7
+  },
+  {
+   "start": 37.68,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "git status",
+    "label": "look first"
+   },
+   "end": 45.31,
+   "index": 8
+  },
+  {
+   "start": 45.31,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 4,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 48.73,
+   "index": 9
+  },
+  {
+   "start": 48.73,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 52.15,
+   "index": 10
+  },
+  {
+   "start": 52.15,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 s",
+    "label": "to know where you stand"
+   },
+   "end": 56.2,
+   "index": 11
+  },
+  {
+   "start": 56.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 59.48,
+   "index": 12
+  },
+  {
+   "start": 59.48,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 61.31,
+   "index": 13
+  },
+  {
+   "start": 61.31,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 67.67,
+   "index": 14
+  },
+  {
+   "start": 67.67,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "git switch -c",
+    "label": "new branch"
+   },
+   "end": 74.6,
+   "index": 15
+  },
+  {
+   "start": 74.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR LANE",
+    "label": "only it is affected"
+   },
+   "end": 78.28,
+   "index": 16
+  },
+  {
+   "start": 78.28,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 83.2,
+   "index": 17
+  },
+  {
+   "start": 83.2,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "MAIN",
+    "label": "you land here after clone"
+   },
+   "end": 88.5,
+   "index": 18
+  },
+  {
+   "start": 88.5,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 91.2,
+   "index": 19
+  },
+  {
+   "start": 91.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 95.4,
+   "index": 20
+  },
+  {
+   "start": 95.4,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 6,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 101.02,
+   "index": 21
+  },
+  {
+   "start": 101.02,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "git add",
+    "label": "choose the files"
+   },
+   "end": 103.7,
+   "index": 22
+  },
+  {
+   "start": 103.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "git commit",
+    "label": "save with a message"
+   },
+   "end": 109.97,
+   "index": 23
+  },
+  {
+   "start": 109.97,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 119.6,
+   "index": 24
+  },
+  {
+   "start": 119.6,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 123.43,
+   "index": 25
+  },
+  {
+   "start": 123.43,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 6,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 127.5,
+   "index": 26
+  },
+  {
+   "start": 127.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "READ",
+    "label": "the file list first"
+   },
+   "end": 130.4,
+   "index": 27
+  },
+  {
+   "start": 130.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 133.8,
+   "index": 28
+  },
+  {
+   "start": 133.8,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 25,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 135.87,
+   "index": 29
+  },
+  {
+   "start": 135.87,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "git pull",
+    "label": "get theirs"
+   },
+   "end": 138.81,
+   "index": 30
+  },
+  {
+   "start": 138.81,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "git push",
+    "label": "send yours"
+   },
+   "end": 142.8,
+   "index": 31
+  },
+  {
+   "start": 142.8,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 147,
+   "index": 32
+  },
+  {
+   "start": 147,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "BEHIND",
+    "label": "push refused"
+   },
+   "end": 150.29,
+   "index": 33
+  },
+  {
+   "start": 150.29,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 8,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 154.51,
+   "index": 34
+  },
+  {
+   "start": 154.51,
+   "kind": "graphic",
+   "grade": "hot",
+   "end": 161.37,
+   "index": 35
+  },
+  {
+   "start": 161.37,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ASK",
+    "label": "the person who wrote it"
+   },
+   "end": 163.43,
+   "index": 36
+  },
+  {
+   "start": 163.43,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 166.5,
+   "index": 37
+  },
+  {
+   "start": 166.5,
+   "kind": "graphic",
+   "grade": "hot",
+   "end": 173.61,
+   "index": 38
+  },
+  {
+   "start": 173.61,
+   "kind": "broll",
+   "src": "assets/broll/laptop-dark.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "fade",
+   "end": 177.15,
+   "index": 39
+  },
+  {
+   "start": 177.15,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "LOST",
+    "label": "teammates' work"
+   },
+   "end": 183.21,
+   "index": 40
+  },
+  {
+   "start": 183.21,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PULL",
+    "label": "not force"
+   },
+   "end": 186.56,
+   "index": 41
+  },
+  {
+   "start": 186.56,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "NO SECRETS",
+    "label": "passwords · keys · data"
+   },
+   "end": 193.86,
+   "index": 42
+  },
+  {
+   "start": 193.86,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "fade",
+   "end": 197.32,
+   "index": 43
+  },
+  {
+   "start": 197.32,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 6,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 201.41,
+   "index": 44
+  },
+  {
+   "start": 201.41,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TELL YOUR LEAD",
+    "label": "so the key can be changed"
+   },
+   "end": 204.56,
+   "index": 45
+  },
+  {
+   "start": 204.56,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 210.02,
+   "index": 46
+  },
+  {
+   "start": 210.02,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 219.08,
+   "index": 47
+  },
+  {
+   "start": 219.08,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 225.57,
+   "index": 48
+  },
+  {
+   "start": 225.57,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 233.94,
+   "index": 49
+  },
+  {
+   "start": 233.94,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 236.9,
+   "index": 50
+  },
+  {
+   "start": 236.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 241.7,
+   "index": 51
+  }
+ ],
+ "camera_moves": []
+}

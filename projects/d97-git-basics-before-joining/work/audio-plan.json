@@ -1,0 +1,272 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "title_slide: Git before Day One"
+  },
+  {
+   "time": 4.9,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Pull, branch, push?"
+  },
+  {
+   "time": 13.5,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "step_progress: Five Git habits"
+  },
+  {
+   "time": 22.14,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "chapter_open: Look before you act wipe"
+  },
+  {
+   "time": 22.74,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "chapter_open: Look before you act hit"
+  },
+  {
+   "time": 31.9,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: Start here"
+  },
+  {
+   "time": 38.1,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Run git status"
+  },
+  {
+   "time": 40.7,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Branch · changed files · ready to save"
+  },
+  {
+   "time": 45.5,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "number_roll: to know where you stand"
+  },
+  {
+   "time": 52.6,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Most confusion disappears"
+  },
+  {
+   "time": 56,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "chapter_open: Never work on main wipe"
+  },
+  {
+   "time": 56.6,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "chapter_open: Never work on main hit"
+  },
+  {
+   "time": 61.5,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: Branch flow"
+  },
+  {
+   "time": 67.9,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "checklist: Start a task"
+  },
+  {
+   "time": 74.8,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Wrong change stays in your lane"
+  },
+  {
+   "time": 78.45,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: Main stays safe"
+  },
+  {
+   "time": 83.5,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Clone lands you on main"
+  },
+  {
+   "time": 91,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "chapter_open: Small commits wipe"
+  },
+  {
+   "time": 91.6,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "chapter_open: Small commits hit"
+  },
+  {
+   "time": 97.7,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: git add, then git commit"
+  },
+  {
+   "time": 101.2,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: Saving"
+  },
+  {
+   "time": 110.1,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "comparison: "
+  },
+  {
+   "time": 123.7,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Small = easy to undo"
+  },
+  {
+   "time": 127.7,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Don't add files you didn't change"
+  },
+  {
+   "time": 130.1,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "chapter_open: Pull before you push wipe"
+  },
+  {
+   "time": 130.7,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "chapter_open: Pull before you push hit"
+  },
+  {
+   "time": 136.1,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "flow_diagram: Stay in sync"
+  },
+  {
+   "time": 143.1,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Refused? You're behind"
+  },
+  {
+   "time": 147.25,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: Do not panic"
+  },
+  {
+   "time": 154.8,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "checklist: Conflict"
+  },
+  {
+   "time": 161.6,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Ask the author"
+  },
+  {
+   "time": 163.55,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "quote_pull: A 30 second question beats a broken build"
+  },
+  {
+   "time": 166.3,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "chapter_open: Two never-dos wipe"
+  },
+  {
+   "time": 166.9,
+   "sfx": "impact",
+   "gain": 3,
+   "reason": "chapter_open: Two never-dos hit"
+  },
+  {
+   "time": 170.25,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: Never force push"
+  },
+  {
+   "time": 177.4,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Teammates' work can vanish"
+  },
+  {
+   "time": 181.2,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Hours of work lost"
+  },
+  {
+   "time": 183.35,
+   "sfx": "whoosh",
+   "gain": 3,
+   "reason": "big_statement: Pull, not force"
+  },
+  {
+   "time": 194.1,
+   "sfx": "click",
+   "gain": 3,
+   "reason": "side_note: Anyone with access can find it"
+  },
+  {
+   "time": 197.7,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Keep secrets out of code"
+  },
+  {
+   "time": 204.8,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "checklist: Three rules"
+  },
+  {
+   "time": 210.3,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "step_progress: Sum up"
+  },
+  {
+   "time": 222.4,
+   "sfx": "pop",
+   "gain": 3,
+   "reason": "keyword_chip: Free account, small project"
+  },
+  {
+   "time": 225.8,
+   "sfx": "reveal",
+   "gain": 3,
+   "reason": "stat_trio: Your practice plan"
+  }
+ ]
+}
