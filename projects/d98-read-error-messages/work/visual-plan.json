@@ -1,0 +1,755 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.85,
+   "type": "title_slide",
+   "text": "Read any error message",
+   "eyebrow": "Crack IT · Day 98",
+   "style_hint": "4 steps for freshers"
+  },
+  {
+   "start": 5.4,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Wall of red text",
+   "side": "left"
+  },
+  {
+   "start": 10.9,
+   "duration": 7.9,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Four steps",
+   "current_step": 3,
+   "items": [
+    {
+     "label": "Last line"
+    },
+    {
+     "label": "Your file"
+    },
+    {
+     "label": "Search it"
+    },
+    {
+     "label": "Ask clearly"
+    }
+   ]
+  },
+  {
+   "start": 19.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Errors are clues",
+   "eyebrow": "Mindset",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 23,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Errors are clues",
+   "side": "left"
+  },
+  {
+   "start": 27.7,
+   "duration": 1.3,
+   "type": "side_note",
+   "text": "Not a punishment",
+   "side": "right"
+  },
+  {
+   "start": 29.5,
+   "duration": 8.4,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Panic",
+    "text": "Change random lines"
+   },
+   "right": {
+    "label": "Calm",
+    "text": "Read three lines"
+   }
+  },
+  {
+   "start": 38.5,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Only a few lines matter",
+   "side": "left"
+  },
+  {
+   "start": 42.4,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Wall of red → short note",
+   "side": "right"
+  },
+  {
+   "start": 46.3,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Read the last line",
+   "eyebrow": "Step 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 49.9,
+   "duration": 8.9,
+   "type": "flow_diagram",
+   "text": "Last line first",
+   "items": [
+    {
+     "label": "Last line",
+     "sublabel": "type of error"
+    },
+    {
+     "label": "What happened",
+     "sublabel": "one sentence"
+    },
+    {
+     "label": "Your file + line",
+     "sublabel": "where to look"
+    }
+   ]
+  },
+  {
+   "start": 59.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Read it out loud",
+   "side": "left"
+  },
+  {
+   "start": 62.5,
+   "duration": 1.7,
+   "type": "side_note",
+   "text": "Word by word",
+   "side": "right"
+  },
+  {
+   "start": 64.6,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Find your file",
+   "eyebrow": "Step 2",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 68.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Not every file is yours",
+   "side": "left"
+  },
+  {
+   "start": 72.2,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "First file in your project",
+   "side": "right"
+  },
+  {
+   "start": 74.8,
+   "duration": 2.8,
+   "type": "side_note",
+   "text": "Line number = where to start",
+   "side": "left"
+  },
+  {
+   "start": 78.4,
+   "duration": 9.6,
+   "type": "checklist",
+   "text": "Check these",
+   "items": [
+    {
+     "label": "Read the last line aloud",
+     "state": "yes"
+    },
+    {
+     "label": "Find your first file",
+     "state": "yes"
+    },
+    {
+     "label": "Check the lines above",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 88.2,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Search it smartly",
+   "eyebrow": "Step 3",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 91.3,
+   "duration": 8.7,
+   "type": "flow_diagram",
+   "text": "Search steps",
+   "items": [
+    {
+     "label": "Copy",
+     "sublabel": "main sentence"
+    },
+    {
+     "label": "Remove",
+     "sublabel": "paths + names"
+    },
+    {
+     "label": "Add",
+     "sublabel": "language name"
+    },
+    {
+     "label": "Search",
+     "sublabel": "read the reason"
+    }
+   ]
+  },
+  {
+   "start": 101,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Search the reason, not only the fix",
+   "side": "left"
+  },
+  {
+   "start": 105.4,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Understand it, solve it next time",
+   "side": "right"
+  },
+  {
+   "start": 109.9,
+   "duration": 5.6,
+   "type": "big_statement",
+   "text": "Never paste company secrets",
+   "eyebrow": "secrets"
+  },
+  {
+   "start": 115.9,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Error sentence only",
+   "side": "left"
+  },
+  {
+   "start": 119.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Ask like a pro",
+   "eyebrow": "Step 4",
+   "numeral": "04",
+   "section": 4
+  },
+  {
+   "start": 123.7,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Stuck 30 minutes? Ask",
+   "side": "right"
+  },
+  {
+   "start": 127.3,
+   "duration": 9.5,
+   "type": "checklist",
+   "text": "Send four things",
+   "items": [
+    {
+     "label": "Goal",
+     "state": "yes"
+    },
+    {
+     "label": "Exact error text",
+     "state": "yes"
+    },
+    {
+     "label": "What you tried",
+     "state": "yes"
+    },
+    {
+     "label": "Your guess",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 137.3,
+   "duration": 8.1,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "Bad",
+    "text": "code not working"
+   },
+   "right": {
+    "label": "Good",
+    "text": "Goal · error · tried · guess"
+   }
+  },
+  {
+   "start": 146,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Clear question = fast answer",
+   "side": "left"
+  },
+  {
+   "start": 150.9,
+   "duration": 4.1,
+   "type": "side_note",
+   "text": "Trust builds early",
+   "side": "right"
+  },
+  {
+   "start": 155.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Three common errors",
+   "eyebrow": "Practice",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 158.7,
+   "duration": 19.8,
+   "type": "data_table",
+   "side": "right",
+   "text": "Common errors",
+   "columns": [
+    "Error",
+    "Usually means",
+    "Check"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Syntax",
+      "Broken grammar",
+      "Line shown + above"
+     ],
+     "at": 0.2,
+     "color": "#2563EB"
+    },
+    {
+     "cells": [
+      "Name",
+      "Typo or used too early",
+      "Spelling, order"
+     ],
+     "at": 7.4,
+     "color": "#2563EB"
+    },
+    {
+     "cells": [
+      "Null / undefined",
+      "Value is empty",
+      "Where it was set"
+     ],
+     "at": 14.2,
+     "color": "#2563EB"
+    }
+   ]
+  },
+  {
+   "start": 179.1,
+   "duration": 6.3,
+   "type": "flow_diagram",
+   "text": "Practice",
+   "items": [
+    {
+     "label": "Break it",
+     "sublabel": "on purpose"
+    },
+    {
+     "label": "Read message",
+     "sublabel": "each time"
+    },
+    {
+     "label": "Fix it",
+     "sublabel": "learn the pattern"
+    }
+   ]
+  },
+  {
+   "start": 185.8,
+   "duration": 3.5,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": " min",
+   "text": "teaches more than a day of worry"
+  },
+  {
+   "start": 189.8,
+   "duration": 10,
+   "type": "checklist",
+   "text": "The four steps",
+   "items": [
+    {
+     "label": "Last line",
+     "state": "yes"
+    },
+    {
+     "label": "Your file",
+     "state": "yes"
+    },
+    {
+     "label": "Search the reason",
+     "state": "yes"
+    },
+    {
+     "label": "Ask clearly",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 200.2,
+   "duration": 4.5,
+   "type": "big_statement",
+   "text": "Red text is a fast teacher",
+   "eyebrow": "teacher"
+  },
+  {
+   "start": 205.2,
+   "duration": 5.4,
+   "type": "quote_pull",
+   "text": "What was your first error?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 210.9,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/desk-man.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 10.6,
+   "index": 0
+  },
+  {
+   "start": 10.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 19.3,
+   "index": 1
+  },
+  {
+   "start": 19.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 22.4,
+   "index": 2
+  },
+  {
+   "start": 22.4,
+   "kind": "broll",
+   "src": "assets/broll/woman-laptop.mp4",
+   "media_start": 1,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 29.2,
+   "index": 3
+  },
+  {
+   "start": 29.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 LINES",
+    "label": "not the whole wall"
+   },
+   "end": 38.1,
+   "index": 4
+  },
+  {
+   "start": 38.1,
+   "kind": "broll",
+   "src": "assets/broll/code-light.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 45.8,
+   "index": 5
+  },
+  {
+   "start": 45.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 49.7,
+   "index": 6
+  },
+  {
+   "start": 49.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "LAST LINE",
+    "label": "read it slowly"
+   },
+   "end": 59,
+   "index": 7
+  },
+  {
+   "start": 59,
+   "kind": "broll",
+   "src": "assets/broll/laptop-web.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 64.4,
+   "index": 8
+  },
+  {
+   "start": 64.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 68,
+   "index": 9
+  },
+  {
+   "start": 68,
+   "kind": "broll",
+   "src": "assets/broll/office-blur.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 74.6,
+   "index": 10
+  },
+  {
+   "start": 74.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "LINE ± 2",
+    "label": "read around it"
+   },
+   "end": 81,
+   "index": 11
+  },
+  {
+   "start": 81,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ABOVE",
+    "label": "the real mistake"
+   },
+   "end": 88.2,
+   "index": 12
+  },
+  {
+   "start": 88.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 91,
+   "index": 13
+  },
+  {
+   "start": 91,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "SEARCH",
+    "label": "main sentence only"
+   },
+   "end": 100.6,
+   "index": 14
+  },
+  {
+   "start": 100.6,
+   "kind": "broll",
+   "src": "assets/broll/campus.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 108.7,
+   "index": 15
+  },
+  {
+   "start": 108.7,
+   "kind": "broll",
+   "src": "assets/broll/code-dark.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 119.3,
+   "index": 16
+  },
+  {
+   "start": 119.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 123.5,
+   "index": 17
+  },
+  {
+   "start": 123.5,
+   "kind": "broll",
+   "src": "assets/broll/whiteboard.mp4",
+   "media_start": 1,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 127.1,
+   "index": 18
+  },
+  {
+   "start": 127.1,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "4 THINGS",
+    "label": "in every message"
+   },
+   "end": 137.2,
+   "index": 19
+  },
+  {
+   "start": 137.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CLEAR ASK",
+    "label": "fast answer"
+   },
+   "end": 145.6,
+   "index": 20
+  },
+  {
+   "start": 145.6,
+   "kind": "broll",
+   "src": "assets/broll/corridor.mp4",
+   "media_start": 1,
+   "motion": "pan_right",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 155.4,
+   "index": 21
+  },
+  {
+   "start": 155.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 158.5,
+   "index": 22
+  },
+  {
+   "start": 158.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "SYNTAX",
+    "label": "broken grammar"
+   },
+   "end": 165.9,
+   "index": 23
+  },
+  {
+   "start": 165.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NAME",
+    "label": "typo or too early"
+   },
+   "end": 172.8,
+   "index": 24
+  },
+  {
+   "start": 172.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "EMPTY",
+    "label": "no value set"
+   },
+   "end": 178.9,
+   "index": 25
+  },
+  {
+   "start": 178.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BREAK IT",
+    "label": "on purpose"
+   },
+   "end": 185.6,
+   "index": 26
+  },
+  {
+   "start": 185.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "10 MIN",
+    "label": "a day"
+   },
+   "end": 189.6,
+   "index": 27
+  },
+  {
+   "start": 189.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "4 STEPS",
+    "label": "one screen"
+   },
+   "end": 200,
+   "index": 28
+  },
+  {
+   "start": 200,
+   "kind": "broll",
+   "src": "assets/broll/woman-laptop.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 204.9,
+   "index": 29
+  },
+  {
+   "start": 204.9,
+   "kind": "broll",
+   "src": "assets/broll/campus.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 212.63,
+   "index": 30
+  }
+ ],
+ "camera_moves": []
+}
