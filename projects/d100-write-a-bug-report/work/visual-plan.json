@@ -1,0 +1,756 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.55,
+   "type": "title_slide",
+   "text": "Write a bug report",
+   "eyebrow": "Crack IT · Day 100",
+   "style_hint": "4 parts developers fix first"
+  },
+  {
+   "start": 4.8,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "2 hours. No reply.",
+   "side": "left"
+  },
+  {
+   "start": 7.3,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Test, build or just use",
+   "side": "right"
+  },
+  {
+   "start": 12.2,
+   "duration": 6.5,
+   "type": "flow_diagram",
+   "text": "Four-part bug report",
+   "items": [
+    {
+     "label": "Title",
+     "sublabel": "what + where"
+    },
+    {
+     "label": "Steps",
+     "sublabel": "numbered"
+    },
+    {
+     "label": "Expected vs actual",
+     "sublabel": "the skipped one"
+    },
+    {
+     "label": "Proof",
+     "sublabel": "screenshot, error"
+    }
+   ]
+  },
+  {
+   "start": 19.45,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why reports get ignored",
+   "eyebrow": "The problem",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 23,
+   "duration": 4.1,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": "",
+   "text": "questions for one vague report"
+  },
+  {
+   "start": 27.3,
+   "duration": 3.7,
+   "type": "matrix_grid",
+   "text": "The questions",
+   "items": [
+    {
+     "label": "Which page"
+    },
+    {
+     "label": "Which user"
+    },
+    {
+     "label": "What clicked"
+    },
+    {
+     "label": "What seen"
+    }
+   ]
+  },
+  {
+   "start": 31.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Every question = delay",
+   "side": "left"
+  },
+  {
+   "start": 34.7,
+   "duration": 5.9,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Vague report",
+    "text": "Ten questions, slow"
+   },
+   "right": {
+    "label": "Clear report",
+    "text": "Opened first"
+   }
+  },
+  {
+   "start": 40.95,
+   "duration": 2.4,
+   "type": "quote_pull",
+   "text": "Save their time.",
+   "eyebrow": "The real goal"
+  },
+  {
+   "start": 43.6,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Seniors start trusting you",
+   "side": "right"
+  },
+  {
+   "start": 46.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "A clear title",
+   "eyebrow": "Part 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 50,
+   "duration": 7.2,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "Bad title",
+    "text": "login not working"
+   },
+   "right": {
+    "label": "Good title",
+    "text": "Login button does nothing after correct password"
+   }
+  },
+  {
+   "start": 57.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Numbered steps",
+   "eyebrow": "Part 2",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 60.9,
+   "duration": 7.9,
+   "type": "checklist",
+   "text": "Steps to reproduce",
+   "items": [
+    {
+     "label": "Open the sign-in page",
+     "state": "yes"
+    },
+    {
+     "label": "Enter valid user + password",
+     "state": "yes"
+    },
+    {
+     "label": "Click login",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 69.2,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Same bug, own screen",
+   "side": "left"
+  },
+  {
+   "start": 72.3,
+   "duration": 5,
+   "type": "big_statement",
+   "text": "Can a stranger repeat it?",
+   "eyebrow": "stranger"
+  },
+  {
+   "start": 77.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Expected vs actual",
+   "eyebrow": "Part 3",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 81,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Skipped by most freshers",
+   "side": "right"
+  },
+  {
+   "start": 83.7,
+   "duration": 6.3,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "Expected",
+    "text": "Home page opens"
+   },
+   "right": {
+    "label": "Actual",
+    "text": "Stays on sign-in, no message"
+   }
+  },
+  {
+   "start": 90.4,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Built to do exactly this?",
+   "side": "left"
+  },
+  {
+   "start": 93.7,
+   "duration": 3.3,
+   "type": "big_statement",
+   "text": "Maybe a misunderstanding",
+   "eyebrow": "misunderstanding"
+  },
+  {
+   "start": 97.3,
+   "duration": 6.6,
+   "type": "flow_diagram",
+   "text": "Side by side, ten seconds",
+   "items": [
+    {
+     "label": "Expected vs actual",
+     "sublabel": "side by side"
+    },
+    {
+     "label": "A bug?",
+     "sublabel": "fix it"
+    },
+    {
+     "label": "Missing requirement?",
+     "sublabel": "clarify it"
+    }
+   ]
+  },
+  {
+   "start": 104.5,
+   "duration": 4.5,
+   "type": "quote_pull",
+   "text": "Someone who thinks, not someone who only complains.",
+   "eyebrow": "One small habit"
+  },
+  {
+   "start": 109.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Proof",
+   "eyebrow": "Part 4",
+   "numeral": "04",
+   "section": 4
+  },
+  {
+   "start": 112.5,
+   "duration": 8.2,
+   "type": "checklist",
+   "text": "Attach proof",
+   "items": [
+    {
+     "label": "Screenshot or recording",
+     "state": "yes"
+    },
+    {
+     "label": "Exact error text",
+     "state": "yes"
+    },
+    {
+     "label": "Browser, version, time",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 121,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Where you saw it",
+   "side": "right"
+  },
+  {
+   "start": 125.4,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Time → matching logs",
+   "side": "left"
+  },
+  {
+   "start": 129,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "One warning",
+   "side": "right"
+  },
+  {
+   "start": 131.2,
+   "duration": 4.7,
+   "type": "big_statement",
+   "text": "Blur private data first",
+   "eyebrow": "Blur"
+  },
+  {
+   "start": 136.3,
+   "duration": 5.7,
+   "type": "quote_pull",
+   "text": "Private data in a ticket can get you in trouble.",
+   "eyebrow": "The trap"
+  },
+  {
+   "start": 142.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Before you send",
+   "eyebrow": "Final checks",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 146.1,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Check 1: duplicates",
+   "side": "left"
+  },
+  {
+   "start": 150.2,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Duplicate? Add your steps",
+   "side": "right"
+  },
+  {
+   "start": 153.9,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Check 2: repeat it",
+   "side": "left"
+  },
+  {
+   "start": 157.6,
+   "duration": 9.4,
+   "type": "checklist",
+   "text": "Three checks",
+   "items": [
+    {
+     "label": "Search for duplicates",
+     "state": "yes"
+    },
+    {
+     "label": "Repeat the steps once",
+     "state": "yes"
+    },
+    {
+     "label": "Send to the right place",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 167.3,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Calm and factual",
+   "side": "left"
+  },
+  {
+   "start": 169.2,
+   "duration": 2.2,
+   "type": "side_note",
+   "text": "Facts, not blame",
+   "side": "right"
+  },
+  {
+   "start": 172,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "A good bug report",
+   "items": [
+    {
+     "label": "Clear title",
+     "sublabel": ""
+    },
+    {
+     "label": "Numbered steps",
+     "sublabel": ""
+    },
+    {
+     "label": "Expected vs actual",
+     "sublabel": ""
+    },
+    {
+     "label": "Proof",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 179.3,
+   "duration": 3.9,
+   "type": "quote_pull",
+   "text": "Write it so a stranger can repeat it.",
+   "eyebrow": "Fixed first"
+  },
+  {
+   "start": 183.5,
+   "duration": 6,
+   "type": "quote_pull",
+   "text": "What is the strangest bug you have ever found?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 190,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/phone-wait.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 7.6,
+   "index": 0
+  },
+  {
+   "start": 7.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "4 PARTS",
+    "label": "developers fix first"
+   },
+   "end": 12,
+   "index": 1
+  },
+  {
+   "start": 12,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 19.4,
+   "index": 2
+  },
+  {
+   "start": 19.4,
+   "kind": "broll",
+   "src": "assets/broll/laptop-typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 27,
+   "index": 3
+  },
+  {
+   "start": 27,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 Qs",
+    "label": "for one vague report"
+   },
+   "end": 31,
+   "index": 4
+  },
+  {
+   "start": 31,
+   "kind": "broll",
+   "src": "assets/broll/team-table.mp4",
+   "media_start": 5,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 37.7,
+   "index": 5
+  },
+  {
+   "start": 37.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 43.4,
+   "index": 6
+  },
+  {
+   "start": 43.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 46.5,
+   "index": 7
+  },
+  {
+   "start": 46.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 49.6,
+   "index": 8
+  },
+  {
+   "start": 49.6,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 57.4,
+   "index": 9
+  },
+  {
+   "start": 57.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 60.6,
+   "index": 10
+  },
+  {
+   "start": 60.6,
+   "kind": "broll",
+   "src": "assets/broll/keys-white.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 69,
+   "index": 11
+  },
+  {
+   "start": 69,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "STEPS",
+    "label": "a stranger can repeat"
+   },
+   "end": 72.1,
+   "index": 12
+  },
+  {
+   "start": 72.1,
+   "kind": "broll",
+   "src": "assets/broll/desk-notes.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 77.6,
+   "index": 13
+  },
+  {
+   "start": 77.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 80.9,
+   "index": 14
+  },
+  {
+   "start": 80.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "EXPECTED",
+    "label": "vs ACTUAL"
+   },
+   "end": 83.6,
+   "index": 15
+  },
+  {
+   "start": 83.6,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 7,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 90.2,
+   "index": 16
+  },
+  {
+   "start": 90.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 97.2,
+   "index": 17
+  },
+  {
+   "start": 97.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "10 SEC",
+    "label": "bug or missing requirement"
+   },
+   "end": 104.2,
+   "index": 18
+  },
+  {
+   "start": 104.2,
+   "kind": "broll",
+   "src": "assets/broll/keys-white.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 109,
+   "index": 19
+  },
+  {
+   "start": 109,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 112.4,
+   "index": 20
+  },
+  {
+   "start": 112.4,
+   "kind": "broll",
+   "src": "assets/broll/laptop-typing.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 121,
+   "index": 21
+  },
+  {
+   "start": 121,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "LOGS",
+    "label": "match the time"
+   },
+   "end": 129,
+   "index": 22
+  },
+  {
+   "start": 129,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 136,
+   "index": 23
+  },
+  {
+   "start": 136,
+   "kind": "broll",
+   "src": "assets/broll/desk-notes.mp4",
+   "media_start": 7,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 142.5,
+   "index": 24
+  },
+  {
+   "start": 142.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 145.9,
+   "index": 25
+  },
+  {
+   "start": 145.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 CHECKS",
+    "label": "before you send"
+   },
+   "end": 153.8,
+   "index": 26
+  },
+  {
+   "start": 153.8,
+   "kind": "broll",
+   "src": "assets/broll/team-table.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 163,
+   "index": 27
+  },
+  {
+   "start": 163,
+   "kind": "broll",
+   "src": "assets/broll/laptop-typing.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 171.5,
+   "index": 28
+  },
+  {
+   "start": 171.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 179.2,
+   "index": 29
+  },
+  {
+   "start": 179.2,
+   "kind": "broll",
+   "src": "assets/broll/keys-white.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 183.4,
+   "index": 30
+  },
+  {
+   "start": 183.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "your strangest bug"
+   },
+   "end": 190,
+   "index": 31
+  },
+  {
+   "start": 190,
+   "kind": "broll",
+   "src": "assets/broll/desk-notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 194.5,
+   "index": 32
+  }
+ ],
+ "camera_moves": []
+}

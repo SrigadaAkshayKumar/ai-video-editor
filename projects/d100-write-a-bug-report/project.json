@@ -1,0 +1,102 @@
+{
+  "name": "d100-write-a-bug-report",
+  "createdAt": "2026-12-01T11:57:48.949Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d100-write-a-bug-report/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d100/d100-voice.wav",
+    "duration": 198.680042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d100-write-a-bug-report/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d100/d100_write_a_bug_report_voiceover.txt",
+    "words": 650,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d100-write-a-bug-report/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Part",
+    "Write"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 19.15,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-01T11:59:31.424Z",
+      "words": 574,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-01T12:01:56.704Z",
+      "segments": 14,
+      "kept": 194.5
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-01T12:33:55.413Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d100-write-a-bug-report/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-01T12:33:55.556Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-01T12:33:55.596Z",
+      "groups": 174
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-01T12:33:56.510Z",
+      "music": 0,
+      "sfx": 28
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-01T12:38:39.644Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d100-write-a-bug-report/output/final-16x9.mp4",
+      "duration": 204.539
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.991033,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d100-write-a-bug-report/work/cleancut.wav",
+    "duration": 194.500125,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
