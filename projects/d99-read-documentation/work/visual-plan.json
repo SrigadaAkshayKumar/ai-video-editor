@@ -1,0 +1,642 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.85,
+   "type": "title_slide",
+   "text": "Read any docs",
+   "eyebrow": "Crack IT · Day 99",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 5.3,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "50 screens, zero clue",
+   "side": "left"
+  },
+  {
+   "start": 8,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "New tool, library, framework",
+   "side": "right"
+  },
+  {
+   "start": 14,
+   "duration": 6.5,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "current_step": 1,
+   "items": [
+    {
+     "label": "Getting started"
+    },
+    {
+     "label": "Run the example"
+    },
+    {
+     "label": "Look up one name"
+    }
+   ]
+  },
+  {
+   "start": 21.3,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Docs are a map",
+   "eyebrow": "Why",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 24.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Reading it like a story",
+   "side": "left"
+  },
+  {
+   "start": 29,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Find your road",
+   "side": "right"
+  },
+  {
+   "start": 33.6,
+   "duration": 11.6,
+   "type": "flow_diagram",
+   "text": "Three parts",
+   "items": [
+    {
+     "label": "Getting started",
+     "sublabel": "first working example"
+    },
+    {
+     "label": "Guides",
+     "sublabel": "one topic at a time"
+    },
+    {
+     "label": "Reference",
+     "sublabel": "don't start here"
+    }
+   ]
+  },
+  {
+   "start": 45.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Reference first = lost",
+   "side": "left"
+  },
+  {
+   "start": 50,
+   "duration": 2.1,
+   "type": "side_note",
+   "text": "Looks serious, feels lost",
+   "side": "right"
+  },
+  {
+   "start": 52.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Start at getting started",
+   "eyebrow": "Step 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 56,
+   "duration": 10.4,
+   "type": "checklist",
+   "text": "Look for",
+   "items": [
+    {
+     "label": "Overview",
+     "state": "yes"
+    },
+    {
+     "label": "Quick start",
+     "state": "yes"
+    },
+    {
+     "label": "Tutorial",
+     "state": "yes"
+    },
+    {
+     "label": "Reference first",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 67,
+   "duration": 9.5,
+   "type": "quote_pull",
+   "text": "This tool helps me ___.",
+   "eyebrow": "The five-minute test"
+  },
+  {
+   "start": 77.2,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "One more thing: version",
+   "side": "left"
+  },
+  {
+   "start": 81.4,
+   "duration": 12.2,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Docs say v3",
+    "text": "Feature exists"
+   },
+   "right": {
+    "label": "Project uses v2",
+    "text": "Feature missing"
+   }
+  },
+  {
+   "start": 94.3,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Run the example",
+   "eyebrow": "Step 2",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 98.2,
+   "duration": 11.6,
+   "type": "flow_diagram",
+   "text": "Run it first",
+   "items": [
+    {
+     "label": "Copy",
+     "sublabel": "scratch file"
+    },
+    {
+     "label": "Run",
+     "sublabel": "unchanged"
+    },
+    {
+     "label": "Change",
+     "sublabel": "one thing"
+    },
+    {
+     "label": "Run again",
+     "sublabel": "watch it"
+    }
+   ]
+  },
+  {
+   "start": 110.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Watch what changes",
+   "side": "left"
+  },
+  {
+   "start": 113.8,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Seen beats read",
+   "side": "right"
+  },
+  {
+   "start": 118.2,
+   "duration": 7,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": " min",
+   "text": "of running beats an hour of reading"
+  },
+  {
+   "start": 125.6,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Fails? Read the error",
+   "side": "left"
+  },
+  {
+   "start": 130.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Look up one name",
+   "eyebrow": "Step 3",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 134.5,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Example: sendMessage",
+   "side": "left"
+  },
+  {
+   "start": 138.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Ctrl + F the exact name",
+   "side": "right"
+  },
+  {
+   "start": 141.9,
+   "duration": 6.4,
+   "type": "checklist",
+   "text": "Read only",
+   "items": [
+    {
+     "label": "Input",
+     "state": "yes"
+    },
+    {
+     "label": "Output",
+     "state": "yes"
+    },
+    {
+     "label": "Errors",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 148.7,
+   "duration": 3.5,
+   "type": "number_roll",
+   "value": 200,
+   "suffix": "",
+   "text": "other functions you can skip"
+  },
+  {
+   "start": 152.6,
+   "duration": 6.2,
+   "type": "quote_pull",
+   "text": "Docs are for looking up, not for reading.",
+   "eyebrow": "How seniors read"
+  },
+  {
+   "start": 159.2,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "One real task, one lookup",
+   "side": "left"
+  },
+  {
+   "start": 162,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Write it down",
+   "eyebrow": "The trap",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 166.5,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Learn it, then forget it",
+   "side": "left"
+  },
+  {
+   "start": 169.1,
+   "duration": 10.1,
+   "type": "checklist",
+   "text": "Your notes file",
+   "items": [
+    {
+     "label": "What the tool is for",
+     "state": "yes"
+    },
+    {
+     "label": "Smallest working example",
+     "state": "yes"
+    },
+    {
+     "label": "One mistake you made",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 179.9,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "The real benefit",
+   "side": "left"
+  },
+  {
+   "start": 182,
+   "duration": 12.6,
+   "type": "quote_pull",
+   "text": "I read the getting started page, ran the example, and I am stuck at this line.",
+   "eyebrow": "Ask your senior like this"
+  },
+  {
+   "start": 195.3,
+   "duration": 6.4,
+   "type": "number_roll",
+   "value": 15,
+   "suffix": " min",
+   "text": "one tool · three steps"
+  },
+  {
+   "start": 202.4,
+   "duration": 7.8,
+   "type": "checklist",
+   "text": "The 3 steps",
+   "items": [
+    {
+     "label": "Getting started + version",
+     "state": "yes"
+    },
+    {
+     "label": "Run it, change one thing",
+     "state": "yes"
+    },
+    {
+     "label": "Look up one name",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 210.8,
+   "duration": 8.1,
+   "type": "quote_pull",
+   "text": "Which tool are you learning, and where do you get stuck?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 219.4,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "I read every comment",
+   "side": "right"
+  },
+  {
+   "start": 224.3,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/woman-laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 7.6,
+   "index": 0
+  },
+  {
+   "start": 7.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 13.8,
+   "index": 1
+  },
+  {
+   "start": 13.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 STEPS",
+    "label": "about 15 minutes"
+   },
+   "end": 18.4,
+   "index": 2
+  },
+  {
+   "start": 18.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 21.1,
+   "index": 3
+  },
+  {
+   "start": 21.1,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 33.4,
+   "index": 4
+  },
+  {
+   "start": 33.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 PARTS",
+    "label": "start · guides · reference"
+   },
+   "end": 45.5,
+   "index": 5
+  },
+  {
+   "start": 45.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 52.3,
+   "index": 6
+  },
+  {
+   "start": 52.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 56,
+   "index": 7
+  },
+  {
+   "start": 56,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "OVERVIEW",
+    "label": "quick start · tutorial"
+   },
+   "end": 66.8,
+   "index": 8
+  },
+  {
+   "start": 66.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 76.8,
+   "index": 9
+  },
+  {
+   "start": 76.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 81,
+   "index": 10
+  },
+  {
+   "start": 81,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "VERSION",
+    "label": "match your project"
+   },
+   "end": 94.2,
+   "index": 11
+  },
+  {
+   "start": 94.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 98,
+   "index": 12
+  },
+  {
+   "start": 98,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 108.6,
+   "index": 13
+  },
+  {
+   "start": 108.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "1 CHANGE",
+    "label": "then run again"
+   },
+   "end": 118,
+   "index": 14
+  },
+  {
+   "start": 118,
+   "kind": "broll",
+   "src": "assets/broll/code-blur.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 125.4,
+   "index": 15
+  },
+  {
+   "start": 125.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 130.4,
+   "index": 16
+  },
+  {
+   "start": 130.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 134,
+   "index": 17
+  },
+  {
+   "start": 134,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "1 NAME",
+    "label": "exact match"
+   },
+   "end": 141.7,
+   "index": 18
+  },
+  {
+   "start": 141.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 THINGS",
+    "label": "input · output · errors"
+   },
+   "end": 148.5,
+   "index": 19
+  },
+  {
+   "start": 148.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "200",
+    "label": "functions to skip"
+   },
+   "end": 152.4,
+   "index": 20
+  },
+  {
+   "start": 152.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 161.8,
+   "index": 21
+  },
+  {
+   "start": 161.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 165.2,
+   "index": 22
+  },
+  {
+   "start": 165.2,
+   "kind": "broll",
+   "src": "assets/broll/notes-write.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 179.4,
+   "index": 23
+  },
+  {
+   "start": 179.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 195.1,
+   "index": 24
+  },
+  {
+   "start": 195.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "15 MIN",
+    "label": "one tool, this week"
+   },
+   "end": 201.9,
+   "index": 25
+  },
+  {
+   "start": 201.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 210.4,
+   "index": 26
+  },
+  {
+   "start": 210.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 228.56,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}

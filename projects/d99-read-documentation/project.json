@@ -1,0 +1,103 @@
+{
+  "name": "d99-read-documentation",
+  "createdAt": "2026-12-01T10:01:50.177Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d99-read-documentation/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d99/d99-voice.wav",
+    "duration": 234.560042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d99-read-documentation/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d99/d99_read_documentation_voiceover.txt",
+    "words": 763,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d99-read-documentation/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Start",
+    "Read",
+    "Run"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.9,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-01T10:03:29.041Z",
+      "words": 759,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-01T10:03:33.677Z",
+      "segments": 21,
+      "kept": 228.567
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-01T10:36:03.220Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d99-read-documentation/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-01T10:36:19.028Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-01T10:36:19.061Z",
+      "groups": 202
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-01T10:36:25.946Z",
+      "music": 0,
+      "sfx": 20
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-01T10:39:41.586Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d99-read-documentation/output/final-16x9.mp4",
+      "duration": 238.57
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.988646,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d99-read-documentation/work/cleancut.wav",
+    "duration": 228.560042,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
