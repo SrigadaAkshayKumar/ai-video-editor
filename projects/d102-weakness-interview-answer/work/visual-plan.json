@@ -1,0 +1,782 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.95,
+   "type": "title_slide",
+   "text": "Your biggest weakness?",
+   "eyebrow": "Crack IT · Day 102",
+   "style_hint": "3 steps to a safe answer"
+  },
+  {
+   "start": 4.3,
+   "duration": 4.6,
+   "type": "quote_pull",
+   "text": "I am a perfectionist.",
+   "eyebrow": "Everyone says this"
+  },
+  {
+   "start": 9.9,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Interview coming up",
+   "side": "left"
+  },
+  {
+   "start": 12.7,
+   "duration": 5.1,
+   "type": "flow_diagram",
+   "text": "The 3-step formula",
+   "items": [
+    {
+     "label": "1 Real but small",
+     "sublabel": ""
+    },
+    {
+     "label": "2 Show the fix",
+     "sublabel": ""
+    },
+    {
+     "label": "3 ?",
+     "sublabel": "most forget"
+    }
+   ]
+  },
+  {
+   "start": 18,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "Step 3 is the one you forget",
+   "eyebrow": "forget"
+  },
+  {
+   "start": 21.54,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they ask",
+   "eyebrow": "The question",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 24.8,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Not to catch you out",
+   "side": "left"
+  },
+  {
+   "start": 26.95,
+   "duration": 4.15,
+   "type": "checklist",
+   "text": "They check three things",
+   "items": [
+    {
+     "label": "Self awareness",
+     "state": "yes"
+    },
+    {
+     "label": "Takes feedback",
+     "state": "yes"
+    },
+    {
+     "label": "Keeps improving",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 31.5,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "No weakness = will not listen",
+   "side": "left"
+  },
+  {
+   "start": 37.1,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Show you notice gaps",
+   "side": "left"
+  },
+  {
+   "start": 40.6,
+   "duration": 4.3,
+   "type": "flow_diagram",
+   "text": "What managers want",
+   "items": [
+    {
+     "label": "Notice the gap",
+     "sublabel": ""
+    },
+    {
+     "label": "Fix it",
+     "sublabel": ""
+    },
+    {
+     "label": "Ready to learn",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 45,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Real but small",
+   "eyebrow": "Step one",
+   "numeral": "",
+   "section": 1
+  },
+  {
+   "start": 48.3,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "True, and small",
+   "side": "left"
+  },
+  {
+   "start": 51.4,
+   "duration": 8.7,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Safe picks",
+   "items": [
+    {
+     "label": "Hesitate to ask questions"
+    },
+    {
+     "label": "Nervous in large groups"
+    },
+    {
+     "label": "Too long on small details"
+    }
+   ]
+  },
+  {
+   "start": 60.7,
+   "duration": 4.1,
+   "type": "big_statement",
+   "text": "Never attack the job itself",
+   "eyebrow": "job"
+  },
+  {
+   "start": 65.1,
+   "duration": 8.6,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "Safe",
+    "text": "Hesitate to ask"
+   },
+   "right": {
+    "label": "Red flag",
+    "text": "Cannot code. Always late"
+   }
+  },
+  {
+   "start": 74.1,
+   "duration": 4.7,
+   "type": "keyword_chip",
+   "text": "Fake: I work too hard",
+   "side": "right"
+  },
+  {
+   "start": 79.07,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Show the fix",
+   "eyebrow": "Step two",
+   "numeral": "",
+   "section": 2
+  },
+  {
+   "start": 82.4,
+   "duration": 5.7,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "No action",
+    "text": "Sounds like an excuse"
+   },
+   "right": {
+    "label": "With a fix",
+    "text": "Sounds like growth"
+   }
+  },
+  {
+   "start": 89.4,
+   "duration": 5,
+   "type": "quote_pull",
+   "text": "I used to hesitate to ask questions. I noticed I was losing hours.",
+   "eyebrow": "Sample answer"
+  },
+  {
+   "start": 94.6,
+   "duration": 5,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " min",
+   "text": "try on my own first"
+  },
+  {
+   "start": 99.8,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Then ask my senior",
+   "side": "right"
+  },
+  {
+   "start": 102.3,
+   "duration": 5.5,
+   "type": "flow_diagram",
+   "text": "The pattern",
+   "items": [
+    {
+     "label": "Problem",
+     "sublabel": ""
+    },
+    {
+     "label": "What I noticed",
+     "sublabel": ""
+    },
+    {
+     "label": "What I do now",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 108.3,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Practise out loud",
+   "side": "left"
+  },
+  {
+   "start": 111.2,
+   "duration": 2.7,
+   "type": "side_note",
+   "text": "Not in your head",
+   "side": "right"
+  },
+  {
+   "start": 114.15,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Say it, then stop",
+   "eyebrow": "Step three",
+   "numeral": "",
+   "section": 3
+  },
+  {
+   "start": 119.6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Then they keep going",
+   "side": "right"
+  },
+  {
+   "start": 122.4,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Do not keep adding",
+   "side": "left"
+  },
+  {
+   "start": 126.2,
+   "duration": 5.1,
+   "type": "flow_diagram",
+   "text": "Under 45 seconds",
+   "items": [
+    {
+     "label": "Weakness",
+     "sublabel": ""
+    },
+    {
+     "label": "Fix",
+     "sublabel": ""
+    },
+    {
+     "label": "Stop",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 131.6,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Smile. Wait.",
+   "side": "left"
+  },
+  {
+   "start": 133.6,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Calm pause = confidence",
+   "side": "right"
+  },
+  {
+   "start": 136,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "No sympathy",
+   "side": "left"
+  },
+  {
+   "start": 138.6,
+   "duration": 4.5,
+   "type": "quote_pull",
+   "text": "I know this is bad.",
+   "eyebrow": "Do not say this"
+  },
+  {
+   "start": 143.47,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Your homework",
+   "eyebrow": "This week",
+   "numeral": "",
+   "section": 4
+  },
+  {
+   "start": 146.8,
+   "duration": 5.3,
+   "type": "checklist",
+   "text": "This week",
+   "items": [
+    {
+     "label": "Write 3 true weaknesses",
+     "state": "yes"
+    },
+    {
+     "label": "Pick the smallest",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 152.3,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Three sentences",
+   "side": "left"
+  },
+  {
+   "start": 154.9,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Say it twice. Time it",
+   "side": "right"
+  },
+  {
+   "start": 157.3,
+   "duration": 2.7,
+   "type": "number_roll",
+   "value": 45,
+   "suffix": " sec",
+   "text": "under this: ready"
+  },
+  {
+   "start": 160.5,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Same answer, follow-ups",
+   "side": "left"
+  },
+  {
+   "start": 164.1,
+   "duration": 2.9,
+   "type": "quote_pull",
+   "text": "Tell me about a time you made a mistake.",
+   "eyebrow": "Follow-up"
+  },
+  {
+   "start": 167.2,
+   "duration": 5.3,
+   "type": "checklist",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Real but small",
+     "state": "yes"
+    },
+    {
+     "label": "Show the fix",
+     "state": "yes"
+    },
+    {
+     "label": "Then stop",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 172.66,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Your turn",
+   "eyebrow": "Comment",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 175.95,
+   "duration": 2.35,
+   "type": "keyword_chip",
+   "text": "Strong or risky?",
+   "side": "right"
+  },
+  {
+   "start": 178.5,
+   "duration": 3.9,
+   "type": "quote_pull",
+   "text": "weakness",
+   "eyebrow": "Write this word"
+  },
+  {
+   "start": 183.7,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office-desks.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 4.18,
+   "index": 0
+  },
+  {
+   "start": 4.18,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1000×",
+    "label": "same answer heard"
+   },
+   "end": 9.72,
+   "index": 1
+  },
+  {
+   "start": 9.72,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "to a safe answer"
+   },
+   "end": 18.4,
+   "index": 2
+  },
+  {
+   "start": 18.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "most forget it"
+   },
+   "end": 21.54,
+   "index": 3
+  },
+  {
+   "start": 21.54,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 26.91,
+   "index": 4
+  },
+  {
+   "start": 26.91,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 THINGS",
+    "label": "they look for"
+   },
+   "end": 31.27,
+   "index": 5
+  },
+  {
+   "start": 31.27,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 36.94,
+   "index": 6
+  },
+  {
+   "start": 36.94,
+   "kind": "broll",
+   "src": "assets/broll/manager-feedback.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 44.99,
+   "index": 7
+  },
+  {
+   "start": 44.99,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 48.2,
+   "index": 8
+  },
+  {
+   "start": 48.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "REAL",
+    "label": "but small"
+   },
+   "end": 55.5,
+   "index": 9
+  },
+  {
+   "start": 55.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SAFE",
+    "label": "small and true"
+   },
+   "end": 60.6,
+   "index": 10
+  },
+  {
+   "start": 60.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NOT",
+    "label": "the job itself"
+   },
+   "end": 65,
+   "index": 11
+  },
+  {
+   "start": 65,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SAFE",
+    "label": "vs red flag"
+   },
+   "end": 74,
+   "index": 12
+  },
+  {
+   "start": 74,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "FAKE",
+    "label": "seen in 2 seconds"
+   },
+   "end": 79.07,
+   "index": 13
+  },
+  {
+   "start": 79.07,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 82.4,
+   "index": 14
+  },
+  {
+   "start": 82.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "FIX",
+    "label": "not an excuse"
+   },
+   "end": 88.25,
+   "index": 15
+  },
+  {
+   "start": 88.25,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 94.5,
+   "index": 16
+  },
+  {
+   "start": 94.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "30 MIN",
+    "label": "try alone, then ask"
+   },
+   "end": 102.15,
+   "index": 17
+  },
+  {
+   "start": 102.15,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 SHORT",
+    "label": "sentences"
+   },
+   "end": 108.2,
+   "index": 18
+  },
+  {
+   "start": 108.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "OUT LOUD",
+    "label": "not in your head"
+   },
+   "end": 114.15,
+   "index": 19
+  },
+  {
+   "start": 114.15,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 117.4,
+   "index": 20
+  },
+  {
+   "start": 117.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STOP",
+    "label": "talking"
+   },
+   "end": 126.1,
+   "index": 21
+  },
+  {
+   "start": 126.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "45 SEC",
+    "label": "whole answer"
+   },
+   "end": 131.4,
+   "index": 22
+  },
+  {
+   "start": 131.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "PAUSE",
+    "label": "shows confidence"
+   },
+   "end": 135.8,
+   "index": 23
+  },
+  {
+   "start": 135.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO",
+    "label": "sympathy"
+   },
+   "end": 143.47,
+   "index": 24
+  },
+  {
+   "start": 143.47,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 146.8,
+   "index": 25
+  },
+  {
+   "start": 146.8,
+   "kind": "broll",
+   "src": "assets/broll/typing-hands.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 157.2,
+   "index": 26
+  },
+  {
+   "start": 157.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "45 SEC",
+    "label": "under it = ready"
+   },
+   "end": 160.4,
+   "index": 27
+  },
+  {
+   "start": 160.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAME",
+    "label": "answer, follow-ups"
+   },
+   "end": 167.13,
+   "index": 28
+  },
+  {
+   "start": 167.13,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "recap"
+   },
+   "end": 172.66,
+   "index": 29
+  },
+  {
+   "start": 172.66,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 175.9,
+   "index": 30
+  },
+  {
+   "start": 175.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ONE LINE",
+    "label": "comment yours"
+   },
+   "end": 183.6,
+   "index": 31
+  },
+  {
+   "start": 183.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 188.62,
+   "index": 32
+  }
+ ],
+ "camera_moves": []
+}
