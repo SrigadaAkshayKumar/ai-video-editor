@@ -1,0 +1,839 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.75,
+   "type": "title_slide",
+   "text": "How long will this take?",
+   "eyebrow": "Crack IT · Day 101",
+   "style_hint": "3 steps to an estimate you can keep"
+  },
+  {
+   "start": 4,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Three days later",
+   "side": "right"
+  },
+  {
+   "start": 6.2,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "For every new fresher",
+   "side": "left"
+  },
+  {
+   "start": 9.5,
+   "duration": 4.2,
+   "type": "flow_diagram",
+   "text": "Three-step estimate",
+   "items": [
+    {
+     "label": "1 Break it down",
+     "sublabel": ""
+    },
+    {
+     "label": "2 Add a buffer",
+     "sublabel": ""
+    },
+    {
+     "label": "3 ?",
+     "sublabel": "saves you"
+    }
+   ]
+  },
+  {
+   "start": 13.95,
+   "duration": 3.35,
+   "type": "big_statement",
+   "text": "Step 3 saves you",
+   "eyebrow": "The third step"
+  },
+  {
+   "start": 17.95,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why it feels scary",
+   "eyebrow": "The problem",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 21.3,
+   "duration": 1.4,
+   "type": "keyword_chip",
+   "text": "Teacher set the deadline",
+   "side": "left"
+  },
+  {
+   "start": 22.9,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "At work, you guess",
+   "side": "right"
+  },
+  {
+   "start": 25.6,
+   "duration": 4.5,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Guess",
+    "text": "1 day, best case"
+   },
+   "right": {
+    "label": "Reality",
+    "text": "3 days"
+   }
+  },
+  {
+   "start": 30.3,
+   "duration": 5.2,
+   "type": "matrix_grid",
+   "text": "Something goes wrong",
+   "items": [
+    {
+     "label": "Setup fails"
+    },
+    {
+     "label": "Teammate on leave"
+    },
+    {
+     "label": "Task is bigger"
+    }
+   ]
+  },
+  {
+   "start": 36.1,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Ravi, second week",
+   "side": "left"
+  },
+  {
+   "start": 38.7,
+   "duration": 7.6,
+   "type": "timeline",
+   "side": "right",
+   "text": "Ravi's day",
+   "items": [
+    {
+     "label": "One hour",
+     "sublabel": "his estimate"
+    },
+    {
+     "label": "Setup fails",
+     "sublabel": "morning lost"
+    },
+    {
+     "label": "Review comments",
+     "sublabel": "more work"
+    },
+    {
+     "label": "No update",
+     "sublabel": "manager asks"
+    }
+   ]
+  },
+  {
+   "start": 46.8,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Ravi had no update",
+   "side": "right"
+  },
+  {
+   "start": 51,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Longer estimate: fine",
+   "side": "left"
+  },
+  {
+   "start": 54.6,
+   "duration": 2.4,
+   "type": "big_statement",
+   "text": "A surprise on the last day",
+   "eyebrow": "The real problem"
+  },
+  {
+   "start": 57.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Break it down",
+   "eyebrow": "Step one",
+   "numeral": "",
+   "section": 1
+  },
+  {
+   "start": 60.9,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "No number yet",
+   "side": "left"
+  },
+  {
+   "start": 63.1,
+   "duration": 3.4,
+   "type": "quote_pull",
+   "text": "Let me check and come back in thirty minutes.",
+   "eyebrow": "Say this"
+  },
+  {
+   "start": 66.8,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "A normal answer",
+   "side": "left"
+  },
+  {
+   "start": 68.9,
+   "duration": 6.7,
+   "type": "checklist",
+   "text": "Write the pieces",
+   "items": [
+    {
+     "label": "Understand the problem",
+     "state": "yes"
+    },
+    {
+     "label": "Set up the code",
+     "state": "yes"
+    },
+    {
+     "label": "Make the change",
+     "state": "yes"
+    },
+    {
+     "label": "Test it",
+     "state": "yes"
+    },
+    {
+     "label": "Send for review",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 76,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "A rough time per piece",
+   "side": "left"
+  },
+  {
+   "start": 79,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Add up: one day",
+   "side": "right"
+  },
+  {
+   "start": 82.55,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Add a buffer",
+   "eyebrow": "Step two",
+   "numeral": "",
+   "section": 2
+  },
+  {
+   "start": 85.9,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Add about half",
+   "side": "right"
+  },
+  {
+   "start": 91.5,
+   "duration": 4.7,
+   "type": "bar_chart",
+   "side": "right",
+   "text": "Days to tell your manager",
+   "items": [
+    {
+     "label": "Work",
+     "value": 2
+    },
+    {
+     "label": "Buffer",
+     "value": 1
+    },
+    {
+     "label": "Say",
+     "value": 3
+    }
+   ]
+  },
+  {
+   "start": 96.4,
+   "duration": 3.4,
+   "type": "quote_pull",
+   "text": "Two days of work, plus one day in case it takes longer.",
+   "eyebrow": "Explain it in one line"
+  },
+  {
+   "start": 100.2,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Sounds like planning",
+   "side": "left"
+  },
+  {
+   "start": 103.1,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Seniors trust planners",
+   "side": "right"
+  },
+  {
+   "start": 105.95,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Warn early",
+   "eyebrow": "Step three",
+   "numeral": "",
+   "section": 3
+  },
+  {
+   "start": 109.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Halfway: check yourself",
+   "side": "left"
+  },
+  {
+   "start": 113.1,
+   "duration": 3.9,
+   "type": "flow_diagram",
+   "text": "Early warning",
+   "items": [
+    {
+     "label": "Halfway check",
+     "sublabel": ""
+    },
+    {
+     "label": "Behind?",
+     "sublabel": ""
+    },
+    {
+     "label": "Message that day",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 117.2,
+   "duration": 9.3,
+   "type": "quote_pull",
+   "text": "Testing is taking longer than planned. I now expect to finish tomorrow afternoon instead of today evening. Is that fine, or should I get help?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 126.9,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "New time, then ask",
+   "side": "left"
+  },
+  {
+   "start": 131.3,
+   "duration": 2.8,
+   "type": "flow_diagram",
+   "text": "The message gives",
+   "items": [
+    {
+     "label": "New time",
+     "sublabel": ""
+    },
+    {
+     "label": "The reason",
+     "sublabel": ""
+    },
+    {
+     "label": "Way forward",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 134.3,
+   "duration": 5.6,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "Early warning",
+    "text": "A small problem"
+   },
+   "right": {
+    "label": "No warning",
+    "text": "A big problem"
+   }
+  },
+  {
+   "start": 140.15,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Three traps",
+   "eyebrow": "Avoid these",
+   "numeral": "",
+   "section": 4
+  },
+  {
+   "start": 143.4,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Trap 1: fear-yes",
+   "side": "left"
+  },
+  {
+   "start": 146.5,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "A wrong yes is a bigger no",
+   "side": "right"
+  },
+  {
+   "start": 150.5,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Trap 2: silence",
+   "side": "right"
+  },
+  {
+   "start": 154.5,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Trap 3: no review",
+   "side": "left"
+  },
+  {
+   "start": 157.8,
+   "duration": 3.5,
+   "type": "checklist",
+   "text": "After every task",
+   "items": [
+    {
+     "label": "Compare guess vs real time",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 161.5,
+   "duration": 4.1,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": "",
+   "text": "tasks, then estimates sharpen"
+  },
+  {
+   "start": 165.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Recap",
+   "eyebrow": "Three steps",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 169,
+   "duration": 5.9,
+   "type": "checklist",
+   "text": "Your estimate",
+   "items": [
+    {
+     "label": "Break it down",
+     "state": "yes"
+    },
+    {
+     "label": "Add a buffer",
+     "state": "yes"
+    },
+    {
+     "label": "Warn early",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 175.2,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Tell me in the comments",
+   "side": "right"
+  },
+  {
+   "start": 178,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "How long will this take?",
+   "side": "left"
+  },
+  {
+   "start": 180.1,
+   "duration": 2.7,
+   "type": "quote_pull",
+   "text": "Your wrong answer, one line",
+   "eyebrow": "Write it below"
+  },
+  {
+   "start": 183.2,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office-man.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 3.86,
+   "index": 0
+  },
+  {
+   "start": 3.86,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 HOUR",
+    "label": "the guess"
+   },
+   "end": 6.02,
+   "index": 1
+  },
+  {
+   "start": 6.02,
+   "kind": "broll",
+   "src": "assets/broll/laptop-top.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 9.26,
+   "index": 2
+  },
+  {
+   "start": 9.26,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "to a safe estimate"
+   },
+   "end": 17.87,
+   "index": 3
+  },
+  {
+   "start": 17.87,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WHY",
+    "label": "so scary?"
+   },
+   "end": 20.22,
+   "index": 4
+  },
+  {
+   "start": 20.22,
+   "kind": "broll",
+   "src": "assets/broll/desk-team.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 25.41,
+   "index": 5
+  },
+  {
+   "start": 25.41,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 DAYS",
+    "label": "not the 1 you guessed"
+   },
+   "end": 35.62,
+   "index": 6
+  },
+  {
+   "start": 35.62,
+   "kind": "broll",
+   "src": "assets/broll/code-screen.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 38.53,
+   "index": 7
+  },
+  {
+   "start": 38.53,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "ONE HOUR",
+    "label": "became a whole day"
+   },
+   "end": 46.48,
+   "index": 8
+  },
+  {
+   "start": 46.48,
+   "kind": "broll",
+   "src": "assets/broll/laptop-top.mp4",
+   "media_start": 10,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 50.87,
+   "index": 9
+  },
+  {
+   "start": 50.87,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 57.12,
+   "index": 10
+  },
+  {
+   "start": 57.12,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 60.68,
+   "index": 11
+  },
+  {
+   "start": 60.68,
+   "kind": "broll",
+   "src": "assets/broll/watch.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 66.62,
+   "index": 12
+  },
+  {
+   "start": 66.62,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "5 PIECES",
+    "label": "before any number"
+   },
+   "end": 75.8,
+   "index": 13
+  },
+  {
+   "start": 75.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 HOUR",
+    "label": "often = 1 DAY"
+   },
+   "end": 82.45,
+   "index": 14
+  },
+  {
+   "start": 82.45,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 85.5,
+   "index": 15
+  },
+  {
+   "start": 85.5,
+   "kind": "broll",
+   "src": "assets/broll/clocks.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 91.33,
+   "index": 16
+  },
+  {
+   "start": 91.33,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "2 + 1",
+    "label": "work plus buffer"
+   },
+   "end": 99.9,
+   "index": 17
+  },
+  {
+   "start": 99.9,
+   "kind": "broll",
+   "src": "assets/broll/office-man.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 105.89,
+   "index": 18
+  },
+  {
+   "start": 105.89,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 109.4,
+   "index": 19
+  },
+  {
+   "start": 109.4,
+   "kind": "broll",
+   "src": "assets/broll/laptop-top.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 112.95,
+   "index": 20
+  },
+  {
+   "start": 112.95,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "HALFWAY",
+    "label": "check yourself"
+   },
+   "end": 117.13,
+   "index": 21
+  },
+  {
+   "start": 117.13,
+   "kind": "broll",
+   "src": "assets/broll/clocks.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 131.13,
+   "index": 22
+  },
+  {
+   "start": 131.13,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "EARLY",
+    "label": "beats late"
+   },
+   "end": 140.07,
+   "index": 23
+  },
+  {
+   "start": 140.07,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 142.22,
+   "index": 24
+  },
+  {
+   "start": 142.22,
+   "kind": "broll",
+   "src": "assets/broll/desk-team.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 150.23,
+   "index": 25
+  },
+  {
+   "start": 150.23,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 DAYS",
+    "label": "of silence"
+   },
+   "end": 154.35,
+   "index": 26
+  },
+  {
+   "start": 154.35,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "NO REVIEW",
+    "label": "same mistakes"
+   },
+   "end": 157.6,
+   "index": 27
+  },
+  {
+   "start": 157.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 MIN",
+    "label": "compare guess vs real"
+   },
+   "end": 165.76,
+   "index": 28
+  },
+  {
+   "start": 165.76,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 169,
+   "index": 29
+  },
+  {
+   "start": 169,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "break · buffer · warn"
+   },
+   "end": 175,
+   "index": 30
+  },
+  {
+   "start": 175,
+   "kind": "broll",
+   "src": "assets/broll/office-man.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 180.03,
+   "index": 31
+  },
+  {
+   "start": 180.03,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 182.92,
+   "index": 32
+  },
+  {
+   "start": 182.92,
+   "kind": "broll",
+   "src": "assets/broll/laptop-top.mp4",
+   "media_start": 30,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 187.63,
+   "index": 33
+  }
+ ],
+ "camera_moves": []
+}

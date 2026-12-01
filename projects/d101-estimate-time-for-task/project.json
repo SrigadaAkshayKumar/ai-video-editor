@@ -1,0 +1,102 @@
+{
+  "name": "d101-estimate-time-for-task",
+  "createdAt": "2026-12-01T13:50:57.497Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d101-estimate-time-for-task/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d101/d101-voice.wav",
+    "duration": 190.74,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d101-estimate-time-for-task/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d101/d101_estimate_time_for_task_voiceover.txt",
+    "words": 656,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d101-estimate-time-for-task/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Take Ravi",
+    "Trap"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 17.64,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-01T13:51:51.508Z",
+      "words": 654,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-01T13:51:57.776Z",
+      "segments": 10,
+      "kept": 187.633
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-01T14:08:16.911Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d101-estimate-time-for-task/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-01T14:08:23.404Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-01T14:08:23.428Z",
+      "groups": 175
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-01T14:08:23.980Z",
+      "music": 0,
+      "sfx": 36
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-01T14:10:10.420Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d101-estimate-time-for-task/output/final-16x9.mp4",
+      "duration": 197.68
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.929777,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d101-estimate-time-for-task/work/cleancut.wav",
+    "duration": 187.633167,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
