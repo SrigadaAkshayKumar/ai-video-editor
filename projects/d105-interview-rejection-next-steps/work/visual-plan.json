@@ -1,0 +1,810 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Rejected in an interview?",
+   "eyebrow": "Crack IT · Day 105",
+   "style_hint": "3 steps for the next 48 hours"
+  },
+  {
+   "start": 5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "We regret to inform you",
+   "side": "left"
+  },
+  {
+   "start": 8.6,
+   "duration": 7.2,
+   "type": "flow_diagram",
+   "text": "A three step plan",
+   "items": [
+    {
+     "label": "Write",
+     "sublabel": "it down"
+    },
+    {
+     "label": "Pattern",
+     "sublabel": "find it"
+    },
+    {
+     "label": "Ask",
+     "sublabel": "for feedback"
+    }
+   ]
+  },
+  {
+   "start": 16.2,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "No → a better yes",
+   "side": "left"
+  },
+  {
+   "start": 19.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "First reaction",
+   "eyebrow": "Section 01",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 22.9,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Replay it all night",
+   "side": "right"
+  },
+  {
+   "start": 26,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Stop applying",
+   "side": "left"
+  },
+  {
+   "start": 30,
+   "duration": 4.8,
+   "type": "stat_trio",
+   "text": "One interview is one sample",
+   "items": [
+    {
+     "value": 30,
+     "label": "minutes"
+    },
+    {
+     "value": 1,
+     "label": "day"
+    },
+    {
+     "value": 1,
+     "label": "panel"
+    }
+   ]
+  },
+  {
+   "start": 36,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "Not your whole ability",
+   "side": "right"
+  },
+  {
+   "start": 41,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Remember it while fresh",
+   "side": "left"
+  },
+  {
+   "start": 49,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Write it down",
+   "eyebrow": "Step 01",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 52.4,
+   "duration": 4.6,
+   "type": "checklist",
+   "text": "Within two hours",
+   "items": [
+    {
+     "label": "List the questions",
+     "state": "yes"
+    },
+    {
+     "label": "Mark each one",
+     "state": "yes"
+    },
+    {
+     "label": "Note hardest round",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 57.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Answered well",
+   "side": "right"
+  },
+  {
+   "start": 61,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Could not answer",
+   "side": "left"
+  },
+  {
+   "start": 63.3,
+   "duration": 4.9,
+   "type": "keyword_chip",
+   "text": "Hardest round · Lost confidence",
+   "side": "right"
+  },
+  {
+   "start": 68.6,
+   "duration": 4.4,
+   "type": "number_roll",
+   "value": 2,
+   "suffix": " hours",
+   "text": "then the feelings fade"
+  },
+  {
+   "start": 76.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Find the pattern",
+   "eyebrow": "Step 02",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 80.6,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Compare your notes",
+   "side": "left"
+  },
+  {
+   "start": 84,
+   "duration": 8.8,
+   "type": "checklist",
+   "text": "Same topic every time?",
+   "items": [
+    {
+     "label": "Databases",
+     "state": "yes"
+    },
+    {
+     "label": "Tell me about your project",
+     "state": "yes"
+    },
+    {
+     "label": "Going silent",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 93.2,
+   "duration": 3.4,
+   "type": "quote_pull",
+   "text": "One weak area. Not five.",
+   "eyebrow": "Pick one"
+  },
+  {
+   "start": 97.2,
+   "duration": 4.6,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " min",
+   "text": "a day, out loud"
+  },
+  {
+   "start": 102.5,
+   "duration": 5,
+   "type": "side_note",
+   "text": "Only one interview? Fix the weakest question",
+   "side": "right"
+  },
+  {
+   "start": 108.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Ask for feedback",
+   "eyebrow": "Step 03",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 113.6,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Ask the right way",
+   "side": "left"
+  },
+  {
+   "start": 117,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Why was I rejected?",
+   "side": "right"
+  },
+  {
+   "start": 119.6,
+   "duration": 9.8,
+   "type": "quote_pull",
+   "text": "Thank you for the opportunity. Could you share one area I should improve before I apply again?",
+   "eyebrow": "Write this instead"
+  },
+  {
+   "start": 130,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Many won't reply",
+   "side": "left"
+  },
+  {
+   "start": 133.3,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Send it once",
+   "side": "right"
+  },
+  {
+   "start": 135.6,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "One line can save a month",
+   "side": "right"
+  },
+  {
+   "start": 140,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Keep the door open",
+   "side": "left"
+  },
+  {
+   "start": 145.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Section 05",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 148.9,
+   "duration": 1.7,
+   "type": "keyword_chip",
+   "text": "Not luck, not you",
+   "side": "left"
+  },
+  {
+   "start": 151,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "Every interview is practice",
+   "items": [
+    {
+     "label": "Interview"
+    },
+    {
+     "label": "Notes"
+    },
+    {
+     "label": "Pattern"
+    },
+    {
+     "label": "Fix"
+    }
+   ]
+  },
+  {
+   "start": 159,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Fix one thing each time",
+   "side": "right"
+  },
+  {
+   "start": 162.9,
+   "duration": 6.6,
+   "type": "number_roll",
+   "value": 15,
+   "suffix": " min",
+   "text": "do step one today"
+  },
+  {
+   "start": 170.3,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Keep this plan ready",
+   "side": "left"
+  },
+  {
+   "start": 175.4,
+   "duration": 8.1,
+   "type": "checklist",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Write it down in 2 hours",
+     "state": "yes"
+    },
+    {
+     "label": "One pattern, 7 days",
+     "state": "yes"
+    },
+    {
+     "label": "Ask in one polite line",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 184.2,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Which question made you blank?",
+   "side": "right"
+  },
+  {
+   "start": 188.8,
+   "duration": 3.4,
+   "type": "quote_pull",
+   "text": "What would you answer today?",
+   "eyebrow": "Your turn"
+  },
+  {
+   "start": 192.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Subscribe · Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/sad.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 4.6,
+   "index": 0
+  },
+  {
+   "start": 4.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "FAILED?",
+    "label": "it happens to everyone"
+   },
+   "end": 8.1,
+   "index": 1
+  },
+  {
+   "start": 8.1,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 12,
+   "index": 2
+  },
+  {
+   "start": 12,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 STEPS",
+    "label": "the next 48 hours"
+   },
+   "end": 16,
+   "index": 3
+  },
+  {
+   "start": 16,
+   "kind": "broll",
+   "src": "assets/broll/sitting.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 19.21,
+   "index": 4
+  },
+  {
+   "start": 19.21,
+   "kind": "broll",
+   "src": "assets/broll/sad.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 22.7,
+   "index": 5
+  },
+  {
+   "start": 22.7,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "REPLAY",
+    "label": "again and again at night"
+   },
+   "end": 25,
+   "index": 6
+  },
+  {
+   "start": 25,
+   "kind": "broll",
+   "src": "assets/broll/sitting.mp4",
+   "media_start": 3,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 29.6,
+   "index": 7
+  },
+  {
+   "start": 29.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 SAMPLE",
+    "label": "not your whole ability"
+   },
+   "end": 35,
+   "index": 8
+  },
+  {
+   "start": 35,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 40.7,
+   "index": 9
+  },
+  {
+   "start": 40.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "INFO",
+    "label": "useful while fresh"
+   },
+   "end": 44.1,
+   "index": 10
+  },
+  {
+   "start": 44.1,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 4,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 48.96,
+   "index": 11
+  },
+  {
+   "start": 48.96,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 1",
+    "label": "write it all down"
+   },
+   "end": 52.2,
+   "index": 12
+  },
+  {
+   "start": 52.2,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 57.3,
+   "index": 13
+  },
+  {
+   "start": 57.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 MARKS",
+    "label": "well · half · blank"
+   },
+   "end": 63,
+   "index": 14
+  },
+  {
+   "start": 63,
+   "kind": "broll",
+   "src": "assets/broll/journal.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 68.4,
+   "index": 15
+  },
+  {
+   "start": 68.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 HOURS",
+    "label": "before you forget"
+   },
+   "end": 76.03,
+   "index": 16
+  },
+  {
+   "start": 76.03,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 2",
+    "label": "find the pattern"
+   },
+   "end": 80.3,
+   "index": 17
+  },
+  {
+   "start": 80.3,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 86.5,
+   "index": 18
+  },
+  {
+   "start": 86.5,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "SAME TOPIC",
+    "label": "again and again"
+   },
+   "end": 93,
+   "index": 19
+  },
+  {
+   "start": 93,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 9,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 96.9,
+   "index": 20
+  },
+  {
+   "start": 96.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "7 DAYS",
+    "label": "30 min a day, out loud"
+   },
+   "end": 102.2,
+   "index": 21
+  },
+  {
+   "start": 102.2,
+   "kind": "broll",
+   "src": "assets/broll/journal.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 108.1,
+   "index": 22
+  },
+  {
+   "start": 108.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "ask for feedback"
+   },
+   "end": 113.4,
+   "index": 23
+  },
+  {
+   "start": 113.4,
+   "kind": "broll",
+   "src": "assets/broll/mail.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 119.4,
+   "index": 24
+  },
+  {
+   "start": 119.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 LINE",
+    "label": "short, polite, easy"
+   },
+   "end": 126,
+   "index": 25
+  },
+  {
+   "start": 126,
+   "kind": "broll",
+   "src": "assets/broll/mail.mp4",
+   "media_start": 14,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 129.7,
+   "index": 26
+  },
+  {
+   "start": 129.7,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NO REPLY",
+    "label": "normal. send once."
+   },
+   "end": 135.3,
+   "index": 27
+  },
+  {
+   "start": 135.3,
+   "kind": "broll",
+   "src": "assets/broll/browse.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 139.8,
+   "index": 28
+  },
+  {
+   "start": 139.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "DOOR OPEN",
+    "label": "a polite mail is remembered"
+   },
+   "end": 145.6,
+   "index": 29
+  },
+  {
+   "start": 145.6,
+   "kind": "broll",
+   "src": "assets/broll/sad.mp4",
+   "media_start": 9,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 150.7,
+   "index": 30
+  },
+  {
+   "start": 150.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PRACTICE",
+    "label": "a free round, real questions"
+   },
+   "end": 158.7,
+   "index": 31
+  },
+  {
+   "start": 158.7,
+   "kind": "broll",
+   "src": "assets/broll/browse.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 162.6,
+   "index": 32
+  },
+  {
+   "start": 162.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "15 MIN",
+    "label": "step one, today"
+   },
+   "end": 170,
+   "index": 33
+  },
+  {
+   "start": 170,
+   "kind": "broll",
+   "src": "assets/broll/sitting.mp4",
+   "media_start": 1,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 175.2,
+   "index": 34
+  },
+  {
+   "start": 175.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SUM UP",
+    "label": "write · pattern · ask"
+   },
+   "end": 183.9,
+   "index": 35
+  },
+  {
+   "start": 183.9,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 188.5,
+   "index": 36
+  },
+  {
+   "start": 188.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR TURN",
+    "label": "the question you blanked on"
+   },
+   "end": 192.5,
+   "index": 37
+  },
+  {
+   "start": 192.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 196.73,
+   "index": 38
+  }
+ ],
+ "camera_moves": []
+}
