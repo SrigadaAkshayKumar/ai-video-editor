@@ -1,0 +1,673 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.25,
+   "type": "title_slide",
+   "text": "Where do you see yourself in five years?",
+   "eyebrow": "Crack IT · Day 103",
+   "style_hint": "The answer that wins the HR round"
+  },
+  {
+   "start": 4.7,
+   "duration": 4.6,
+   "type": "quote_pull",
+   "text": "Almost every fresher quietly loses points here",
+   "eyebrow": "The HR round"
+  },
+  {
+   "start": 10,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Campus · Off-campus",
+   "side": "left"
+  },
+  {
+   "start": 14.4,
+   "duration": 5.9,
+   "type": "timeline",
+   "side": "right",
+   "text": "The next five minutes",
+   "current": 0,
+   "items": [
+    {
+     "label": "Why they ask",
+     "sublabel": ""
+    },
+    {
+     "label": "Two wrong answers",
+     "sublabel": ""
+    },
+    {
+     "label": "3-step formula",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 21.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they ask",
+   "eyebrow": "The question",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 25.3,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Not a prediction",
+   "side": "left"
+  },
+  {
+   "start": 27.4,
+   "duration": 7.4,
+   "type": "checklist",
+   "text": "They check three things",
+   "items": [
+    {
+     "label": "Will you stay?",
+     "state": "yes"
+    },
+    {
+     "label": "Do you want to grow?",
+     "state": "yes"
+    },
+    {
+     "label": "Are you realistic?",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 35.5,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Training costs time and money",
+   "side": "right"
+  },
+  {
+   "start": 39.3,
+   "duration": 3.2,
+   "type": "quote_pull",
+   "text": "They want commitment, not a prediction",
+   "eyebrow": "The real question"
+  },
+  {
+   "start": 44.93,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Wrong answer one",
+   "eyebrow": "Big title",
+   "numeral": "",
+   "section": 1
+  },
+  {
+   "start": 48.3,
+   "duration": 2.4,
+   "type": "quote_pull",
+   "text": "I will be a CEO",
+   "eyebrow": "Sounds ambitious"
+  },
+  {
+   "start": 51,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Sounds unrealistic",
+   "side": "left"
+  },
+  {
+   "start": 54.6,
+   "duration": 8.2,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Title",
+    "text": "I will be a manager"
+   },
+   "right": {
+    "label": "Skills",
+    "text": "I will be strong in my skills"
+   }
+  },
+  {
+   "start": 63.6,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Skills first, titles later",
+   "side": "left"
+  },
+  {
+   "start": 67.47,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Wrong answer two",
+   "eyebrow": "Unsure or leaving",
+   "numeral": "",
+   "section": 2
+  },
+  {
+   "start": 71,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "I am not sure",
+   "side": "right"
+  },
+  {
+   "start": 74,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Master's in two years?",
+   "side": "left"
+  },
+  {
+   "start": 77.4,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Tells them you may not stay",
+   "side": "right"
+  },
+  {
+   "start": 81.3,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "No need to lie",
+   "side": "left"
+  },
+  {
+   "start": 85,
+   "duration": 4.9,
+   "type": "big_statement",
+   "text": "A structure, not a clever line",
+   "eyebrow": "structure"
+  },
+  {
+   "start": 91.3,
+   "duration": 10.1,
+   "type": "timeline",
+   "side": "right",
+   "text": "Learn · Contribute · Grow",
+   "current": 0,
+   "items": [
+    {
+     "label": "Learn",
+     "sublabel": "Basics, how projects ship"
+    },
+    {
+     "label": "Contribute",
+     "sublabel": "Own your tasks"
+    },
+    {
+     "label": "Grow",
+     "sublabel": "Bigger modules"
+    }
+   ]
+  },
+  {
+   "start": 102,
+   "duration": 9.2,
+   "type": "timeline",
+   "side": "left",
+   "text": "Step two",
+   "current": 1,
+   "items": [
+    {
+     "label": "Learn",
+     "sublabel": "Basics, how projects ship"
+    },
+    {
+     "label": "Contribute",
+     "sublabel": "Own your tasks"
+    },
+    {
+     "label": "Grow",
+     "sublabel": "Bigger modules"
+    }
+   ]
+  },
+  {
+   "start": 111.7,
+   "duration": 9.3,
+   "type": "timeline",
+   "side": "right",
+   "text": "Step three",
+   "current": 2,
+   "items": [
+    {
+     "label": "Learn",
+     "sublabel": "Basics, how projects ship"
+    },
+    {
+     "label": "Contribute",
+     "sublabel": "Own your tasks"
+    },
+    {
+     "label": "Grow",
+     "sublabel": "Bigger modules"
+    }
+   ]
+  },
+  {
+   "start": 122.7,
+   "duration": 4.1,
+   "type": "quote_pull",
+   "text": "In five years, I see myself as a skilled engineer in this company.",
+   "eyebrow": "Sample answer"
+  },
+  {
+   "start": 127.2,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Year one: learn",
+   "side": "right"
+  },
+  {
+   "start": 131,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Then: own my tasks",
+   "side": "left"
+  },
+  {
+   "start": 135,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Over time: grow",
+   "side": "right"
+  },
+  {
+   "start": 140.6,
+   "duration": 3.9,
+   "type": "checklist",
+   "text": "Notice there is",
+   "items": [
+    {
+     "label": "No job title",
+     "state": "no"
+    },
+    {
+     "label": "No plan to leave",
+     "state": "no"
+    },
+    {
+     "label": "No vague answer",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 144.67,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Make it your own",
+   "eyebrow": "Not memorised",
+   "numeral": "",
+   "section": 3
+  },
+  {
+   "start": 148.2,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Never recite",
+   "side": "left"
+  },
+  {
+   "start": 151,
+   "duration": 5.6,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Before your interview",
+   "items": [
+    {
+     "label": "Pick two skills from the job"
+    },
+    {
+     "label": "Practise: 30 seconds"
+    },
+    {
+     "label": "Prepare the follow-up"
+    }
+   ]
+  },
+  {
+   "start": 157,
+   "duration": 3.2,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " sec",
+   "text": "your answer, your words"
+  },
+  {
+   "start": 160.5,
+   "duration": 3.5,
+   "type": "quote_pull",
+   "text": "How will you reach that?",
+   "eyebrow": "The follow-up"
+  },
+  {
+   "start": 164.3,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "Courses · projects · seniors",
+   "side": "right"
+  },
+  {
+   "start": 167.1,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Mention the training",
+   "side": "left"
+  },
+  {
+   "start": 170.6,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Shows homework",
+   "side": "right"
+  },
+  {
+   "start": 173,
+   "duration": 8.9,
+   "type": "checklist",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Big title",
+     "state": "no"
+    },
+    {
+     "label": "Not sure",
+     "state": "no"
+    },
+    {
+     "label": "Learn · Contribute · Grow",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 183,
+   "duration": 4.6,
+   "type": "quote_pull",
+   "text": "Your five-year answer in one line",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 188.5,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/nervous-hands.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 9.78,
+   "index": 0
+  },
+  {
+   "start": 9.78,
+   "kind": "broll",
+   "src": "assets/broll/two-men-window.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 16.45,
+   "index": 1
+  },
+  {
+   "start": 16.45,
+   "kind": "broll",
+   "src": "assets/broll/interview-table.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 21.88,
+   "index": 2
+  },
+  {
+   "start": 21.88,
+   "kind": "broll",
+   "src": "assets/broll/thinking.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 27.3,
+   "index": 3
+  },
+  {
+   "start": 27.3,
+   "kind": "broll",
+   "src": "assets/broll/managers.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 35.32,
+   "index": 4
+  },
+  {
+   "start": 35.32,
+   "kind": "broll",
+   "src": "assets/broll/team-whiteboard.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 42.62,
+   "index": 5
+  },
+  {
+   "start": 42.62,
+   "kind": "broll",
+   "src": "assets/broll/glass-towers.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "noir",
+   "transition": "fade",
+   "end": 50.76,
+   "index": 6
+  },
+  {
+   "start": 50.76,
+   "kind": "broll",
+   "src": "assets/broll/skyline-sunrise.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 58.76,
+   "index": 7
+  },
+  {
+   "start": 58.76,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 67.47,
+   "index": 8
+  },
+  {
+   "start": 67.47,
+   "kind": "broll",
+   "src": "assets/broll/shoe-tap.mp4",
+   "media_start": 0,
+   "motion": "static",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 73.5,
+   "index": 9
+  },
+  {
+   "start": 73.5,
+   "kind": "broll",
+   "src": "assets/broll/crowd-top.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "noir",
+   "transition": "fade",
+   "end": 81,
+   "index": 10
+  },
+  {
+   "start": 81,
+   "kind": "broll",
+   "src": "assets/broll/office-desks.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 91.08,
+   "index": 11
+  },
+  {
+   "start": 91.08,
+   "kind": "broll",
+   "src": "assets/broll/laptop-work.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 101.5,
+   "index": 12
+  },
+  {
+   "start": 101.5,
+   "kind": "broll",
+   "src": "assets/broll/hallway.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 111.4,
+   "index": 13
+  },
+  {
+   "start": 111.4,
+   "kind": "broll",
+   "src": "assets/broll/aerial-city.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 121.16,
+   "index": 14
+  },
+  {
+   "start": 121.16,
+   "kind": "broll",
+   "src": "assets/broll/woman-laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 131,
+   "index": 15
+  },
+  {
+   "start": 131,
+   "kind": "broll",
+   "src": "assets/broll/man-laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 137.9,
+   "index": 16
+  },
+  {
+   "start": 137.9,
+   "kind": "broll",
+   "src": "assets/broll/man-laptop.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 144.67,
+   "index": 17
+  },
+  {
+   "start": 144.67,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 11,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "fade",
+   "end": 153,
+   "index": 18
+  },
+  {
+   "start": 153,
+   "kind": "broll",
+   "src": "assets/broll/clock.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "fade",
+   "end": 163,
+   "index": 19
+  },
+  {
+   "start": 163,
+   "kind": "broll",
+   "src": "assets/broll/team-whiteboard.mp4",
+   "media_start": 7.3,
+   "motion": "pan_right",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 169.8,
+   "index": 20
+  },
+  {
+   "start": 169.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TRAINING",
+    "label": "programme: mention it"
+   },
+   "end": 172.48,
+   "index": 21
+  },
+  {
+   "start": 172.48,
+   "kind": "broll",
+   "src": "assets/broll/aerial-city.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "fade",
+   "end": 182.54,
+   "index": 22
+  },
+  {
+   "start": 182.54,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "comment · like · subscribe"
+   },
+   "end": 193,
+   "index": 23
+  }
+ ],
+ "camera_moves": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "d103-where-do-you-see-yourself-in-five-years",
+  "createdAt": "2026-12-01T18:07:13.201Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d103-where-do-you-see-yourself-in-five-years/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d103/d103-voice.wav",
+    "duration": 195.96,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d103-where-do-you-see-yourself-in-five-years/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d103/d103_where_do_you_see_yourself_in_five_years_voiceover.txt",
+    "words": 664,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d103-where-do-you-see-yourself-in-five-years/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Wrong",
+    "Saying",
+    "Say"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21.67,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-01T18:08:55.619Z",
+      "words": 662,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-01T18:08:59.539Z",
+      "segments": 14,
+      "kept": 193.033
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-01T18:44:18.735Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d103-where-do-you-see-yourself-in-five-years/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-01T18:44:20.984Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-01T18:44:21.023Z",
+      "groups": 179
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-01T18:44:26.827Z",
+      "music": 0,
+      "sfx": 19
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-01T18:48:15.517Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d103-where-do-you-see-yourself-in-five-years/output/final-16x9.mp4",
+      "duration": 203.08
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.973326,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d103-where-do-you-see-yourself-in-five-years/work/cleancut.wav",
+    "duration": 193.026708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
