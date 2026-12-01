@@ -1,0 +1,101 @@
+{
+  "name": "d104-why-join-our-company",
+  "createdAt": "2026-12-01T20:05:09.428Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d104-why-join-our-company/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d104/d104-voice.wav",
+    "duration": 194.900042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d104-why-join-our-company/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d104/d104_why_join_our_company_voiceover.txt",
+    "words": 658,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d104-why-join-our-company/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Find"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.85,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-01T20:06:53.688Z",
+      "words": 656,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-01T20:07:00.459Z",
+      "segments": 11,
+      "kept": 192.033
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-01T20:34:07.699Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d104-why-join-our-company/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-01T20:34:18.436Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-01T20:34:18.475Z",
+      "groups": 178
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-01T20:34:19.371Z",
+      "music": 0,
+      "sfx": 28
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-01T20:37:53.502Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d104-why-join-our-company/output/final-16x9.mp4",
+      "duration": 202.064
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.977227,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d104-why-join-our-company/work/cleancut.wav",
+    "duration": 192.033417,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
