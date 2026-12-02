@@ -1,0 +1,647 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.85,
+   "type": "title_slide",
+   "text": "Feeling behind at work?",
+   "eyebrow": "Crack IT · Day 113",
+   "style_hint": "First job skills for freshers"
+  },
+  {
+   "start": 8.4,
+   "duration": 4.2,
+   "type": "quote_pull",
+   "text": "Maybe they made a mistake hiring me.",
+   "eyebrow": "The thought every fresher has"
+  },
+  {
+   "start": 13,
+   "duration": 5.4,
+   "type": "flow_diagram",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Step 1",
+     "sublabel": "?"
+    },
+    {
+     "label": "Step 2",
+     "sublabel": "?"
+    },
+    {
+     "label": "Step 3",
+     "sublabel": "?"
+    }
+   ]
+  },
+  {
+   "start": 18.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Step 3 · managers notice first",
+   "side": "left"
+  },
+  {
+   "start": 23.25,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why you feel behind",
+   "eyebrow": "Part 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 28.5,
+   "duration": 4.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "The gap you see",
+   "left": {
+    "label": "You · day one",
+    "text": "Still learning the code"
+   },
+   "right": {
+    "label": "Senior · years in",
+    "text": "Knows code, tools, people"
+   }
+  },
+  {
+   "start": 33.7,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Gap = time, not talent",
+   "side": "left"
+  },
+  {
+   "start": 37.85,
+   "duration": 3.15,
+   "type": "keyword_chip",
+   "text": "A small story · illustrative",
+   "side": "right"
+  },
+  {
+   "start": 41.3,
+   "duration": 5.1,
+   "type": "timeline",
+   "side": "right",
+   "text": "Ravi's first week",
+   "current": 4,
+   "items": [
+    {
+     "label": "Mon",
+     "sublabel": "Joins"
+    },
+    {
+     "label": "Tue",
+     "sublabel": "Silent"
+    },
+    {
+     "label": "Wed",
+     "sublabel": "Silent"
+    },
+    {
+     "label": "Thu",
+     "sublabel": "Silent"
+    },
+    {
+     "label": "Fri",
+     "sublabel": "1 question"
+    }
+   ]
+  },
+  {
+   "start": 46.6,
+   "duration": 4.7,
+   "type": "quote_pull",
+   "text": "I wish he had asked on Monday.",
+   "eyebrow": "His senior, later"
+  },
+  {
+   "start": 51.6,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Silence looks like stuck",
+   "side": "left"
+  },
+  {
+   "start": 55,
+   "duration": 5.8,
+   "type": "quote_pull",
+   "text": "Feeling behind is normal. Staying behind is the real risk.",
+   "eyebrow": "The catch"
+  },
+  {
+   "start": 61.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Daily notes",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 2
+  },
+  {
+   "start": 64.5,
+   "duration": 6.7,
+   "type": "checklist",
+   "side": "right",
+   "text": "3 lines every day",
+   "items": [
+    {
+     "label": "One thing I learned",
+     "state": "yes"
+    },
+    {
+     "label": "One thing I did not get",
+     "state": "yes"
+    },
+    {
+     "label": "One question for tomorrow",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 71.7,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "Notes show progress",
+   "side": "left"
+  },
+  {
+   "start": 83.3,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Ready questions for your senior",
+   "side": "right"
+  },
+  {
+   "start": 88,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Own one thing",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 3
+  },
+  {
+   "start": 91.4,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "Own one small area",
+   "items": [
+    {
+     "label": "Pick small area"
+    },
+    {
+     "label": "Learn it deeply"
+    },
+    {
+     "label": "Fix it in a test setup"
+    },
+    {
+     "label": "Team asks you"
+    }
+   ]
+  },
+  {
+   "start": 103.4,
+   "duration": 7.5,
+   "type": "quote_pull",
+   "text": "Ask him about that tool.",
+   "eyebrow": "What the team starts saying"
+  },
+  {
+   "start": 111.6,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "Smallest thing, nobody owns it",
+   "side": "left"
+  },
+  {
+   "start": 116.4,
+   "duration": 6.4,
+   "type": "keyword_chip",
+   "text": "Found a gap? Write it, fix it",
+   "side": "right"
+  },
+  {
+   "start": 123.6,
+   "duration": 6.3,
+   "type": "side_note",
+   "text": "Small fixes build trust",
+   "side": "left"
+  },
+  {
+   "start": 130.55,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Show progress",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 4
+  },
+  {
+   "start": 134,
+   "duration": 6.8,
+   "type": "keyword_chip",
+   "text": "Don't wait for feedback",
+   "side": "right"
+  },
+  {
+   "start": 141.4,
+   "duration": 5.2,
+   "type": "flow_diagram",
+   "text": "Weekly message · 3 lines",
+   "items": [
+    {
+     "label": "Finished",
+     "sublabel": "this week"
+    },
+    {
+     "label": "Stuck on",
+     "sublabel": "right now"
+    },
+    {
+     "label": "Next week",
+     "sublabel": "my plan"
+    }
+   ]
+  },
+  {
+   "start": 147.2,
+   "duration": 5.6,
+   "type": "keyword_chip",
+   "text": "Clearly moving, not silent",
+   "side": "right"
+  },
+  {
+   "start": 153.7,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Costs five minutes",
+   "side": "left"
+  },
+  {
+   "start": 157.6,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "Day one ≠ year three",
+   "side": "left"
+  },
+  {
+   "start": 162.6,
+   "duration": 3.3,
+   "type": "quote_pull",
+   "text": "Compare yourself with yourself.",
+   "eyebrow": "Two weeks ago"
+  },
+  {
+   "start": 166.3,
+   "duration": 7.6,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Behind is normal"
+    },
+    {
+     "label": "3 lines a day"
+    },
+    {
+     "label": "Own one thing"
+    },
+    {
+     "label": "Weekly update"
+    }
+   ]
+  },
+  {
+   "start": 174.4,
+   "duration": 7.5,
+   "type": "quote_pull",
+   "text": "What makes you feel behind? One line.",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 182.4,
+   "duration": 6.4,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.08,
+   "index": 0
+  },
+  {
+   "start": 8.08,
+   "kind": "broll",
+   "src": "assets/broll/suits.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 12.77,
+   "index": 1
+  },
+  {
+   "start": 12.77,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "useful faster"
+   },
+   "end": 18.64,
+   "index": 2
+  },
+  {
+   "start": 18.64,
+   "kind": "broll",
+   "src": "assets/broll/whiteboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 23.17,
+   "index": 3
+  },
+  {
+   "start": 23.17,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 28.29,
+   "index": 4
+  },
+  {
+   "start": 28.29,
+   "kind": "broll",
+   "src": "assets/broll/desks.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 33.55,
+   "index": 5
+  },
+  {
+   "start": 33.55,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TIME",
+    "label": "not talent"
+   },
+   "end": 37.74,
+   "index": 6
+  },
+  {
+   "start": 37.74,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 46.4,
+   "index": 7
+  },
+  {
+   "start": 46.4,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 8.7,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 51.49,
+   "index": 8
+  },
+  {
+   "start": 51.49,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STUCK",
+    "label": "silence ≠ smart"
+   },
+   "end": 54.96,
+   "index": 9
+  },
+  {
+   "start": 54.96,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NORMAL",
+    "label": "staying behind is the risk"
+   },
+   "end": 60.99,
+   "index": 10
+  },
+  {
+   "start": 60.99,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 71.41,
+   "index": 11
+  },
+  {
+   "start": 71.41,
+   "kind": "broll",
+   "src": "assets/broll/planner.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 83.08,
+   "index": 12
+  },
+  {
+   "start": 83.08,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 87.88,
+   "index": 13
+  },
+  {
+   "start": 87.88,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 98.64,
+   "index": 14
+  },
+  {
+   "start": 98.64,
+   "kind": "broll",
+   "src": "assets/broll/desks.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 103.28,
+   "index": 15
+  },
+  {
+   "start": 103.28,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 111.32,
+   "index": 16
+  },
+  {
+   "start": 111.32,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "SMALLEST",
+    "label": "nobody is looking after"
+   },
+   "end": 116.07,
+   "index": 17
+  },
+  {
+   "start": 116.07,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 123.31,
+   "index": 18
+  },
+  {
+   "start": 123.31,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 130.46,
+   "index": 19
+  },
+  {
+   "start": 130.46,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 141.22,
+   "index": 20
+  },
+  {
+   "start": 141.22,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 146.85,
+   "index": 21
+  },
+  {
+   "start": 146.85,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 153.5,
+   "index": 22
+  },
+  {
+   "start": 153.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 MIN",
+    "label": "a week"
+   },
+   "end": 157.37,
+   "index": 23
+  },
+  {
+   "start": 157.37,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMPARE",
+    "label": "yourself, two weeks ago"
+   },
+   "end": 166.07,
+   "index": 24
+  },
+  {
+   "start": 166.07,
+   "kind": "broll",
+   "src": "assets/broll/whiteboard.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 174.21,
+   "index": 25
+  },
+  {
+   "start": 174.21,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "what makes you feel behind?"
+   },
+   "end": 182.12,
+   "index": 26
+  },
+  {
+   "start": 182.12,
+   "kind": "broll",
+   "src": "assets/broll/suits.mp4",
+   "media_start": 4.5,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 189.07,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}
