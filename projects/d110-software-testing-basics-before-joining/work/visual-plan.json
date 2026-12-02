@@ -1,0 +1,729 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Software testing before joining",
+   "eyebrow": "Crack IT · Day 110",
+   "style_hint": "3 ideas in plain words"
+  },
+  {
+   "start": 4.2,
+   "duration": 1.2,
+   "type": "keyword_chip",
+   "text": "Works on my laptop",
+   "side": "left"
+  },
+  {
+   "start": 5.9,
+   "duration": 1.7,
+   "type": "side_note",
+   "text": "Build failed",
+   "side": "right"
+  },
+  {
+   "start": 8,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Team build breaks",
+   "side": "left"
+  },
+  {
+   "start": 11.9,
+   "duration": 5.3,
+   "type": "flow_diagram",
+   "text": "3 testing ideas",
+   "items": [
+    {
+     "label": "?",
+     "sublabel": "Idea 1"
+    },
+    {
+     "label": "?",
+     "sublabel": "Idea 2"
+    },
+    {
+     "label": "?",
+     "sublabel": "Idea 3"
+    }
+   ]
+  },
+  {
+   "start": 17.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Code that checks code",
+   "eyebrow": "Idea 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 21.2,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "A small piece of code",
+   "side": "right"
+  },
+  {
+   "start": 24.2,
+   "duration": 6.9,
+   "type": "flow_diagram",
+   "text": "One test",
+   "items": [
+    {
+     "label": "Call function",
+     "sublabel": "with 3"
+    },
+    {
+     "label": "Expect 4"
+    },
+    {
+     "label": "Pass or fail"
+    }
+   ]
+  },
+  {
+   "start": 31.5,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Fail = exact line shown",
+   "side": "left"
+  },
+  {
+   "start": 35.9,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Clicking by hand",
+   "side": "right"
+  },
+  {
+   "start": 39.4,
+   "duration": 6.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Check your work",
+   "left": {
+    "label": "By hand",
+    "text": "Click around · an hour"
+   },
+   "right": {
+    "label": "Run tests",
+    "text": "Hundreds · a few seconds"
+   }
+  },
+  {
+   "start": 46.8,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "No tests = unfinished",
+   "side": "left"
+  },
+  {
+   "start": 51.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The test pyramid",
+   "eyebrow": "Idea 2",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 54.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "3 layers",
+   "side": "left"
+  },
+  {
+   "start": 57.8,
+   "duration": 8.2,
+   "type": "flow_diagram",
+   "text": "Bottom → top",
+   "items": [
+    {
+     "label": "Unit",
+     "sublabel": "many · fast"
+    },
+    {
+     "label": "Integration",
+     "sublabel": "some"
+    },
+    {
+     "label": "End to end",
+     "sublabel": "very few · slow"
+    }
+   ]
+  },
+  {
+   "start": 66.5,
+   "duration": 5.4,
+   "type": "keyword_chip",
+   "text": "Code + database",
+   "side": "left"
+  },
+  {
+   "start": 72.6,
+   "duration": 8.2,
+   "type": "keyword_chip",
+   "text": "Acts like a real user",
+   "side": "right"
+  },
+  {
+   "start": 81.5,
+   "duration": 8,
+   "type": "bar_chart",
+   "side": "left",
+   "text": "How many of each",
+   "items": [
+    {
+     "label": "Unit",
+     "value": 70
+    },
+    {
+     "label": "Integration",
+     "value": 20
+    },
+    {
+     "label": "End to end",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "start": 89.8,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Upside down = slow checks",
+   "side": "right"
+  },
+  {
+   "start": 93.4,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "You write unit tests first",
+   "side": "left"
+  },
+  {
+   "start": 97.2,
+   "duration": 4.4,
+   "type": "term_card",
+   "side": "right",
+   "text": "pytest",
+   "eyebrow": "Python's test tool",
+   "items": [
+    {
+     "label": "Write a function named test_something."
+    }
+   ]
+  },
+  {
+   "start": 102.1,
+   "duration": 8.5,
+   "type": "checklist",
+   "text": "A first test",
+   "items": [
+    {
+     "label": "Write a test_ function",
+     "state": "yes"
+    },
+    {
+     "label": "assert the result",
+     "state": "yes"
+    },
+    {
+     "label": "Run pytest",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 111.1,
+   "duration": 11.8,
+   "type": "term_card",
+   "side": "left",
+   "text": "assert f(3) == 5",
+   "eyebrow": "The claim",
+   "items": [
+    {
+     "label": "Failure shows 4 next to the expected 5."
+    }
+   ]
+  },
+  {
+   "start": 123.6,
+   "duration": 7.9,
+   "type": "keyword_chip",
+   "text": "JUnit = same idea",
+   "side": "right"
+  },
+  {
+   "start": 132.3,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Call it, then assert",
+   "side": "left"
+  },
+  {
+   "start": 137.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Tests protect you",
+   "eyebrow": "Idea 3",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 141,
+   "duration": 6.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "Safe change",
+   "items": [
+    {
+     "label": "Run tests"
+    },
+    {
+     "label": "Change code"
+    },
+    {
+     "label": "Run again"
+    },
+    {
+     "label": "Push"
+    }
+   ],
+   "current": 1
+  },
+  {
+   "start": 148.1,
+   "duration": 7.7,
+   "type": "side_note",
+   "text": "Bug fix: failing test first",
+   "side": "left"
+  },
+  {
+   "start": 156.5,
+   "duration": 5.5,
+   "type": "side_note",
+   "text": "Never silence a failing test",
+   "side": "right"
+  },
+  {
+   "start": 162.4,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "A failing test is the alarm",
+   "side": "left"
+  },
+  {
+   "start": 167,
+   "duration": 6.6,
+   "type": "big_statement",
+   "text": "Before you join: write three tiny tests",
+   "eyebrow": "three"
+  },
+  {
+   "start": 174.4,
+   "duration": 9,
+   "type": "checklist",
+   "text": "Three tiny tests",
+   "items": [
+    {
+     "label": "Normal case",
+     "state": "yes"
+    },
+    {
+     "label": "Empty input",
+     "state": "yes"
+    },
+    {
+     "label": "Wrong input",
+     "state": "yes"
+    },
+    {
+     "label": "Break one on purpose",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 184.4,
+   "duration": 5.1,
+   "type": "side_note",
+   "text": "Don't learn every tool",
+   "side": "left"
+  },
+  {
+   "start": 190.2,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Team shows theirs",
+   "side": "right"
+  },
+  {
+   "start": 193.2,
+   "duration": 7.6,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Code checks code"
+    },
+    {
+     "label": "Many small"
+    },
+    {
+     "label": "Run before push"
+    }
+   ]
+  },
+  {
+   "start": 201.4,
+   "duration": 6.6,
+   "type": "quote_pull",
+   "text": "Have you ever written a test in college? Yes or no?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 208.6,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Like · Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 5.6,
+   "index": 0
+  },
+  {
+   "start": 5.6,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "BUILD FAILED",
+    "label": "your name on it"
+   },
+   "end": 11.7,
+   "index": 1
+  },
+  {
+   "start": 11.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 IDEAS",
+    "label": "testing in plain words"
+   },
+   "end": 17.8,
+   "index": 2
+  },
+  {
+   "start": 17.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 23.8,
+   "index": 3
+  },
+  {
+   "start": 23.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 → 4",
+    "label": "call it, expect the answer"
+   },
+   "end": 31.35,
+   "index": 4
+  },
+  {
+   "start": 31.35,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "PASS | FAIL",
+    "label": "tells you the exact line"
+   },
+   "end": 35.8,
+   "index": 5
+  },
+  {
+   "start": 35.8,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 39.2,
+   "index": 6
+  },
+  {
+   "start": 39.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SECONDS",
+    "label": "to run hundreds of tests"
+   },
+   "end": 46.6,
+   "index": 7
+  },
+  {
+   "start": 46.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO TESTS",
+    "label": "= unfinished code"
+   },
+   "end": 51.3,
+   "index": 8
+  },
+  {
+   "start": 51.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 57.7,
+   "index": 9
+  },
+  {
+   "start": 57.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "UNIT",
+    "label": "tiny · fast · many"
+   },
+   "end": 66.3,
+   "index": 10
+  },
+  {
+   "start": 66.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "INTEGRATION",
+    "label": "code + database"
+   },
+   "end": 72.4,
+   "index": 11
+  },
+  {
+   "start": 72.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "END TO END",
+    "label": "slow · break easily · few"
+   },
+   "end": 81.3,
+   "index": 12
+  },
+  {
+   "start": 81.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "MANY → FEW",
+    "label": "small tests to big tests"
+   },
+   "end": 93.2,
+   "index": 13
+  },
+  {
+   "start": 93.2,
+   "kind": "broll",
+   "src": "assets/broll/code2.mp4",
+   "media_start": 1,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 97,
+   "index": 14
+  },
+  {
+   "start": 97,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PYTEST",
+    "label": "Python's test tool"
+   },
+   "end": 101.9,
+   "index": 15
+  },
+  {
+   "start": 101.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "ASSERT",
+    "label": "I claim this is true"
+   },
+   "end": 110.9,
+   "index": 16
+  },
+  {
+   "start": 110.9,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "4 ≠ 5",
+    "label": "real value vs expected"
+   },
+   "end": 117.2,
+   "index": 17
+  },
+  {
+   "start": 117.2,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "EXPECTED 5",
+    "label": "got 4 · no guessing"
+   },
+   "end": 123.4,
+   "index": 18
+  },
+  {
+   "start": 123.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "JUNIT",
+    "label": "Java teams · same idea"
+   },
+   "end": 132,
+   "index": 19
+  },
+  {
+   "start": 132,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 137,
+   "index": 20
+  },
+  {
+   "start": 137,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RUN FIRST",
+    "label": "safe starting point"
+   },
+   "end": 147.9,
+   "index": 21
+  },
+  {
+   "start": 147.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "TEST FIRST",
+    "label": "then fix the bug"
+   },
+   "end": 156.3,
+   "index": 22
+  },
+  {
+   "start": 156.3,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "ALARM",
+    "label": "never switch off a failing test"
+   },
+   "end": 166.9,
+   "index": 23
+  },
+  {
+   "start": 166.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 171,
+   "index": 24
+  },
+  {
+   "start": 171,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 174.1,
+   "index": 25
+  },
+  {
+   "start": 174.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 TESTS",
+    "label": "normal · empty · wrong"
+   },
+   "end": 183.9,
+   "index": 26
+  },
+  {
+   "start": 183.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BREAK 1",
+    "label": "on purpose, see the failure"
+   },
+   "end": 190,
+   "index": 27
+  },
+  {
+   "start": 190,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 192.9,
+   "index": 28
+  },
+  {
+   "start": 192.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "PUSH",
+    "label": "run tests before you push"
+   },
+   "end": 201.1,
+   "index": 29
+  },
+  {
+   "start": 201.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "YES / NO",
+    "label": "written a test in college?"
+   },
+   "end": 208.4,
+   "index": 30
+  },
+  {
+   "start": 208.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "like · subscribe"
+   },
+   "end": 214.57,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}
