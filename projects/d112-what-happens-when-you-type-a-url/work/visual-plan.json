@@ -1,0 +1,821 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.7,
+   "type": "title_slide",
+   "text": "Type a URL. Then what?",
+   "eyebrow": "Crack IT · Day 112",
+   "style_hint": "Networking basics for freshers"
+  },
+  {
+   "start": 3,
+   "duration": 3.1,
+   "type": "quote_pull",
+   "text": "What happens when you type a URL and press enter?",
+   "eyebrow": "Common interview question"
+  },
+  {
+   "start": 6.4,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Answer: \"the page opens\"",
+   "side": "left"
+  },
+  {
+   "start": 10.4,
+   "duration": 5.5,
+   "type": "flow_diagram",
+   "text": "Your four-step answer",
+   "items": [
+    {
+     "label": "?",
+     "sublabel": "Step 1"
+    },
+    {
+     "label": "?",
+     "sublabel": "Step 2"
+    },
+    {
+     "label": "?",
+     "sublabel": "Step 3"
+    },
+    {
+     "label": "?",
+     "sublabel": "Step 4"
+    }
+   ]
+  },
+  {
+   "start": 16.8,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Day one: \"site is not opening\"",
+   "side": "right"
+  },
+  {
+   "start": 21.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read the address",
+   "eyebrow": "Part 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 25,
+   "duration": 4.7,
+   "type": "keyword_chip",
+   "text": "https://example.com/courses",
+   "side": "left"
+  },
+  {
+   "start": 30,
+   "duration": 11.8,
+   "type": "flow_diagram",
+   "text": "Anatomy of an address",
+   "items": [
+    {
+     "label": "https",
+     "sublabel": "Scheme: the rules"
+    },
+    {
+     "label": "example.com",
+     "sublabel": "Domain: which server"
+    },
+    {
+     "label": "/courses",
+     "sublabel": "Path: which page"
+    }
+   ]
+  },
+  {
+   "start": 42.1,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "Path = the page you want",
+   "side": "right"
+  },
+  {
+   "start": 47.9,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Port = a door number",
+   "side": "left"
+  },
+  {
+   "start": 52,
+   "duration": 8.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Default ports",
+   "left": {
+    "label": "HTTP",
+    "text": "Port 80 · plain"
+   },
+   "right": {
+    "label": "HTTPS",
+    "text": "Port 443 · scrambled"
+   }
+  },
+  {
+   "start": 61.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "DNS lookup",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 2
+  },
+  {
+   "start": 64.7,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Computers use numbers",
+   "side": "right"
+  },
+  {
+   "start": 68,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "IP address",
+   "side": "left"
+  },
+  {
+   "start": 71.2,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "DNS = your phone's contacts list",
+   "side": "right"
+  },
+  {
+   "start": 75.9,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Tap a name → dials the number",
+   "side": "left"
+  },
+  {
+   "start": 78.5,
+   "duration": 5,
+   "type": "flow_diagram",
+   "text": "DNS lookup",
+   "items": [
+    {
+     "label": "Browser",
+     "sublabel": "example.com?"
+    },
+    {
+     "label": "DNS",
+     "sublabel": "looks it up"
+    },
+    {
+     "label": "IP address",
+     "sublabel": "192.0.2.172"
+    }
+   ]
+  },
+  {
+   "start": 83.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Connection",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 3
+  },
+  {
+   "start": 87.2,
+   "duration": 5.6,
+   "type": "flow_diagram",
+   "text": "Open a connection",
+   "items": [
+    {
+     "label": "Browser",
+     "sublabel": "has the IP"
+    },
+    {
+     "label": "Right port",
+     "sublabel": "dial"
+    },
+    {
+     "label": "Server",
+     "sublabel": "picks up"
+    }
+   ]
+  },
+  {
+   "start": 93.4,
+   "duration": 9.5,
+   "type": "comparison",
+   "side": "left",
+   "text": "Two different problems",
+   "left": {
+    "label": "DNS problem",
+    "text": "\"Server not found\" · the name fails"
+   },
+   "right": {
+    "label": "Server problem",
+    "text": "The site itself is down"
+   }
+  },
+  {
+   "start": 103.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Secure handshake",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 4
+  },
+  {
+   "start": 106.7,
+   "duration": 6.5,
+   "type": "flow_diagram",
+   "text": "HTTPS handshake",
+   "items": [
+    {
+     "label": "Browser",
+     "sublabel": "agree a secret"
+    },
+    {
+     "label": "Server",
+     "sublabel": "agree a secret"
+    },
+    {
+     "label": "Scrambled",
+     "sublabel": "wifi can't read it"
+    }
+   ]
+  },
+  {
+   "start": 113.6,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Public wifi can't read it",
+   "side": "right"
+  },
+  {
+   "start": 117,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Padlock = scrambled link",
+   "side": "left"
+  },
+  {
+   "start": 120.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Request + response",
+   "eyebrow": "Step 4",
+   "numeral": "4",
+   "section": 5
+  },
+  {
+   "start": 123.7,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "Request, then response",
+   "items": [
+    {
+     "label": "Request",
+     "sublabel": "give me /courses"
+    },
+    {
+     "label": "Server",
+     "sublabel": "replies"
+    },
+    {
+     "label": "Response",
+     "sublabel": "status code + page"
+    }
+   ]
+  },
+  {
+   "start": 131.1,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Status code: success",
+   "side": "right"
+  },
+  {
+   "start": 135.6,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Browser draws the page",
+   "side": "left"
+  },
+  {
+   "start": 139.1,
+   "duration": 6.8,
+   "type": "number_roll",
+   "value": 1,
+   "prefix": "< ",
+   "suffix": " sec",
+   "decimals": 0,
+   "text": "All four steps, typically"
+  },
+  {
+   "start": 146.15,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "3 mistakes",
+   "eyebrow": "Interview",
+   "numeral": "3",
+   "section": 6
+  },
+  {
+   "start": 150.1,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Mistake 1 · skipping DNS",
+   "side": "left"
+  },
+  {
+   "start": 155,
+   "duration": 6.4,
+   "type": "comparison",
+   "side": "right",
+   "text": "Say it like this",
+   "left": {
+    "label": "Most students",
+    "text": "\"The server sends the page\""
+   },
+   "right": {
+    "label": "You",
+    "text": "DNS first, then the rest"
+   }
+  },
+  {
+   "start": 161.9,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Mistake 2 · HTTP vs HTTPS",
+   "side": "right"
+  },
+  {
+   "start": 165,
+   "duration": 6.8,
+   "type": "comparison",
+   "side": "left",
+   "text": "Padlock check",
+   "left": {
+    "label": "HTTP",
+    "text": "Readable data · no padlock"
+   },
+   "right": {
+    "label": "HTTPS",
+    "text": "Scrambled data · padlock"
+   }
+  },
+  {
+   "start": 172.1,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Mistake 3 · \"internet is down\"",
+   "side": "left"
+  },
+  {
+   "start": 175.2,
+   "duration": 6.8,
+   "type": "flow_diagram",
+   "text": "Name the step that failed",
+   "items": [
+    {
+     "label": "DNS"
+    },
+    {
+     "label": "Connection"
+    },
+    {
+     "label": "Certificate"
+    },
+    {
+     "label": "Server"
+    }
+   ]
+  },
+  {
+   "start": 184,
+   "duration": 8.3,
+   "type": "term_card",
+   "side": "right",
+   "text": "ping example.com",
+   "eyebrow": "Step 1, live",
+   "items": [
+    {
+     "label": "First line shows the IP DNS found"
+    }
+   ]
+  },
+  {
+   "start": 192.6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Step 1, live",
+   "side": "right"
+  },
+  {
+   "start": 195.6,
+   "duration": 9,
+   "type": "flow_diagram",
+   "text": "Say these 4 steps",
+   "items": [
+    {
+     "label": "DNS lookup"
+    },
+    {
+     "label": "Connection"
+    },
+    {
+     "label": "Secure handshake"
+    },
+    {
+     "label": "Request + response"
+    }
+   ]
+  },
+  {
+   "start": 205.1,
+   "duration": 4.2,
+   "type": "quote_pull",
+   "text": "Which step was new to you? 1 · 2 · 3 · 4",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 210,
+   "duration": 6.2,
+   "type": "keyword_chip",
+   "text": "Like · Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 6.21,
+   "index": 0
+  },
+  {
+   "start": 6.21,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ZERO MARKS",
+    "label": "\"the page opens\""
+   },
+   "end": 10.15,
+   "index": 1
+  },
+  {
+   "start": 10.15,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "4 STEPS",
+    "label": "one clear answer"
+   },
+   "end": 16.13,
+   "index": 2
+  },
+  {
+   "start": 16.13,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 21.63,
+   "index": 3
+  },
+  {
+   "start": 21.63,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ADDRESS",
+    "label": "read it in 3 parts"
+   },
+   "end": 24.89,
+   "index": 4
+  },
+  {
+   "start": 24.89,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 29.9,
+   "index": 5
+  },
+  {
+   "start": 29.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 PARTS",
+    "label": "scheme · domain · path"
+   },
+   "end": 41.98,
+   "index": 6
+  },
+  {
+   "start": 41.98,
+   "kind": "broll",
+   "src": "assets/broll/campus.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 47.69,
+   "index": 7
+  },
+  {
+   "start": 47.69,
+   "kind": "broll",
+   "src": "assets/broll/cables.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 51.83,
+   "index": 8
+  },
+  {
+   "start": 51.83,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "PORT",
+    "label": "80 · 443"
+   },
+   "end": 61.36,
+   "index": 9
+  },
+  {
+   "start": 61.36,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 1",
+    "label": "DNS lookup"
+   },
+   "end": 64.46,
+   "index": 10
+  },
+  {
+   "start": 64.46,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "IP",
+    "label": "numbers, not names"
+   },
+   "end": 70.96,
+   "index": 11
+  },
+  {
+   "start": 70.96,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 78.35,
+   "index": 12
+  },
+  {
+   "start": 78.35,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "DNS",
+    "label": "name in · number out"
+   },
+   "end": 83.7,
+   "index": 13
+  },
+  {
+   "start": 83.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "STEP 2",
+    "label": "connection"
+   },
+   "end": 87,
+   "index": 14
+  },
+  {
+   "start": 87,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "DIAL",
+    "label": "wait for pick-up"
+   },
+   "end": 92.97,
+   "index": 15
+  },
+  {
+   "start": 92.97,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NOT FOUND",
+    "label": "≠ site down"
+   },
+   "end": 103.23,
+   "index": 16
+  },
+  {
+   "start": 103.23,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 3",
+    "label": "secure handshake"
+   },
+   "end": 106.6,
+   "index": 17
+  },
+  {
+   "start": 106.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "SECRET",
+    "label": "agreed, then scrambled"
+   },
+   "end": 113.47,
+   "index": 18
+  },
+  {
+   "start": 113.47,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 120.31,
+   "index": 19
+  },
+  {
+   "start": 120.31,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "STEP 4",
+    "label": "request + response"
+   },
+   "end": 123.6,
+   "index": 20
+  },
+  {
+   "start": 123.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ASK",
+    "label": "then answer"
+   },
+   "end": 130.89,
+   "index": 21
+  },
+  {
+   "start": 130.89,
+   "kind": "broll",
+   "src": "assets/broll/search.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 138.99,
+   "index": 22
+  },
+  {
+   "start": 138.99,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "< 1 SEC",
+    "label": "all four steps"
+   },
+   "end": 146.09,
+   "index": 23
+  },
+  {
+   "start": 146.09,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 MISTAKES",
+    "label": "fresher answers"
+   },
+   "end": 149.92,
+   "index": 24
+  },
+  {
+   "start": 149.92,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "MISTAKE 1",
+    "label": "skipping DNS"
+   },
+   "end": 161.7,
+   "index": 25
+  },
+  {
+   "start": 161.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MISTAKE 2",
+    "label": "HTTP vs HTTPS"
+   },
+   "end": 171.96,
+   "index": 26
+  },
+  {
+   "start": 171.96,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "MISTAKE 3",
+    "label": "\"internet is down\""
+   },
+   "end": 183.72,
+   "index": 27
+  },
+  {
+   "start": 183.72,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PING",
+    "label": "step 1, live"
+   },
+   "end": 192.44,
+   "index": 28
+  },
+  {
+   "start": 192.44,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "TRY IT",
+    "label": "ping any website"
+   },
+   "end": 200.4,
+   "index": 29
+  },
+  {
+   "start": 200.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "30 SEC",
+    "label": "to answer it"
+   },
+   "end": 204.91,
+   "index": 30
+  },
+  {
+   "start": 204.91,
+   "kind": "broll",
+   "src": "assets/broll/campus.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 209.57,
+   "index": 31
+  },
+  {
+   "start": 209.57,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 216.43,
+   "index": 32
+  }
+ ],
+ "camera_moves": []
+}

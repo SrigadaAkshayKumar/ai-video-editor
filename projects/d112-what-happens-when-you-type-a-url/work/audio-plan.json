@@ -1,0 +1,122 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "title"
+  },
+  {
+   "time": 10.4,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram"
+  },
+  {
+   "time": 21.7,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "section: Read the address"
+  },
+  {
+   "time": 30,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram"
+  },
+  {
+   "time": 52,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "comparison"
+  },
+  {
+   "time": 61.4,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "section: DNS lookup"
+  },
+  {
+   "time": 78.5,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram"
+  },
+  {
+   "time": 87.2,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram"
+  },
+  {
+   "time": 103.3,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "section: Secure handshake"
+  },
+  {
+   "time": 120.4,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "section: Request + response"
+  },
+  {
+   "time": 131.1,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip"
+  },
+  {
+   "time": 139.1,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "number_roll"
+  },
+  {
+   "time": 146.15,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "section: 3 mistakes"
+  },
+  {
+   "time": 155,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "comparison"
+  },
+  {
+   "time": 165,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "comparison"
+  },
+  {
+   "time": 175.2,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram"
+  },
+  {
+   "time": 184,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "term_card"
+  },
+  {
+   "time": 195.6,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "flow_diagram"
+  },
+  {
+   "time": 205.1,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "quote_pull"
+  }
+ ]
+}
