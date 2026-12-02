@@ -1,0 +1,894 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Cloud basics before joining",
+   "eyebrow": "Crack IT · Day 109",
+   "style_hint": "3 ideas in plain words"
+  },
+  {
+   "start": 4.6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Your first project",
+   "side": "left"
+  },
+  {
+   "start": 7.6,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "One forgotten server",
+   "side": "right"
+  },
+  {
+   "start": 11.8,
+   "duration": 3.6,
+   "type": "number_roll",
+   "value": 3,
+   "text": "cloud ideas for day one",
+   "suffix": ""
+  },
+  {
+   "start": 15.8,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Idea 3 protects your wallet",
+   "side": "left"
+  },
+  {
+   "start": 19.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Rented computers",
+   "eyebrow": "Idea 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 25,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Someone else's building",
+   "side": "right"
+  },
+  {
+   "start": 30.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Wait weeks",
+   "side": "left"
+  },
+  {
+   "start": 34.1,
+   "duration": 7.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "Own servers vs cloud",
+   "left": {
+    "label": "Own servers",
+    "text": "Buy · wait weeks · fixed cost"
+   },
+   "right": {
+    "label": "Cloud",
+    "text": "Ready in minutes · pay for use"
+   }
+  },
+  {
+   "start": 41.8,
+   "duration": 1.5,
+   "type": "keyword_chip",
+   "text": "Every day",
+   "side": "right"
+  },
+  {
+   "start": 43.6,
+   "duration": 6.8,
+   "type": "matrix_grid",
+   "text": "You already use it",
+   "items": [
+    {
+     "label": "Photo backup"
+    },
+    {
+     "label": "Online classes"
+    },
+    {
+     "label": "Streaming"
+    },
+    {
+     "label": "Online exams"
+    }
+   ]
+  },
+  {
+   "start": 51,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Amazon · Microsoft · Google",
+   "side": "left"
+  },
+  {
+   "start": 56.6,
+   "duration": 4.4,
+   "type": "big_statement",
+   "text": "Deploy it = run it on rented machines",
+   "eyebrow": "rented"
+  },
+  {
+   "start": 61.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Three levels",
+   "eyebrow": "Idea 2",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 66.7,
+   "duration": 8.5,
+   "type": "term_card",
+   "side": "right",
+   "text": "IaaS",
+   "eyebrow": "Infrastructure as a Service",
+   "items": [
+    {
+     "label": "Rent the raw machine. You install and manage everything."
+    }
+   ]
+  },
+  {
+   "start": 75.5,
+   "duration": 8,
+   "type": "term_card",
+   "side": "left",
+   "text": "PaaS",
+   "eyebrow": "Platform as a Service",
+   "items": [
+    {
+     "label": "Machine already set up. You bring only your code."
+    }
+   ]
+  },
+  {
+   "start": 83.8,
+   "duration": 8.4,
+   "type": "term_card",
+   "side": "right",
+   "text": "SaaS",
+   "eyebrow": "Software as a Service",
+   "items": [
+    {
+     "label": "A finished product in your browser, like email."
+    }
+   ]
+  },
+  {
+   "start": 93,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Empty kitchen = IaaS",
+   "side": "left"
+  },
+  {
+   "start": 97.4,
+   "duration": 12.2,
+   "type": "flow_diagram",
+   "text": "You manage less →",
+   "items": [
+    {
+     "label": "IaaS",
+     "sublabel": "Empty kitchen"
+    },
+    {
+     "label": "PaaS",
+     "sublabel": "Stove ready"
+    },
+    {
+     "label": "SaaS",
+     "sublabel": "The meal"
+    }
+   ]
+  },
+  {
+   "start": 110.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Shared security",
+   "eyebrow": "Idea 3",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 113.6,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Security is shared",
+   "side": "right"
+  },
+  {
+   "start": 119.5,
+   "duration": 8.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Who is responsible",
+   "left": {
+    "label": "Provider",
+    "text": "Building · power · machines"
+   },
+   "right": {
+    "label": "You",
+    "text": "Settings · passwords · data"
+   }
+  },
+  {
+   "start": 129,
+   "duration": 4,
+   "type": "side_note",
+   "text": "Open storage = leak",
+   "side": "left"
+  },
+  {
+   "start": 133.5,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Team mistake",
+   "side": "right"
+  },
+  {
+   "start": 135.3,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Many real leaks",
+   "side": "left"
+  },
+  {
+   "start": 137.9,
+   "duration": 6.5,
+   "type": "checklist",
+   "text": "Never",
+   "items": [
+    {
+     "label": "Keys inside code",
+     "state": "no"
+    },
+    {
+     "label": "Passwords inside code",
+     "state": "no"
+    },
+    {
+     "label": "Public storage",
+     "state": "no"
+    },
+    {
+     "label": "Ask your senior first",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 144.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Running = billing",
+   "eyebrow": "Idea 4",
+   "numeral": "04",
+   "section": 4
+  },
+  {
+   "start": 148.4,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "Forgot to switch off",
+   "side": "left"
+  },
+  {
+   "start": 153,
+   "duration": 1.2,
+   "type": "keyword_chip",
+   "text": "Even on holidays",
+   "side": "right"
+  },
+  {
+   "start": 156.2,
+   "duration": 12.1,
+   "type": "checklist",
+   "text": "Three habits",
+   "items": [
+    {
+     "label": "Set a budget alert",
+     "state": "yes"
+    },
+    {
+     "label": "Switch off or delete",
+     "state": "yes"
+    },
+    {
+     "label": "Check billing weekly",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 168.9,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Free practice options",
+   "side": "right"
+  },
+  {
+   "start": 172.2,
+   "duration": 8.2,
+   "type": "stat_trio",
+   "text": "Amazon free plan",
+   "items": [
+    {
+     "label": "At once",
+     "sublabel": "$",
+     "value": 100
+    },
+    {
+     "label": "Earn more",
+     "sublabel": "$",
+     "value": 100
+    },
+    {
+     "label": "Months",
+     "value": 6
+    }
+   ]
+  },
+  {
+   "start": 180.8,
+   "duration": 6.4,
+   "type": "side_note",
+   "text": "Closes on its own after 6 months",
+   "side": "left"
+  },
+  {
+   "start": 187.6,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Check the current offer",
+   "side": "right"
+  },
+  {
+   "start": 191.6,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Ask your senior first",
+   "side": "left"
+  },
+  {
+   "start": 194.2,
+   "duration": 1.7,
+   "type": "side_note",
+   "text": "Real money",
+   "side": "right"
+  },
+  {
+   "start": 196,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Before you join",
+   "eyebrow": "Idea 5",
+   "numeral": "05",
+   "section": 0
+  },
+  {
+   "start": 199.4,
+   "duration": 4.5,
+   "type": "matrix_grid",
+   "text": "Learn 7 words",
+   "items": [
+    {
+     "label": "Cloud"
+    },
+    {
+     "label": "IaaS"
+    },
+    {
+     "label": "PaaS"
+    },
+    {
+     "label": "SaaS"
+    },
+    {
+     "label": "Server"
+    },
+    {
+     "label": "Storage"
+    },
+    {
+     "label": "Database"
+    }
+   ]
+  },
+  {
+   "start": 204.4,
+   "duration": 6.8,
+   "type": "checklist",
+   "text": "Practise once",
+   "items": [
+    {
+     "label": "Free account + budget alert",
+     "state": "yes"
+    },
+    {
+     "label": "Start one small machine",
+     "state": "yes"
+    },
+    {
+     "label": "Log in",
+     "state": "yes"
+    },
+    {
+     "label": "Delete it",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 211.6,
+   "duration": 3,
+   "type": "side_note",
+   "text": "One practice puts you ahead",
+   "side": "left"
+  },
+  {
+   "start": 215,
+   "duration": 6.4,
+   "type": "big_statement",
+   "text": "Learn the words, not every service",
+   "eyebrow": "words"
+  },
+  {
+   "start": 222,
+   "duration": 6.4,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Rent"
+    },
+    {
+     "label": "3 levels"
+    },
+    {
+     "label": "Billing"
+    }
+   ]
+  },
+  {
+   "start": 229.2,
+   "duration": 8.2,
+   "type": "quote_pull",
+   "text": "Which confused you most: IaaS, PaaS or SaaS?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 238,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Like · Subscribe",
+   "side": "right"
+  },
+  {
+   "start": 242.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Crack IT",
+   "side": "left"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/servers.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 4.2,
+   "index": 0
+  },
+  {
+   "start": 4.2,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 1,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 11.6,
+   "index": 1
+  },
+  {
+   "start": 11.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 IDEAS",
+    "label": "cloud in plain words"
+   },
+   "end": 19.4,
+   "index": 2
+  },
+  {
+   "start": 19.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 24.6,
+   "index": 3
+  },
+  {
+   "start": 24.6,
+   "kind": "broll",
+   "src": "assets/broll/servers2.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 29.74,
+   "index": 4
+  },
+  {
+   "start": 29.74,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WEEKS",
+    "label": "to buy and set up a machine"
+   },
+   "end": 33.95,
+   "index": 5
+  },
+  {
+   "start": 33.95,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "MINUTES",
+    "label": "to get one on the cloud"
+   },
+   "end": 41.5,
+   "index": 6
+  },
+  {
+   "start": 41.5,
+   "kind": "broll",
+   "src": "assets/broll/student.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 43.5,
+   "index": 7
+  },
+  {
+   "start": 43.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "DAILY",
+    "label": "you already use the cloud"
+   },
+   "end": 50.6,
+   "index": 8
+  },
+  {
+   "start": 50.6,
+   "kind": "broll",
+   "src": "assets/broll/servers.mp4",
+   "media_start": 8,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 56.3,
+   "index": 9
+  },
+  {
+   "start": 56.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "DEPLOY",
+    "label": "= run on rented machines"
+   },
+   "end": 61.3,
+   "index": 10
+  },
+  {
+   "start": 61.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 64.6,
+   "index": 11
+  },
+  {
+   "start": 64.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3",
+    "label": "levels of cloud"
+   },
+   "end": 66.5,
+   "index": 12
+  },
+  {
+   "start": 66.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "IaaS",
+    "label": "empty kitchen"
+   },
+   "end": 75.4,
+   "index": 13
+  },
+  {
+   "start": 75.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "PaaS",
+    "label": "stove and gas ready"
+   },
+   "end": 83.7,
+   "index": 14
+  },
+  {
+   "start": 83.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SaaS",
+    "label": "ordering the meal"
+   },
+   "end": 92.5,
+   "index": 15
+  },
+  {
+   "start": 92.5,
+   "kind": "broll",
+   "src": "assets/broll/kitchen.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 97.2,
+   "index": 16
+  },
+  {
+   "start": 97.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 103.4,
+   "index": 17
+  },
+  {
+   "start": 103.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LESS",
+    "label": "you manage as you move right"
+   },
+   "end": 110,
+   "index": 18
+  },
+  {
+   "start": 110,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 113.3,
+   "index": 19
+  },
+  {
+   "start": 113.3,
+   "kind": "broll",
+   "src": "assets/broll/servers.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 119.3,
+   "index": 20
+  },
+  {
+   "start": 119.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SHARED",
+    "label": "security on the cloud"
+   },
+   "end": 128.7,
+   "index": 21
+  },
+  {
+   "start": 128.7,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "OPEN",
+    "label": "storage = leak"
+   },
+   "end": 137.7,
+   "index": 22
+  },
+  {
+   "start": 137.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 144.7,
+   "index": 23
+  },
+  {
+   "start": 144.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 148,
+   "index": 24
+  },
+  {
+   "start": 148,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 154.3,
+   "index": 25
+  },
+  {
+   "start": 154.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 HABITS",
+    "label": "for practising safely"
+   },
+   "end": 161.6,
+   "index": 26
+  },
+  {
+   "start": 161.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WEEKLY",
+    "label": "look at the billing page"
+   },
+   "end": 168.6,
+   "index": 27
+  },
+  {
+   "start": 168.6,
+   "kind": "broll",
+   "src": "assets/broll/browse.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 172,
+   "index": 28
+  },
+  {
+   "start": 172,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "$200",
+    "label": "max free credit · 6 months"
+   },
+   "end": 180.6,
+   "index": 29
+  },
+  {
+   "start": 180.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "6 MONTHS",
+    "label": "then the free account closes"
+   },
+   "end": 187.5,
+   "index": 30
+  },
+  {
+   "start": 187.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "READ",
+    "label": "the current page first"
+   },
+   "end": 191.3,
+   "index": 31
+  },
+  {
+   "start": 191.3,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 4,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 196,
+   "index": 32
+  },
+  {
+   "start": 196,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 204,
+   "index": 33
+  },
+  {
+   "start": 204,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 TRY",
+    "label": "start · log in · delete"
+   },
+   "end": 211.4,
+   "index": 34
+  },
+  {
+   "start": 211.4,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 214.8,
+   "index": 35
+  },
+  {
+   "start": 214.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 221.7,
+   "index": 36
+  },
+  {
+   "start": 221.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 228.9,
+   "index": 37
+  },
+  {
+   "start": 228.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "?",
+    "label": "IaaS · PaaS · SaaS"
+   },
+   "end": 237.6,
+   "index": 38
+  },
+  {
+   "start": 237.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "like · subscribe"
+   },
+   "end": 245.8,
+   "index": 39
+  }
+ ],
+ "camera_moves": []
+}
