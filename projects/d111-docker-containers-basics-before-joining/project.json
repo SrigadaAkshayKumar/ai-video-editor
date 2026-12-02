@@ -1,0 +1,107 @@
+{
+  "name": "d111-docker-containers-basics-before-joining",
+  "createdAt": "2026-12-02T12:29:01.669Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d111-docker-containers-basics-before-joining/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d111/d111-voice.wav",
+    "duration": 257.18,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d111-docker-containers-basics-before-joining/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d111/d111_docker_containers_basics_before_joining_voiceover.txt",
+    "words": 865,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d111-docker-containers-basics-before-joining/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Say",
+    "Docker",
+    "Idea",
+    "Docker Hub",
+    "Ask",
+    "Install Docker Desktop",
+    "Write"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21.95,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-02T12:30:50.375Z",
+      "words": 863,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-02T12:30:54.970Z",
+      "segments": 15,
+      "kept": 253.867
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-02T12:50:41.737Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d111-docker-containers-basics-before-joining/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-02T12:50:46.199Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-02T12:50:46.230Z",
+      "groups": 227
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-02T12:50:47.807Z",
+      "music": 0,
+      "sfx": 19
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-02T12:54:08.757Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d111-docker-containers-basics-before-joining/output/final-16x9.mp4",
+      "duration": 263.888
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.980971,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d111-docker-containers-basics-before-joining/work/cleancut.wav",
+    "duration": 253.866458,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

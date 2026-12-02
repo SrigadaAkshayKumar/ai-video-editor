@@ -1,0 +1,846 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Docker before joining",
+   "eyebrow": "Crack IT · Day 111",
+   "style_hint": "3 ideas in plain words"
+  },
+  {
+   "start": 4.1,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Works on my machine",
+   "side": "left"
+  },
+  {
+   "start": 7,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Senior says: fix it",
+   "side": "right"
+  },
+  {
+   "start": 11.4,
+   "duration": 5.4,
+   "type": "flow_diagram",
+   "text": "3 Docker ideas",
+   "items": [
+    {
+     "label": "?",
+     "sublabel": "Idea 1"
+    },
+    {
+     "label": "?",
+     "sublabel": "Idea 2"
+    },
+    {
+     "label": "?",
+     "sublabel": "Idea 3"
+    }
+   ]
+  },
+  {
+   "start": 17.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Idea 3 deletes work",
+   "side": "left"
+  },
+  {
+   "start": 22.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "A sealed box",
+   "eyebrow": "Idea 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 26,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Own sealed box",
+   "side": "right"
+  },
+  {
+   "start": 29,
+   "duration": 5.4,
+   "type": "flow_diagram",
+   "text": "Same app, 3 versions",
+   "items": [
+    {
+     "label": "Laptop",
+     "sublabel": "v1"
+    },
+    {
+     "label": "Teammate",
+     "sublabel": "v2"
+    },
+    {
+     "label": "Server",
+     "sublabel": "v3"
+    }
+   ]
+  },
+  {
+   "start": 35,
+   "duration": 4.6,
+   "type": "keyword_chip",
+   "text": "Every gap = a failure",
+   "side": "left"
+  },
+  {
+   "start": 40.2,
+   "duration": 3.8,
+   "type": "stat_trio",
+   "text": "The mismatch",
+   "items": [
+    {
+     "value": 3,
+     "label": "machines"
+    },
+    {
+     "value": 3,
+     "label": "versions"
+    },
+    {
+     "value": 1,
+     "label": "broken app"
+    }
+   ]
+  },
+  {
+   "start": 44.6,
+   "duration": 6.4,
+   "type": "flow_diagram",
+   "text": "One container",
+   "items": [
+    {
+     "label": "App + libraries"
+    },
+    {
+     "label": "Container"
+    },
+    {
+     "label": "Same everywhere"
+    }
+   ]
+  },
+  {
+   "start": 51.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Own files · processes · network",
+   "side": "left"
+  },
+  {
+   "start": 56.2,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Others can't see inside",
+   "side": "right"
+  },
+  {
+   "start": 61.2,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Container ≠ small computer",
+   "side": "left"
+  },
+  {
+   "start": 65,
+   "duration": 5.8,
+   "type": "side_note",
+   "text": "A process sharing the OS core",
+   "side": "right"
+  },
+  {
+   "start": 71,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Starts in ~1 second",
+   "side": "left"
+  },
+  {
+   "start": 73.4,
+   "duration": 6.8,
+   "type": "comparison",
+   "side": "right",
+   "text": "Container vs VM",
+   "left": {
+    "label": "Container",
+    "text": "Starts in seconds · shares the core"
+   },
+   "right": {
+    "label": "Virtual machine",
+    "text": "Own full OS · slower to start"
+   }
+  },
+  {
+   "start": 80.6,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Cloud VMs run containers",
+   "side": "left"
+  },
+  {
+   "start": 83.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Image vs container",
+   "eyebrow": "Idea 2",
+   "numeral": "02",
+   "section": 2
+  },
+  {
+   "start": 87.2,
+   "duration": 5.6,
+   "type": "keyword_chip",
+   "text": "Image = the package",
+   "side": "right"
+  },
+  {
+   "start": 93.2,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "Never changes once built",
+   "side": "left"
+  },
+  {
+   "start": 98,
+   "duration": 7,
+   "type": "comparison",
+   "side": "left",
+   "text": "Image vs container",
+   "left": {
+    "label": "Image",
+    "text": "The package · never changes"
+   },
+   "right": {
+    "label": "Container",
+    "text": "A running copy"
+   }
+  },
+  {
+   "start": 105.5,
+   "duration": 3.7,
+   "type": "stat_trio",
+   "text": "One image",
+   "items": [
+    {
+     "value": 10,
+     "label": "containers"
+    },
+    {
+     "value": 1,
+     "label": "image"
+    },
+    {
+     "value": 10,
+     "label": "same start"
+    }
+   ]
+  },
+  {
+   "start": 109.6,
+   "duration": 6.4,
+   "type": "flow_diagram",
+   "text": "Layers, bottom to top",
+   "items": [
+    {
+     "label": "Base system"
+    },
+    {
+     "label": "Language"
+    },
+    {
+     "label": "Libraries"
+    },
+    {
+     "label": "Your code"
+    }
+   ]
+  },
+  {
+   "start": 116.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Base layer: once",
+   "side": "right"
+  },
+  {
+   "start": 120.2,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Registry stores images",
+   "side": "left"
+  },
+  {
+   "start": 124.8,
+   "duration": 1.4,
+   "type": "keyword_chip",
+   "text": "Docker Hub",
+   "side": "right"
+  },
+  {
+   "start": 126.6,
+   "duration": 14,
+   "type": "term_card",
+   "side": "right",
+   "text": "node:22-slim",
+   "eyebrow": "docker.io = registry · node = repository",
+   "items": [
+    {
+     "label": "22-slim = tag · no tag → latest"
+    }
+   ]
+  },
+  {
+   "start": 141,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "latest can change tomorrow",
+   "side": "left"
+  },
+  {
+   "start": 144.6,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Ask for the exact tag",
+   "side": "right"
+  },
+  {
+   "start": 148.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "A container forgets",
+   "eyebrow": "Idea 3",
+   "numeral": "03",
+   "section": 3
+  },
+  {
+   "start": 152.2,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Thin writable layer",
+   "side": "right"
+  },
+  {
+   "start": 156.9,
+   "duration": 2.4,
+   "type": "side_note",
+   "text": "Delete container = data gone",
+   "side": "left"
+  },
+  {
+   "start": 159.7,
+   "duration": 5.6,
+   "type": "big_statement",
+   "text": "A week of test data. Gone.",
+   "eyebrow": "remove the container"
+  },
+  {
+   "start": 165.7,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Image safe, work lost",
+   "side": "left"
+  },
+  {
+   "start": 169.9,
+   "duration": 6.7,
+   "type": "flow_diagram",
+   "text": "Keep your data",
+   "items": [
+    {
+     "label": "Container",
+     "sublabel": "forgets"
+    },
+    {
+     "label": "Volume",
+     "sublabel": "kept safe"
+    }
+   ]
+  },
+  {
+   "start": 177,
+   "duration": 14.2,
+   "type": "checklist",
+   "text": "5 day-one commands",
+   "items": [
+    {
+     "label": "docker pull · download an image",
+     "state": "yes"
+    },
+    {
+     "label": "docker run · start a container",
+     "state": "yes"
+    },
+    {
+     "label": "docker ps · list running",
+     "state": "yes"
+    },
+    {
+     "label": "docker stop · stop one",
+     "state": "yes"
+    },
+    {
+     "label": "docker logs · what it printed",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 191.7,
+   "duration": 5.1,
+   "type": "side_note",
+   "text": "No passwords in an image",
+   "side": "right"
+  },
+  {
+   "start": 197.4,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "3 small steps",
+   "side": "left"
+  },
+  {
+   "start": 200.2,
+   "duration": 10.6,
+   "type": "checklist",
+   "text": "This week",
+   "items": [
+    {
+     "label": "Install Docker Desktop",
+     "state": "yes"
+    },
+    {
+     "label": "Pull, run, ps, logs, stop",
+     "state": "yes"
+    },
+    {
+     "label": "Explain image vs container",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 211.3,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Do it once yourself",
+   "side": "right"
+  },
+  {
+   "start": 216.7,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "10 reads < 1 try",
+   "side": "left"
+  },
+  {
+   "start": 220.2,
+   "duration": 7.6,
+   "type": "side_note",
+   "text": "Classic interview question",
+   "side": "right"
+  },
+  {
+   "start": 228.3,
+   "duration": 11.3,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Sealed box"
+    },
+    {
+     "label": "Image → container"
+    },
+    {
+     "label": "Forgets · use a volume"
+    }
+   ]
+  },
+  {
+   "start": 240.2,
+   "duration": 9.4,
+   "type": "quote_pull",
+   "text": "Used Docker, or new? Write one word.",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 250.3,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Like · Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.6,
+   "index": 0
+  },
+  {
+   "start": 6.6,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "FIX IT",
+    "label": "your senior's ask"
+   },
+   "end": 11.1,
+   "index": 1
+  },
+  {
+   "start": 11.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 IDEAS",
+    "label": "docker in plain words"
+   },
+   "end": 17.2,
+   "index": 2
+  },
+  {
+   "start": 17.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "IDEA 3",
+    "label": "deletes work by surprise"
+   },
+   "end": 22.2,
+   "index": 3
+  },
+  {
+   "start": 22.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 26.9,
+   "index": 4
+  },
+  {
+   "start": 26.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 BOX",
+    "label": "same result everywhere"
+   },
+   "end": 34.7,
+   "index": 5
+  },
+  {
+   "start": 34.7,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "3 VERSIONS",
+    "label": "laptop · teammate · server"
+   },
+   "end": 44.2,
+   "index": 6
+  },
+  {
+   "start": 44.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SEALED",
+    "label": "own files · own network"
+   },
+   "end": 51.3,
+   "index": 7
+  },
+  {
+   "start": 51.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "ISOLATED",
+    "label": "others cannot see inside"
+   },
+   "end": 60.9,
+   "index": 8
+  },
+  {
+   "start": 60.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "PROCESS",
+    "label": "not a small computer"
+   },
+   "end": 71.4,
+   "index": 9
+  },
+  {
+   "start": 71.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "VM",
+    "label": "boots a whole OS"
+   },
+   "end": 79.1,
+   "index": 10
+  },
+  {
+   "start": 79.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CLOUD",
+    "label": "VMs run many containers"
+   },
+   "end": 83.7,
+   "index": 11
+  },
+  {
+   "start": 83.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 87.3,
+   "index": 12
+  },
+  {
+   "start": 87.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "IMAGE",
+    "label": "the package · never changes"
+   },
+   "end": 97.9,
+   "index": 13
+  },
+  {
+   "start": 97.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "CONTAINER",
+    "label": "a running copy"
+   },
+   "end": 105.4,
+   "index": 14
+  },
+  {
+   "start": 105.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LAYERS",
+    "label": "shared · downloaded once"
+   },
+   "end": 116.1,
+   "index": 15
+  },
+  {
+   "start": 116.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SHARED",
+    "label": "base layer, once"
+   },
+   "end": 120,
+   "index": 16
+  },
+  {
+   "start": 120,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "REGISTRY",
+    "label": "Docker Hub by default"
+   },
+   "end": 131,
+   "index": 17
+  },
+  {
+   "start": 131,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "node:22-slim",
+    "label": "repository : tag"
+   },
+   "end": 140.9,
+   "index": 18
+  },
+  {
+   "start": 140.9,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "LATEST",
+    "label": "can change tomorrow"
+   },
+   "end": 148.7,
+   "index": 19
+  },
+  {
+   "start": 148.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 151.4,
+   "index": 20
+  },
+  {
+   "start": 151.4,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "FORGETS",
+    "label": "data lives in a thin layer"
+   },
+   "end": 159.5,
+   "index": 21
+  },
+  {
+   "start": 159.5,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "DATA GONE",
+    "label": "a week of test data"
+   },
+   "end": 169.7,
+   "index": 22
+  },
+  {
+   "start": 169.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "VOLUME",
+    "label": "keep data outside"
+   },
+   "end": 176.9,
+   "index": 23
+  },
+  {
+   "start": 176.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "5 COMMANDS",
+    "label": "enough for day one"
+   },
+   "end": 185.3,
+   "index": 24
+  },
+  {
+   "start": 185.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LOGS",
+    "label": "first place to look"
+   },
+   "end": 191.6,
+   "index": 25
+  },
+  {
+   "start": 191.6,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "NO SECRETS",
+    "label": "never in an image"
+   },
+   "end": 197.2,
+   "index": 26
+  },
+  {
+   "start": 197.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 200,
+   "index": 27
+  },
+  {
+   "start": 200,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 1",
+    "label": "install Docker Desktop"
+   },
+   "end": 211.1,
+   "index": 28
+  },
+  {
+   "start": 211.1,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 220,
+   "index": 29
+  },
+  {
+   "start": 220,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "explain it in your words"
+   },
+   "end": 228.1,
+   "index": 30
+  },
+  {
+   "start": 228.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 IDEAS",
+    "label": "box · image · volume"
+   },
+   "end": 240,
+   "index": 31
+  },
+  {
+   "start": 240,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "USED / NEW",
+    "label": "one word in the comments"
+   },
+   "end": 250,
+   "index": 32
+  },
+  {
+   "start": 250,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "like · subscribe"
+   },
+   "end": 253.87,
+   "index": 33
+  }
+ ],
+ "camera_moves": []
+}
