@@ -1,0 +1,103 @@
+{
+  "name": "d108-api-basics-before-joining",
+  "createdAt": "2026-12-02T04:03:48.644Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d108-api-basics-before-joining/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d108/d108-voice.wav",
+    "duration": 201.14,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d108-api-basics-before-joining/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d108/d108_api_basics_before_joining_voiceover.txt",
+    "words": 662,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d108-api-basics-before-joining/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Basic",
+    "Codes",
+    "Never"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.07,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-02T04:05:33.316Z",
+      "words": 577,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-02T04:06:01.609Z",
+      "segments": 10,
+      "kept": 198.7
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-02T04:26:28.555Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d108-api-basics-before-joining/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-02T04:32:29.873Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-02T04:32:29.902Z",
+      "groups": 165
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-02T04:32:30.634Z",
+      "music": 0,
+      "sfx": 34
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-02T04:35:38.993Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d108-api-basics-before-joining/output/final-16x9.mp4",
+      "duration": 208.755
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.985923,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d108-api-basics-before-joining/work/cleancut.wav",
+    "duration": 198.7,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

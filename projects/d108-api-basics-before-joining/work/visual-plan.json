@@ -1,0 +1,928 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "API basics before joining",
+   "eyebrow": "Crack IT · Day 108",
+   "style_hint": "5 basics you can learn in one evening"
+  },
+  {
+   "start": 3.2,
+   "duration": 3.2,
+   "type": "quote_pull",
+   "text": "\"Just call the API.\"",
+   "eyebrow": "Your team lead, week one"
+  },
+  {
+   "start": 7.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Week-one word",
+   "side": "left"
+  },
+  {
+   "start": 10.6,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "No idea?",
+   "side": "right"
+  },
+  {
+   "start": 13.2,
+   "duration": 3.4,
+   "type": "number_roll",
+   "value": 5,
+   "text": "API basics",
+   "suffix": ""
+  },
+  {
+   "start": 17.2,
+   "duration": 2.8,
+   "type": "side_note",
+   "text": "One can leak data",
+   "side": "left"
+  },
+  {
+   "start": 20.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What is an API?",
+   "eyebrow": "Section 01",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 23.9,
+   "duration": 4.3,
+   "type": "term_card",
+   "side": "right",
+   "text": "API",
+   "eyebrow": "Application Programming Interface",
+   "items": [
+    {
+     "label": "How one program asks another for data"
+    }
+   ]
+  },
+  {
+   "start": 28.6,
+   "duration": 6.8,
+   "type": "flow_diagram",
+   "text": "The restaurant",
+   "items": [
+    {
+     "label": "You",
+     "sublabel": "the app"
+    },
+    {
+     "label": "Waiter",
+     "sublabel": "the API"
+    },
+    {
+     "label": "Kitchen",
+     "sublabel": "the server"
+    }
+   ]
+  },
+  {
+   "start": 35.8,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "API = the waiter",
+   "side": "left"
+  },
+  {
+   "start": 38.6,
+   "duration": 3.5,
+   "type": "flow_diagram",
+   "text": "One round trip",
+   "items": [
+    {
+     "label": "Request"
+    },
+    {
+     "label": "Response"
+    }
+   ]
+  },
+  {
+   "start": 42.6,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Train status",
+   "side": "right"
+  },
+  {
+   "start": 45.7,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Mobile login",
+   "side": "left"
+  },
+  {
+   "start": 50.4,
+   "duration": 4.2,
+   "type": "big_statement",
+   "text": "One request. One response.",
+   "eyebrow": "One"
+  },
+  {
+   "start": 55,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The method",
+   "eyebrow": "Section 02",
+   "numeral": "02",
+   "section": 1
+  },
+  {
+   "start": 58.4,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Pick the method",
+   "side": "left"
+  },
+  {
+   "start": 61.6,
+   "duration": 9.3,
+   "type": "checklist",
+   "text": "Four methods",
+   "items": [
+    {
+     "label": "GET = read",
+     "state": "yes"
+    },
+    {
+     "label": "POST = create",
+     "state": "yes"
+    },
+    {
+     "label": "PUT = update",
+     "state": "yes"
+    },
+    {
+     "label": "DELETE = remove",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 71.4,
+   "duration": 4,
+   "type": "side_note",
+   "text": "Only checking? GET",
+   "side": "left"
+  },
+  {
+   "start": 75.9,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Not DELETE on tests",
+   "side": "right"
+  },
+  {
+   "start": 80.1,
+   "duration": 4.9,
+   "type": "side_note",
+   "text": "A bad first week",
+   "side": "left"
+  },
+  {
+   "start": 85.5,
+   "duration": 2.5,
+   "type": "big_statement",
+   "text": "Read the method first",
+   "eyebrow": "method"
+  },
+  {
+   "start": 88.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Status codes",
+   "eyebrow": "Section 03",
+   "numeral": "03",
+   "section": 2
+  },
+  {
+   "start": 91.7,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "3-digit answer",
+   "side": "right"
+  },
+  {
+   "start": 94.6,
+   "duration": 6.3,
+   "type": "stat_trio",
+   "text": "2xx · Success",
+   "items": [
+    {
+     "label": "OK",
+     "value": 200
+    },
+    {
+     "label": "Created",
+     "value": 201
+    }
+   ]
+  },
+  {
+   "start": 101.3,
+   "duration": 8.3,
+   "type": "data_table",
+   "text": "4xx · Your side",
+   "columns": [
+    "Code",
+    "Meaning"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "401",
+      "Not logged in"
+     ],
+     "at": 2.2
+    },
+    {
+     "cells": [
+      "404",
+      "Not found"
+     ],
+     "at": 4.6
+    }
+   ],
+   "footer": "Check your URL",
+   "footer_at": 6.2
+  },
+  {
+   "start": 109.9,
+   "duration": 5.4,
+   "type": "number_roll",
+   "value": 500,
+   "text": "5xx · Server failed",
+   "suffix": ""
+  },
+  {
+   "start": 115.7,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Tell the service owner",
+   "side": "left"
+  },
+  {
+   "start": 120.6,
+   "duration": 3.4,
+   "type": "flow_diagram",
+   "text": "Two · Four · Five",
+   "items": [
+    {
+     "label": "2xx",
+     "sublabel": "good"
+    },
+    {
+     "label": "4xx",
+     "sublabel": "you"
+    },
+    {
+     "label": "5xx",
+     "sublabel": "them"
+    }
+   ]
+  },
+  {
+   "start": 124.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "JSON",
+   "eyebrow": "Section 04",
+   "numeral": "04",
+   "section": 3
+  },
+  {
+   "start": 128.7,
+   "duration": 8.2,
+   "type": "data_table",
+   "text": "JSON · names and values",
+   "columns": [
+    "Name",
+    "Value"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "name",
+      "Ravi"
+     ],
+     "at": 2
+    },
+    {
+     "cells": [
+      "role",
+      "Fresher"
+     ],
+     "at": 3.6
+    },
+    {
+     "cells": [
+      "city",
+      "?"
+     ],
+     "at": 5.2,
+     "color": "#E63946"
+    }
+   ],
+   "footer": "Spot the missing field",
+   "footer_at": 6.4
+  },
+  {
+   "start": 137.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Keys and tokens",
+   "eyebrow": "Section 05",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 140.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Secret key",
+   "side": "right"
+  },
+  {
+   "start": 143.7,
+   "duration": 1.7,
+   "type": "side_note",
+   "text": "Key = ATM PIN",
+   "side": "left"
+  },
+  {
+   "start": 145.6,
+   "duration": 8.2,
+   "type": "checklist",
+   "text": "Where a key goes",
+   "items": [
+    {
+     "label": "Public chat",
+     "state": "no"
+    },
+    {
+     "label": "Git",
+     "state": "no"
+    },
+    {
+     "label": "Inside code",
+     "state": "no"
+    },
+    {
+     "label": "Environment variable",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 154,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Tell your lead",
+   "side": "right"
+  },
+  {
+   "start": 157.3,
+   "duration": 4.7,
+   "type": "comparison",
+   "side": "right",
+   "text": "Leaked key",
+   "left": {
+    "label": "Report in 10 min",
+    "text": "Small problem"
+   },
+   "right": {
+    "label": "Hide for a week",
+    "text": "Big problem"
+   }
+  },
+  {
+   "start": 162.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Practise this week",
+   "eyebrow": "Section 01",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 165.7,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Free test API",
+   "side": "left"
+  },
+  {
+   "start": 168,
+   "duration": 5,
+   "type": "checklist",
+   "text": "Thirty minutes",
+   "items": [
+    {
+     "label": "Send one GET",
+     "state": "yes"
+    },
+    {
+     "label": "Read the status code",
+     "state": "yes"
+    },
+    {
+     "label": "Read the JSON",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 173.3,
+   "duration": 4.3,
+   "type": "number_roll",
+   "value": 30,
+   "text": "Minutes ahead of most joiners",
+   "suffix": ""
+  },
+  {
+   "start": 178,
+   "duration": 4.6,
+   "type": "flow_diagram",
+   "text": "Break it on purpose",
+   "items": [
+    {
+     "label": "Change method"
+    },
+    {
+     "label": "Break URL"
+    },
+    {
+     "label": "Watch status"
+    }
+   ]
+  },
+  {
+   "start": 183.2,
+   "duration": 6,
+   "type": "matrix_grid",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Request + response"
+    },
+    {
+     "label": "Method"
+    },
+    {
+     "label": "Status code"
+    },
+    {
+     "label": "JSON"
+    },
+    {
+     "label": "Keep keys secret"
+    }
+   ]
+  },
+  {
+   "start": 189.6,
+   "duration": 4.8,
+   "type": "quote_pull",
+   "text": "Which one was new to you?",
+   "eyebrow": "Comment the number"
+  },
+  {
+   "start": 195,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Subscribe · Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 3,
+   "index": 0
+  },
+  {
+   "start": 3,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 9,
+   "index": 1
+  },
+  {
+   "start": 9,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 2,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 13,
+   "index": 2
+  },
+  {
+   "start": 13,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 BASICS",
+    "label": "one evening"
+   },
+   "end": 17,
+   "index": 3
+  },
+  {
+   "start": 17,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "1 LEAK",
+    "label": "can expose company data"
+   },
+   "end": 20.4,
+   "index": 4
+  },
+  {
+   "start": 20.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 23.8,
+   "index": 5
+  },
+  {
+   "start": 23.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "API",
+    "label": "application programming interface"
+   },
+   "end": 28.4,
+   "index": 6
+  },
+  {
+   "start": 28.4,
+   "kind": "broll",
+   "src": "assets/broll/diner.mp4",
+   "media_start": 3,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 32.4,
+   "index": 7
+  },
+  {
+   "start": 32.4,
+   "kind": "broll",
+   "src": "assets/broll/waiter.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 38.4,
+   "index": 8
+  },
+  {
+   "start": 38.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 + 1",
+    "label": "request + response"
+   },
+   "end": 42.2,
+   "index": 9
+  },
+  {
+   "start": 42.2,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 48.3,
+   "index": 10
+  },
+  {
+   "start": 48.3,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "01",
+    "label": "request + response"
+   },
+   "end": 55,
+   "index": 11
+  },
+  {
+   "start": 55,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 58.4,
+   "index": 12
+  },
+  {
+   "start": 58.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "02",
+    "label": "the method"
+   },
+   "end": 61.5,
+   "index": 13
+  },
+  {
+   "start": 61.5,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 15,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 71.3,
+   "index": 14
+  },
+  {
+   "start": 71.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "READ",
+    "label": "GET only reads data"
+   },
+   "end": 75.7,
+   "index": 15
+  },
+  {
+   "start": 75.7,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "DELETE",
+    "label": "real records, gone"
+   },
+   "end": 79.9,
+   "index": 16
+  },
+  {
+   "start": 79.9,
+   "kind": "broll",
+   "src": "assets/broll/type.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 85.3,
+   "index": 17
+  },
+  {
+   "start": 85.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "METHOD",
+    "label": "read it before you send"
+   },
+   "end": 88.2,
+   "index": 18
+  },
+  {
+   "start": 88.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 91.6,
+   "index": 19
+  },
+  {
+   "start": 91.6,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 94.5,
+   "index": 20
+  },
+  {
+   "start": 94.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2xx",
+    "label": "success"
+   },
+   "end": 101.2,
+   "index": 21
+  },
+  {
+   "start": 101.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "4xx",
+    "label": "your side"
+   },
+   "end": 109.8,
+   "index": 22
+  },
+  {
+   "start": 109.8,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "5xx",
+    "label": "their side"
+   },
+   "end": 115.5,
+   "index": 23
+  },
+  {
+   "start": 115.5,
+   "kind": "broll",
+   "src": "assets/broll/girl.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 120.5,
+   "index": 24
+  },
+  {
+   "start": 120.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2 · 4 · 5",
+    "label": "good · you · them"
+   },
+   "end": 124.2,
+   "index": 25
+  },
+  {
+   "start": 124.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 127.6,
+   "index": 26
+  },
+  {
+   "start": 127.6,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 3,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 137.2,
+   "index": 27
+  },
+  {
+   "start": 137.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 140.7,
+   "index": 28
+  },
+  {
+   "start": 140.7,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 145.5,
+   "index": 29
+  },
+  {
+   "start": 145.5,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "NEVER",
+    "label": "public chat · Git · code file"
+   },
+   "end": 153.9,
+   "index": 30
+  },
+  {
+   "start": 153.9,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 157.2,
+   "index": 31
+  },
+  {
+   "start": 157.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 MIN",
+    "label": "vs a week hidden"
+   },
+   "end": 162.2,
+   "index": 32
+  },
+  {
+   "start": 162.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 165.6,
+   "index": 33
+  },
+  {
+   "start": 165.6,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 25,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 173,
+   "index": 34
+  },
+  {
+   "start": 173,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "30 MIN",
+    "label": "ahead of most joiners"
+   },
+   "end": 178,
+   "index": 35
+  },
+  {
+   "start": 178,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 182.8,
+   "index": 36
+  },
+  {
+   "start": 182.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5",
+    "label": "basics recap"
+   },
+   "end": 189.4,
+   "index": 37
+  },
+  {
+   "start": 189.4,
+   "kind": "broll",
+   "src": "assets/broll/girl.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 194.8,
+   "index": 38
+  },
+  {
+   "start": 194.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 198.7,
+   "index": 39
+  }
+ ],
+ "camera_moves": []
+}
