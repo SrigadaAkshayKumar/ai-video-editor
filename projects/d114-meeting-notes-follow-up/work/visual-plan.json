@@ -1,0 +1,842 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.85,
+   "type": "title_slide",
+   "text": "Meeting notes that managers trust",
+   "eyebrow": "Crack IT · Day 114",
+   "style_hint": "First job skills for freshers"
+  },
+  {
+   "start": 3.5,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Nodded. Understood nothing.",
+   "side": "right"
+  },
+  {
+   "start": 6.4,
+   "duration": 2.2,
+   "type": "side_note",
+   "text": "Happens in month one",
+   "side": "left"
+  },
+  {
+   "start": 9,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Starting or waiting to join? Stay.",
+   "side": "right"
+  },
+  {
+   "start": 13.7,
+   "duration": 3.3,
+   "type": "flow_diagram",
+   "text": "Three step habit",
+   "items": [
+    {
+     "label": "Step 1",
+     "sublabel": "?"
+    },
+    {
+     "label": "Step 2",
+     "sublabel": "?"
+    },
+    {
+     "label": "Step 3",
+     "sublabel": "?"
+    }
+   ]
+  },
+  {
+   "start": 17.4,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Step 3 · the one nobody does",
+   "side": "left"
+  },
+  {
+   "start": 20.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why you forget",
+   "eyebrow": "Part 1",
+   "numeral": "01",
+   "section": 1
+  },
+  {
+   "start": 24.3,
+   "duration": 4.1,
+   "type": "flow_diagram",
+   "text": "Listen → Forget → Ask again",
+   "items": [
+    {
+     "label": "Listen"
+    },
+    {
+     "label": "Forget"
+    },
+    {
+     "label": "Ask again"
+    },
+    {
+     "label": "Patience gone"
+    }
+   ]
+  },
+  {
+   "start": 28.9,
+   "duration": 5.1,
+   "type": "keyword_chip",
+   "text": "Memory fades unless written",
+   "side": "right"
+  },
+  {
+   "start": 34.4,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "Last class, no notes?",
+   "side": "left"
+  },
+  {
+   "start": 40,
+   "duration": 5,
+   "type": "keyword_chip",
+   "text": "Writing everything is wrong",
+   "side": "right"
+  },
+  {
+   "start": 45.7,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "A face behind a laptop",
+   "side": "left"
+  },
+  {
+   "start": 49,
+   "duration": 3.5,
+   "type": "quote_pull",
+   "text": "The goal is the right notes.",
+   "eyebrow": "Not more notes"
+  },
+  {
+   "start": 52.75,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Write three things",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 2
+  },
+  {
+   "start": 56.3,
+   "duration": 4.7,
+   "type": "checklist",
+   "side": "right",
+   "text": "Every meeting",
+   "items": [
+    {
+     "label": "Decisions",
+     "state": "yes"
+    },
+    {
+     "label": "Tasks (★ yours)",
+     "state": "yes"
+    },
+    {
+     "label": "New words",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 61.3,
+   "duration": 4.9,
+   "type": "side_note",
+   "text": "Tasks: who, what, by when",
+   "side": "left"
+  },
+  {
+   "start": 66.6,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "New words → separate list",
+   "side": "right"
+  },
+  {
+   "start": 71.4,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "Don't stop the meeting",
+   "side": "left"
+  },
+  {
+   "start": 76.1,
+   "duration": 3.5,
+   "type": "quote_pull",
+   "text": "Three headings beat five pages.",
+   "eyebrow": "That is all"
+  },
+  {
+   "start": 80,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "New words = this week's learning",
+   "side": "right"
+  },
+  {
+   "start": 83.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Ask one question",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 3
+  },
+  {
+   "start": 87.6,
+   "duration": 10.6,
+   "type": "comparison",
+   "side": "right",
+   "text": "One clear question",
+   "left": {
+    "label": "Weak",
+    "text": "Can you explain again?"
+   },
+   "right": {
+    "label": "Strong",
+    "text": "So I fix X by Y, right?"
+   }
+  },
+  {
+   "start": 98.7,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "A story · illustrative",
+   "side": "left"
+  },
+  {
+   "start": 102.7,
+   "duration": 6.3,
+   "type": "timeline",
+   "side": "right",
+   "text": "Ravi's second week",
+   "current": 2,
+   "items": [
+    {
+     "label": "Meeting",
+     "sublabel": "Nods"
+    },
+    {
+     "label": "Day 1-3",
+     "sublabel": "Wrong module"
+    },
+    {
+     "label": "Found",
+     "sublabel": "Never checked"
+    }
+   ]
+  },
+  {
+   "start": 109.5,
+   "duration": 2.4,
+   "type": "quote_pull",
+   "text": "One sentence saves three days.",
+   "eyebrow": "Repeat it back"
+  },
+  {
+   "start": 112.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Send a follow up",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 4
+  },
+  {
+   "start": 115.4,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Within one hour",
+   "side": "left"
+  },
+  {
+   "start": 119.1,
+   "duration": 11.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "The four line note",
+   "items": [
+    {
+     "label": "1 · Thank you",
+     "state": "yes"
+    },
+    {
+     "label": "2 · My understanding",
+     "state": "yes"
+    },
+    {
+     "label": "3 · My tasks + time",
+     "state": "yes"
+    },
+    {
+     "label": "4 · Correct me if wrong",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 130.9,
+   "duration": 5.1,
+   "type": "flow_diagram",
+   "text": "Why it works",
+   "items": [
+    {
+     "label": "Meeting"
+    },
+    {
+     "label": "Note in 1 hour"
+    },
+    {
+     "label": "Correction"
+    },
+    {
+     "label": "Right work"
+    }
+   ]
+  },
+  {
+   "start": 136.4,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "A written record",
+   "side": "right"
+  },
+  {
+   "start": 140.8,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Shows you take work seriously",
+   "side": "left"
+  },
+  {
+   "start": 145.7,
+   "duration": 2.4,
+   "type": "side_note",
+   "text": "Use chat or email",
+   "side": "right"
+  },
+  {
+   "start": 148.5,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "No client data in the note",
+   "side": "left"
+  },
+  {
+   "start": 151.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Do this week",
+   "eyebrow": "Action",
+   "numeral": "04",
+   "section": 5
+  },
+  {
+   "start": 155.5,
+   "duration": 8.5,
+   "type": "checklist",
+   "side": "right",
+   "text": "This week",
+   "items": [
+    {
+     "label": "3 headings in a notebook",
+     "state": "yes"
+    },
+    {
+     "label": "1 checking question",
+     "state": "yes"
+    },
+    {
+     "label": "4 line note in 1 hour",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 164.4,
+   "duration": 8.3,
+   "type": "keyword_chip",
+   "text": "Waiting to join? Practise on a video class",
+   "side": "left"
+  },
+  {
+   "start": 173.1,
+   "duration": 5.7,
+   "type": "quote_pull",
+   "text": "You can take this one.",
+   "eyebrow": "What your manager starts saying"
+  },
+  {
+   "start": 179.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Recap",
+   "eyebrow": "Once more",
+   "numeral": "05",
+   "section": 5
+  },
+  {
+   "start": 183,
+   "duration": 4.2,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Decisions · tasks · words"
+    },
+    {
+     "label": "One question"
+    },
+    {
+     "label": "Four line note"
+    }
+   ]
+  },
+  {
+   "start": 187.6,
+   "duration": 8.4,
+   "type": "quote_pull",
+   "text": "What did you nod at and not understand?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 196.5,
+   "duration": 7,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 3.31,
+   "index": 0
+  },
+  {
+   "start": 3.31,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NODDED",
+    "label": "understood nothing"
+   },
+   "end": 6.2,
+   "index": 1
+  },
+  {
+   "start": 6.2,
+   "kind": "broll",
+   "src": "assets/broll/suits.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.8,
+   "index": 2
+  },
+  {
+   "start": 8.8,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 13.52,
+   "index": 3
+  },
+  {
+   "start": 13.52,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 STEPS",
+    "label": "one meeting habit"
+   },
+   "end": 17.27,
+   "index": 4
+  },
+  {
+   "start": 17.27,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "almost nobody does it"
+   },
+   "end": 19.96,
+   "index": 5
+  },
+  {
+   "start": 19.96,
+   "kind": "broll",
+   "src": "assets/broll/blur.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 24.12,
+   "index": 6
+  },
+  {
+   "start": 24.12,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 AT ONCE",
+    "label": "listen · look smart · translate"
+   },
+   "end": 28.68,
+   "index": 7
+  },
+  {
+   "start": 28.68,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "FORGET",
+    "label": "unless you write it down"
+   },
+   "end": 34.24,
+   "index": 8
+  },
+  {
+   "start": 34.24,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 39.03,
+   "index": 9
+  },
+  {
+   "start": 39.03,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 45.54,
+   "index": 10
+  },
+  {
+   "start": 45.54,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 48.8,
+   "index": 11
+  },
+  {
+   "start": 48.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RIGHT NOTES",
+    "label": "not more notes"
+   },
+   "end": 52.68,
+   "index": 12
+  },
+  {
+   "start": 52.68,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 56.09,
+   "index": 13
+  },
+  {
+   "start": 56.09,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 61.17,
+   "index": 14
+  },
+  {
+   "start": 61.17,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "TASKS",
+    "label": "★ your own"
+   },
+   "end": 66.45,
+   "index": 15
+  },
+  {
+   "start": 66.45,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 75.92,
+   "index": 16
+  },
+  {
+   "start": 75.92,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 HEADINGS",
+    "label": "beat 5 pages"
+   },
+   "end": 79.76,
+   "index": 17
+  },
+  {
+   "start": 79.76,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 83.56,
+   "index": 18
+  },
+  {
+   "start": 83.56,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 87.43,
+   "index": 19
+  },
+  {
+   "start": 87.43,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 98.53,
+   "index": 20
+  },
+  {
+   "start": 98.53,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 102.5,
+   "index": 21
+  },
+  {
+   "start": 102.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 DAYS",
+    "label": "wrong module"
+   },
+   "end": 109.34,
+   "index": 22
+  },
+  {
+   "start": 109.34,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 SENTENCE",
+    "label": "of checking"
+   },
+   "end": 112.02,
+   "index": 23
+  },
+  {
+   "start": 112.02,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 114.78,
+   "index": 24
+  },
+  {
+   "start": 114.78,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 14,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 118.92,
+   "index": 25
+  },
+  {
+   "start": 118.92,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 130.67,
+   "index": 26
+  },
+  {
+   "start": 130.67,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 136.14,
+   "index": 27
+  },
+  {
+   "start": 136.14,
+   "kind": "broll",
+   "src": "assets/broll/blur.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 140.61,
+   "index": 28
+  },
+  {
+   "start": 140.61,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TRUST",
+    "label": "built in the first months"
+   },
+   "end": 145.46,
+   "index": 29
+  },
+  {
+   "start": 145.46,
+   "kind": "broll",
+   "src": "assets/broll/table.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 148.28,
+   "index": 30
+  },
+  {
+   "start": 148.28,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO CLIENT DATA",
+    "label": "in the note"
+   },
+   "end": 151.26,
+   "index": 31
+  },
+  {
+   "start": 151.26,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 152.77,
+   "index": 32
+  },
+  {
+   "start": 152.77,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 158.97,
+   "index": 33
+  },
+  {
+   "start": 158.97,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 164.04,
+   "index": 34
+  },
+  {
+   "start": 164.04,
+   "kind": "broll",
+   "src": "assets/broll/table.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 172.91,
+   "index": 35
+  },
+  {
+   "start": 172.91,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 WEEKS",
+    "label": "proof you listen"
+   },
+   "end": 179.04,
+   "index": 36
+  },
+  {
+   "start": 179.04,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 182.8,
+   "index": 37
+  },
+  {
+   "start": 182.8,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 187.39,
+   "index": 38
+  },
+  {
+   "start": 187.39,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "what did you nod at?"
+   },
+   "end": 196.28,
+   "index": 39
+  },
+  {
+   "start": 196.28,
+   "kind": "broll",
+   "src": "assets/broll/suits.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 203.77,
+   "index": 40
+  }
+ ],
+ "camera_moves": []
+}
