@@ -1,0 +1,102 @@
+{
+  "name": "d107-read-job-description",
+  "createdAt": "2026-12-02T02:06:48.297Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d107-read-job-description/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d107/d107-voice.wav",
+    "duration": 190.48,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d107-read-job-description/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d107/d107_read_job_description_voiceover.txt",
+    "words": 653,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d107-read-job-description/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Part",
+    "Next"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": null,
+  "introAt": 23.6,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-02T02:07:42.681Z",
+      "words": 558,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-02T02:09:17.919Z",
+      "segments": 12,
+      "kept": 186.867
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-02T02:25:40.047Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d107-read-job-description/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-02T02:25:44.655Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-02T02:25:44.687Z",
+      "groups": 169
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-02T02:25:52.817Z",
+      "music": 0,
+      "sfx": 14
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-02T02:26:06.198Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d107-read-job-description/output/final-16x9.mp4",
+      "duration": 186.867
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.984347,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d107-read-job-description/work/cleancut.wav",
+    "duration": 186.866708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

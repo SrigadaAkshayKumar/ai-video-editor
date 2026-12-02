@@ -1,0 +1,801 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "Read the job description",
+   "eyebrow": "Crack IT · Day 107",
+   "style_hint": "The 3 parts that decide your resume"
+  },
+  {
+   "start": 3.2,
+   "duration": 3.8,
+   "type": "quote_pull",
+   "text": "Twenty applications. No reply.",
+   "eyebrow": "Sound familiar?"
+  },
+  {
+   "start": 9.3,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Not your marks?",
+   "side": "left"
+  },
+  {
+   "start": 13.5,
+   "duration": 3.7,
+   "type": "flow_diagram",
+   "text": "Three parts to read",
+   "items": [
+    {
+     "label": "?"
+    },
+    {
+     "label": "?"
+    },
+    {
+     "label": "?"
+    }
+   ]
+  },
+  {
+   "start": 17.9,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Turn it into a resume",
+   "side": "right"
+  },
+  {
+   "start": 21.4,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Revealed at the end",
+   "side": "left"
+  },
+  {
+   "start": 23.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read it like a recruiter",
+   "eyebrow": "Section 01",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 27.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "A filter, not a wish list",
+   "side": "left"
+  },
+  {
+   "start": 32.2,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "Five minutes is enough",
+   "side": "right"
+  },
+  {
+   "start": 37.8,
+   "duration": 5,
+   "type": "checklist",
+   "text": "Part 1 · Must have",
+   "items": [
+    {
+     "label": "Required",
+     "state": "yes"
+    },
+    {
+     "label": "Mandatory",
+     "state": "yes"
+    },
+    {
+     "label": "Must have",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 43.6,
+   "duration": 6.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Java + SQL required",
+   "left": {
+    "label": "Resume has both",
+    "text": "Read by a human"
+   },
+   "right": {
+    "label": "Resume has neither",
+    "text": "Filtered out"
+   }
+  },
+  {
+   "start": 51,
+   "duration": 6.8,
+   "type": "checklist",
+   "text": "Part 2 · Nice to have",
+   "items": [
+    {
+     "label": "Preferred",
+     "state": "yes"
+    },
+    {
+     "label": "Plus",
+     "state": "yes"
+    },
+    {
+     "label": "Good to have",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 58.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Skip a job? No",
+   "side": "left"
+  },
+  {
+   "start": 62.6,
+   "duration": 4.2,
+   "type": "checklist",
+   "text": "Part 3 · Duties",
+   "items": [
+    {
+     "label": "Daily work",
+     "state": "yes"
+    },
+    {
+     "label": "Interview Qs",
+     "state": "yes"
+    },
+    {
+     "label": "Most ignored",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 68.1,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "It predicts the interview",
+   "side": "right"
+  },
+  {
+   "start": 73.2,
+   "duration": 3.8,
+   "type": "flow_diagram",
+   "text": "Duty → Question",
+   "items": [
+    {
+     "label": "Debug prod issues"
+    },
+    {
+     "label": "Interview question"
+    }
+   ]
+  },
+  {
+   "start": 77.8,
+   "duration": 2.8,
+   "type": "flow_diagram",
+   "text": "Duty → Question",
+   "items": [
+    {
+     "label": "Write test cases"
+    },
+    {
+     "label": "Interview question"
+    }
+   ]
+  },
+  {
+   "start": 81.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The experience trap",
+   "eyebrow": "Section 02",
+   "numeral": "02",
+   "section": 1
+  },
+  {
+   "start": 85,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "2 to 3 years?",
+   "side": "left"
+  },
+  {
+   "start": 88.5,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Old JDs get copied",
+   "side": "right"
+  },
+  {
+   "start": 93,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Apply anyway",
+   "side": "left"
+  },
+  {
+   "start": 96,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "5+ years · Senior: skip",
+   "side": "right"
+  },
+  {
+   "start": 101.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Turn it into your resume",
+   "eyebrow": "Section 03",
+   "numeral": "03",
+   "section": 2
+  },
+  {
+   "start": 105.9,
+   "duration": 5.3,
+   "type": "data_table",
+   "text": "Step 1",
+   "columns": [
+    "Skill",
+    "Your proof"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Java",
+      "College project"
+     ],
+     "at": 0.8
+    },
+    {
+     "cells": [
+      "SQL",
+      "Internship"
+     ],
+     "at": 2.2
+    },
+    {
+     "cells": [
+      "Testing",
+      "?"
+     ],
+     "at": 3.6,
+     "color": "#E63946"
+    }
+   ],
+   "footer": "Empty row = learning list",
+   "footer_at": 4.2
+  },
+  {
+   "start": 111.6,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "No proof? Learn it this week",
+   "side": "left"
+  },
+  {
+   "start": 116.6,
+   "duration": 7.6,
+   "type": "word_swap",
+   "from": "Web services",
+   "to": "REST APIs",
+   "text": "Use the job's own words"
+  },
+  {
+   "start": 124.6,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Only if it is true",
+   "side": "right"
+  },
+  {
+   "start": 128,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Interviewer asks first",
+   "side": "left"
+  },
+  {
+   "start": 133,
+   "duration": 5.5,
+   "type": "flow_diagram",
+   "text": "One story per duty",
+   "items": [
+    {
+     "label": "Project"
+    },
+    {
+     "label": "Problem"
+    },
+    {
+     "label": "Result"
+    }
+   ]
+  },
+  {
+   "start": 139.3,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "\"Tell me about your project\"",
+   "side": "left"
+  },
+  {
+   "start": 143.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The scam line",
+   "eyebrow": "Section 04",
+   "numeral": "04",
+   "section": 3
+  },
+  {
+   "start": 147.9,
+   "duration": 6.5,
+   "type": "checklist",
+   "text": "Never pay for",
+   "items": [
+    {
+     "label": "Training",
+     "state": "no"
+    },
+    {
+     "label": "A laptop",
+     "state": "no"
+    },
+    {
+     "label": "A kit",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 154.8,
+   "duration": 5,
+   "type": "side_note",
+   "text": "Sample red flags",
+   "side": "right"
+  },
+  {
+   "start": 160.5,
+   "duration": 5,
+   "type": "checklist",
+   "text": "Red flags",
+   "items": [
+    {
+     "label": "No company name",
+     "state": "no"
+    },
+    {
+     "label": "No location",
+     "state": "no"
+    },
+    {
+     "label": "Personal email only",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 165.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "To sum up",
+   "eyebrow": "Section 05",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 169,
+   "duration": 7.8,
+   "type": "flow_diagram",
+   "text": "Your five minutes",
+   "items": [
+    {
+     "label": "Must have"
+    },
+    {
+     "label": "Responsibilities"
+    },
+    {
+     "label": "Your words"
+    },
+    {
+     "label": "No fees"
+    }
+   ]
+  },
+  {
+   "start": 177.2,
+   "duration": 5.6,
+   "type": "quote_pull",
+   "text": "Role · one missing skill",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 183.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Subscribe · Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/stress.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 3,
+   "index": 0
+  },
+  {
+   "start": 3,
+   "kind": "broll",
+   "src": "assets/broll/listing.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.8,
+   "index": 1
+  },
+  {
+   "start": 8.8,
+   "kind": "broll",
+   "src": "assets/broll/hall.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 13.1,
+   "index": 2
+  },
+  {
+   "start": 13.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 PARTS",
+    "label": "of every job description"
+   },
+   "end": 17.5,
+   "index": 3
+  },
+  {
+   "start": 17.5,
+   "kind": "broll",
+   "src": "assets/broll/write.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 21.2,
+   "index": 4
+  },
+  {
+   "start": 21.2,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "1 LINE",
+    "label": "no reply — revealed at the end"
+   },
+   "end": 23.9,
+   "index": 5
+  },
+  {
+   "start": 23.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 27.2,
+   "index": 6
+  },
+  {
+   "start": 27.2,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 31.8,
+   "index": 7
+  },
+  {
+   "start": 31.8,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 37.6,
+   "index": 8
+  },
+  {
+   "start": 37.6,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "01",
+    "label": "must have"
+   },
+   "end": 43.3,
+   "index": 9
+  },
+  {
+   "start": 43.3,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 48,
+   "index": 10
+  },
+  {
+   "start": 48,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "FILTERED",
+    "label": "before a human reads your name"
+   },
+   "end": 50.8,
+   "index": 11
+  },
+  {
+   "start": 50.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "02",
+    "label": "nice to have"
+   },
+   "end": 58.1,
+   "index": 12
+  },
+  {
+   "start": 58.1,
+   "kind": "broll",
+   "src": "assets/broll/girl.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 62.5,
+   "index": 13
+  },
+  {
+   "start": 62.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "03",
+    "label": "responsibilities"
+   },
+   "end": 67.9,
+   "index": 14
+  },
+  {
+   "start": 67.9,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 73,
+   "index": 15
+  },
+  {
+   "start": 73,
+   "kind": "broll",
+   "src": "assets/broll/mac.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 81.1,
+   "index": 16
+  },
+  {
+   "start": 81.1,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 86.6,
+   "index": 17
+  },
+  {
+   "start": 86.6,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 10,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 92.7,
+   "index": 18
+  },
+  {
+   "start": 92.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "APPLY",
+    "label": "if the skills match"
+   },
+   "end": 95.2,
+   "index": 19
+  },
+  {
+   "start": 95.2,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "SKIP",
+    "label": "5+ years, senior title"
+   },
+   "end": 101.9,
+   "index": 20
+  },
+  {
+   "start": 101.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 105.8,
+   "index": 21
+  },
+  {
+   "start": 105.8,
+   "kind": "broll",
+   "src": "assets/broll/write.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 111.3,
+   "index": 22
+  },
+  {
+   "start": 111.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO PROOF",
+    "label": "= your learning list"
+   },
+   "end": 116.5,
+   "index": 23
+  },
+  {
+   "start": 116.5,
+   "kind": "broll",
+   "src": "assets/broll/mac.mp4",
+   "media_start": 20,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 124.3,
+   "index": 24
+  },
+  {
+   "start": 124.3,
+   "kind": "broll",
+   "src": "assets/broll/pair.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 132.9,
+   "index": 25
+  },
+  {
+   "start": 132.9,
+   "kind": "broll",
+   "src": "assets/broll/execs.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 138.7,
+   "index": 26
+  },
+  {
+   "start": 138.7,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 3,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 143.8,
+   "index": 27
+  },
+  {
+   "start": 143.8,
+   "kind": "graphic",
+   "grade": "hot",
+   "end": 148,
+   "index": 28
+  },
+  {
+   "start": 148,
+   "kind": "graphic",
+   "grade": "hot",
+   "card": {
+    "value": "PAY = SCAM",
+    "label": "never for a job"
+   },
+   "end": 154.6,
+   "index": 29
+  },
+  {
+   "start": 154.6,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 160.4,
+   "index": 30
+  },
+  {
+   "start": 160.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "VERIFY",
+    "label": "official website first"
+   },
+   "end": 165.7,
+   "index": 31
+  },
+  {
+   "start": 165.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 177,
+   "index": 32
+  },
+  {
+   "start": 177,
+   "kind": "broll",
+   "src": "assets/broll/girl.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 183,
+   "index": 33
+  },
+  {
+   "start": 183,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 186.87,
+   "index": 34
+  }
+ ],
+ "camera_moves": []
+}
