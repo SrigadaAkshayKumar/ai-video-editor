@@ -1,0 +1,647 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.85,
+   "type": "title_slide",
+   "text": "Two seniors, two urgent tasks?",
+   "eyebrow": "Crack IT · Day 116",
+   "style_hint": "3 steps to prioritise"
+  },
+  {
+   "start": 3.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Two urgent tasks. One fresher.",
+   "side": "right"
+  },
+  {
+   "start": 11.2,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Starting or waiting to join? Stay.",
+   "side": "left"
+  },
+  {
+   "start": 16.2,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "3 steps. The 2nd one saves you.",
+   "side": "right"
+  },
+  {
+   "start": 21.6,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Everyone needs small things",
+   "side": "right"
+  },
+  {
+   "start": 26,
+   "duration": 2.8,
+   "type": "side_note",
+   "text": "Lead · Senior dev · Tester",
+   "side": "left"
+  },
+  {
+   "start": 30.85,
+   "duration": 6.35,
+   "type": "flow_diagram",
+   "text": "Nobody sees your full list",
+   "items": [
+    {
+     "label": "Lead asks"
+    },
+    {
+     "label": "Senior asks"
+    },
+    {
+     "label": "Tester asks"
+    },
+    {
+     "label": "One fresher",
+     "sublabel": "one list"
+    }
+   ]
+  },
+  {
+   "start": 37.9,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Not unfair. Just can't see.",
+   "side": "left"
+  },
+  {
+   "start": 41.1,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "The catch: two bad reactions",
+   "side": "right"
+  },
+  {
+   "start": 45.2,
+   "duration": 8.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "Two mistakes",
+   "left": {
+    "label": "Yes to all",
+    "text": "Miss both deadlines"
+   },
+   "right": {
+    "label": "Pick quietly",
+    "text": "Other senior finds out late"
+   }
+  },
+  {
+   "start": 54,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Both damage trust",
+   "side": "left"
+  },
+  {
+   "start": 56.45,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Write your list down",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 59.9,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Open a notepad",
+   "side": "right"
+  },
+  {
+   "start": 63.4,
+   "duration": 7.2,
+   "type": "checklist",
+   "side": "right",
+   "text": "For every task",
+   "items": [
+    {
+     "label": "Who asked",
+     "state": "yes"
+    },
+    {
+     "label": "What exactly",
+     "state": "yes"
+    },
+    {
+     "label": "By when",
+     "state": "yes"
+    },
+    {
+     "label": "How long",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 71.2,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Urgent often means tomorrow",
+   "side": "left"
+  },
+  {
+   "start": 75.9,
+   "duration": 2.4,
+   "type": "side_note",
+   "text": "A real deadline ends the conflict",
+   "side": "right"
+  },
+  {
+   "start": 82,
+   "duration": 4.8,
+   "type": "number_roll",
+   "value": 1,
+   "suffix": " hour",
+   "text": "or half a day. A small guess."
+  },
+  {
+   "start": 87.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Don't trust your memory",
+   "side": "right"
+  },
+  {
+   "start": 90.8,
+   "duration": 1.9,
+   "type": "side_note",
+   "text": "One task will vanish",
+   "side": "left"
+  },
+  {
+   "start": 92.95,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Show the conflict",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 96.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Don't choose who matters more",
+   "side": "right"
+  },
+  {
+   "start": 102,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "One short message to your lead",
+   "side": "left"
+  },
+  {
+   "start": 108.3,
+   "duration": 5.2,
+   "type": "quote_pull",
+   "text": "I have two tasks. First: login bug fix from Priya, about two hours.",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 113.7,
+   "duration": 5.7,
+   "type": "quote_pull",
+   "text": "Second: test cases for Arjun, about three hours. Both urgent. Which first?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 119.8,
+   "duration": 9.4,
+   "type": "checklist",
+   "side": "right",
+   "text": "What this message does",
+   "items": [
+    {
+     "label": "Names both tasks",
+     "state": "yes"
+    },
+    {
+     "label": "Gives the time each needs",
+     "state": "yes"
+    },
+    {
+     "label": "Asks one clear question",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 129.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Same level? Reply to both",
+   "side": "left"
+  },
+  {
+   "start": 134.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Tell who has to wait",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 137.5,
+   "duration": 6.3,
+   "type": "timeline",
+   "side": "right",
+   "text": "Once your lead decides",
+   "current": 1,
+   "items": [
+    {
+     "label": "Lead decides"
+    },
+    {
+     "label": "Message the other senior",
+     "sublabel": "at once"
+    },
+    {
+     "label": "Start time"
+    },
+    {
+     "label": "Delivery time"
+    }
+   ]
+  },
+  {
+   "start": 144,
+   "duration": 6.9,
+   "type": "quote_pull",
+   "text": "I'm on the login fix first. I'll start your test cases at 4 pm and send by 6. Is that fine?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 152.3,
+   "duration": 6,
+   "type": "flow_diagram",
+   "text": "Notice the three parts",
+   "items": [
+    {
+     "label": "What you do now"
+    },
+    {
+     "label": "When you start theirs"
+    },
+    {
+     "label": "Check it works"
+    }
+   ]
+  },
+  {
+   "start": 158.6,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Most seniors: okay, no problem",
+   "side": "right"
+  },
+  {
+   "start": 161.8,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Some: it's not that urgent",
+   "side": "left"
+  },
+  {
+   "start": 165,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "The trap: going silent",
+   "side": "right"
+  },
+  {
+   "start": 168.4,
+   "duration": 2.1,
+   "type": "side_note",
+   "text": "Silence becomes a complaint",
+   "side": "left"
+  },
+  {
+   "start": 170.8,
+   "duration": 2.2,
+   "type": "quote_pull",
+   "text": "A short early message builds trust.",
+   "eyebrow": "Remember"
+  },
+  {
+   "start": 173.3,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Will miss it? Message before, not after",
+   "side": "right"
+  },
+  {
+   "start": 178.1,
+   "duration": 11.1,
+   "type": "flow_diagram",
+   "text": "The three steps",
+   "items": [
+    {
+     "label": "Write the list",
+     "sublabel": "real deadlines"
+    },
+    {
+     "label": "Show your lead",
+     "sublabel": "let them decide"
+    },
+    {
+     "label": "Tell who waits",
+     "sublabel": "early and clearly"
+    }
+   ]
+  },
+  {
+   "start": 189.8,
+   "duration": 9,
+   "type": "quote_pull",
+   "text": "What is the hardest work situation you have faced, or fear? Comment it. Still waiting to join? Comment: ready.",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 199.3,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.5,
+   "index": 0
+  },
+  {
+   "start": 6.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "BOTH URGENT",
+    "label": "same afternoon"
+   },
+   "end": 10.8,
+   "index": 1
+  },
+  {
+   "start": 10.8,
+   "kind": "broll",
+   "src": "assets/broll/think.mp4",
+   "media_start": 1,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 20.37,
+   "index": 2
+  },
+  {
+   "start": 20.37,
+   "kind": "broll",
+   "src": "assets/broll/senior.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 30.72,
+   "index": 3
+  },
+  {
+   "start": 30.72,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 37.36,
+   "index": 4
+  },
+  {
+   "start": 37.36,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 1,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 44.97,
+   "index": 5
+  },
+  {
+   "start": 44.97,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 53.62,
+   "index": 6
+  },
+  {
+   "start": 53.62,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 56.39,
+   "index": 7
+  },
+  {
+   "start": 56.39,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 63,
+   "index": 8
+  },
+  {
+   "start": 63,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 THINGS",
+    "label": "who · what · by when"
+   },
+   "end": 70.78,
+   "index": 9
+  },
+  {
+   "start": 70.78,
+   "kind": "broll",
+   "src": "assets/broll/notepad.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 78.42,
+   "index": 10
+  },
+  {
+   "start": 78.42,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ESTIMATE",
+    "label": "a small guess is fine"
+   },
+   "end": 86.93,
+   "index": 11
+  },
+  {
+   "start": 86.93,
+   "kind": "broll",
+   "src": "assets/broll/pen.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 92.88,
+   "index": 12
+  },
+  {
+   "start": 92.88,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 101.8,
+   "index": 13
+  },
+  {
+   "start": 101.8,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 108.26,
+   "index": 14
+  },
+  {
+   "start": 108.26,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 119.56,
+   "index": 15
+  },
+  {
+   "start": 119.56,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "ONE QUESTION",
+    "label": "the decision is theirs"
+   },
+   "end": 129.27,
+   "index": 16
+  },
+  {
+   "start": 129.27,
+   "kind": "broll",
+   "src": "assets/broll/senior.mp4",
+   "media_start": 10,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 134.25,
+   "index": 17
+  },
+  {
+   "start": 134.25,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 143.9,
+   "index": 18
+  },
+  {
+   "start": 143.9,
+   "kind": "broll",
+   "src": "assets/broll/desk2.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 152.03,
+   "index": 19
+  },
+  {
+   "start": 152.03,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 158.41,
+   "index": 20
+  },
+  {
+   "start": 158.41,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 164.74,
+   "index": 21
+  },
+  {
+   "start": 164.74,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 170.7,
+   "index": 22
+  },
+  {
+   "start": 170.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 177.94,
+   "index": 23
+  },
+  {
+   "start": 177.94,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 183.6,
+   "index": 24
+  },
+  {
+   "start": 183.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 189.39,
+   "index": 25
+  },
+  {
+   "start": 189.39,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 199.02,
+   "index": 26
+  },
+  {
+   "start": 199.02,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 203.67,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}

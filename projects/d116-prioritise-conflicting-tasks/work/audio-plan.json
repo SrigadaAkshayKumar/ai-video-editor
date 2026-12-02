@@ -1,0 +1,80 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title hit"
+  },
+  {
+   "time": 30.55,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in flow_diagram"
+  },
+  {
+   "time": 44.9,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in comparison"
+  },
+  {
+   "time": 54.95,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "riser into: Write your list down"
+  },
+  {
+   "time": 63.1,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in checklist"
+  },
+  {
+   "time": 81.7,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in number_roll"
+  },
+  {
+   "time": 91.45,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "riser into: Show the conflict"
+  },
+  {
+   "time": 119.5,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in checklist"
+  },
+  {
+   "time": 132.8,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "riser into: Tell who has to wait"
+  },
+  {
+   "time": 137.2,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in timeline"
+  },
+  {
+   "time": 152,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in flow_diagram"
+  },
+  {
+   "time": 177.8,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "dock-in flow_diagram"
+  }
+ ]
+}
