@@ -1,0 +1,701 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Disagreed with a teammate?",
+   "eyebrow": "Crack IT · Day 106",
+   "style_hint": "The S.T.A.R. answer"
+  },
+  {
+   "start": 3.7,
+   "duration": 3.7,
+   "type": "quote_pull",
+   "text": "Tell me about a time you had a disagreement in a team.",
+   "eyebrow": "The question"
+  },
+  {
+   "start": 8.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "No work experience?",
+   "side": "left"
+  },
+  {
+   "start": 12,
+   "duration": 3.5,
+   "type": "flow_diagram",
+   "text": "A four part method",
+   "items": [
+    {
+     "label": "S"
+    },
+    {
+     "label": "T"
+    },
+    {
+     "label": "A"
+    },
+    {
+     "label": "R"
+    }
+   ]
+  },
+  {
+   "start": 16.5,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "A ready college story",
+   "side": "right"
+  },
+  {
+   "start": 20.5,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "The mistake is in sentence one",
+   "side": "left"
+  },
+  {
+   "start": 23.97,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they ask",
+   "eyebrow": "Section 01",
+   "numeral": "01",
+   "section": 0
+  },
+  {
+   "start": 27.4,
+   "duration": 4.6,
+   "type": "checklist",
+   "text": "They are testing",
+   "items": [
+    {
+     "label": "Do you blame others?",
+     "state": "no"
+    },
+    {
+     "label": "Do you stay silent?",
+     "state": "no"
+    },
+    {
+     "label": "Or solve the problem?",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 36.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Behavioural question",
+   "side": "left"
+  },
+  {
+   "start": 40.5,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "\"Tell me about a time when…\"",
+   "side": "right"
+  },
+  {
+   "start": 46.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The S.T.A.R. method",
+   "eyebrow": "Section 02",
+   "numeral": "02",
+   "section": 1
+  },
+  {
+   "start": 52.6,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "S.T.A.R.",
+   "items": [
+    {
+     "label": "Situation",
+     "sublabel": "where and when"
+    },
+    {
+     "label": "Task",
+     "sublabel": "your part"
+    },
+    {
+     "label": "Action",
+     "sublabel": "what you did"
+    },
+    {
+     "label": "Result",
+     "sublabel": "what changed"
+    }
+   ]
+  },
+  {
+   "start": 60.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Your part: database and testing",
+   "side": "left"
+  },
+  {
+   "start": 64.8,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "Action = the longest part",
+   "side": "right"
+  },
+  {
+   "start": 70.2,
+   "duration": 5.3,
+   "type": "keyword_chip",
+   "text": "Include a number",
+   "side": "left"
+  },
+  {
+   "start": 76.6,
+   "duration": 6.4,
+   "type": "bar_chart",
+   "side": "right",
+   "text": "Share of answer spent on Action (illustrative)",
+   "items": [
+    {
+     "label": "Most freshers",
+     "value": 10
+    },
+    {
+     "label": "Strong answer",
+     "value": 60
+    }
+   ]
+  },
+  {
+   "start": 85.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "A full example",
+   "eyebrow": "Section 03",
+   "numeral": "03",
+   "section": 2
+  },
+  {
+   "start": 89,
+   "duration": 5.5,
+   "type": "number_roll",
+   "value": 3,
+   "suffix": " days",
+   "text": "lost arguing"
+  },
+  {
+   "start": 95.2,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Your job: help decide",
+   "side": "left"
+  },
+  {
+   "start": 99,
+   "duration": 5.6,
+   "type": "flow_diagram",
+   "text": "What I did",
+   "items": [
+    {
+     "label": "List needs"
+    },
+    {
+     "label": "Test both"
+    },
+    {
+     "label": "Show numbers"
+    },
+    {
+     "label": "Decision"
+    }
+   ]
+  },
+  {
+   "start": 105,
+   "duration": 8.6,
+   "type": "stat_trio",
+   "text": "The numbers",
+   "items": [
+    {
+     "value": 1000,
+     "label": "records tested"
+    },
+    {
+     "value": 10,
+     "label": "minute meeting"
+    },
+    {
+     "value": 2,
+     "label": "days early"
+    }
+   ]
+  },
+  {
+   "start": 117.2,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "No big drama. No company.",
+   "side": "right"
+  },
+  {
+   "start": 121,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "A college project is fine",
+   "side": "left"
+  },
+  {
+   "start": 126.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The mistake",
+   "eyebrow": "Section 04",
+   "numeral": "04",
+   "section": 3
+  },
+  {
+   "start": 129.8,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "We tested. We decided.",
+   "side": "left"
+  },
+  {
+   "start": 134.3,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "I tested. I explained.",
+   "side": "right"
+  },
+  {
+   "start": 138.5,
+   "duration": 4.5,
+   "type": "side_note",
+   "text": "We = situation · I = action",
+   "side": "left"
+  },
+  {
+   "start": 143.9,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Never blame a person",
+   "side": "right"
+  },
+  {
+   "start": 148.6,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Say what you learned",
+   "side": "left"
+  },
+  {
+   "start": 151,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Your story bank",
+   "eyebrow": "Section 05",
+   "numeral": "05",
+   "section": 4
+  },
+  {
+   "start": 154.5,
+   "duration": 6.1,
+   "type": "checklist",
+   "text": "Three real moments",
+   "items": [
+    {
+     "label": "Teamwork story",
+     "state": "yes"
+    },
+    {
+     "label": "Failure story",
+     "state": "yes"
+    },
+    {
+     "label": "Deadline story",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 161,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Four lines each",
+   "side": "left"
+  },
+  {
+   "start": 165.3,
+   "duration": 5.3,
+   "type": "number_roll",
+   "value": 90,
+   "suffix": " sec",
+   "text": "say it aloud"
+  },
+  {
+   "start": 170.9,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Record on your phone",
+   "side": "left"
+  },
+  {
+   "start": 173.3,
+   "duration": 7.9,
+   "type": "flow_diagram",
+   "text": "One story, many questions",
+   "items": [
+    {
+     "label": "Conflict"
+    },
+    {
+     "label": "Leadership"
+    },
+    {
+     "label": "Failure"
+    },
+    {
+     "label": "Learning"
+    }
+   ]
+  },
+  {
+   "start": 181.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "To sum up",
+   "eyebrow": "Section 06",
+   "numeral": "06",
+   "section": 5
+  },
+  {
+   "start": 185,
+   "duration": 6.8,
+   "type": "checklist",
+   "text": "Remember",
+   "items": [
+    {
+     "label": "Most time on Action",
+     "state": "yes"
+    },
+    {
+     "label": "I for what you did",
+     "state": "yes"
+    },
+    {
+     "label": "Never blame anyone",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 192.6,
+   "duration": 4.4,
+   "type": "quote_pull",
+   "text": "My teamwork story, in one line.",
+   "eyebrow": "Your turn · comment"
+  },
+  {
+   "start": 197.4,
+   "duration": 6.4,
+   "type": "keyword_chip",
+   "text": "Subscribe · Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/pair.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7.5,
+   "index": 0
+  },
+  {
+   "start": 7.5,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 15.6,
+   "index": 1
+  },
+  {
+   "start": 15.6,
+   "kind": "broll",
+   "src": "assets/broll/group.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 23.97,
+   "index": 2
+  },
+  {
+   "start": 23.97,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 32.3,
+   "index": 3
+  },
+  {
+   "start": 32.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "BLAME? SILENT? SOLVE?",
+    "label": "what they are really testing"
+   },
+   "end": 36.6,
+   "index": 4
+  },
+  {
+   "start": 36.6,
+   "kind": "broll",
+   "src": "assets/broll/laptops.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 46.2,
+   "index": 5
+  },
+  {
+   "start": 46.2,
+   "kind": "broll",
+   "src": "assets/broll/library.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 52.5,
+   "index": 6
+  },
+  {
+   "start": 52.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "S T A R",
+    "label": "four short parts"
+   },
+   "end": 60.5,
+   "index": 7
+  },
+  {
+   "start": 60.5,
+   "kind": "broll",
+   "src": "assets/broll/hall.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 69.7,
+   "index": 8
+  },
+  {
+   "start": 69.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RESULT",
+    "label": "a number or a clear outcome"
+   },
+   "end": 76.2,
+   "index": 9
+  },
+  {
+   "start": 76.2,
+   "kind": "broll",
+   "src": "assets/broll/screen.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 85.3,
+   "index": 10
+  },
+  {
+   "start": 85.3,
+   "kind": "broll",
+   "src": "assets/broll/duo.mp4",
+   "media_start": 6,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 94.8,
+   "index": 11
+  },
+  {
+   "start": 94.8,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 103,
+   "index": 12
+  },
+  {
+   "start": 103,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1,000 RECORDS",
+    "label": "both options tested"
+   },
+   "end": 109.7,
+   "index": 13
+  },
+  {
+   "start": 109.7,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 15,
+   "motion": "pan_right",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 116.8,
+   "index": 14
+  },
+  {
+   "start": 116.8,
+   "kind": "broll",
+   "src": "assets/broll/pen.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 126.2,
+   "index": 15
+  },
+  {
+   "start": 126.2,
+   "kind": "broll",
+   "src": "assets/broll/write.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 134,
+   "index": 16
+  },
+  {
+   "start": 134,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WE → I",
+    "label": "we for situation, I for action"
+   },
+   "end": 143.4,
+   "index": 17
+  },
+  {
+   "start": 143.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO BLAME",
+    "label": "say what you learned"
+   },
+   "end": 151,
+   "index": 18
+  },
+  {
+   "start": 151,
+   "kind": "broll",
+   "src": "assets/broll/diary.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 158.5,
+   "index": 19
+  },
+  {
+   "start": 158.5,
+   "kind": "broll",
+   "src": "assets/broll/bed.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 165,
+   "index": 20
+  },
+  {
+   "start": 165,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 173,
+   "index": 21
+  },
+  {
+   "start": 173,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 STORY",
+    "label": "many questions"
+   },
+   "end": 181.6,
+   "index": 22
+  },
+  {
+   "start": 181.6,
+   "kind": "broll",
+   "src": "assets/broll/group.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 189.5,
+   "index": 23
+  },
+  {
+   "start": 189.5,
+   "kind": "broll",
+   "src": "assets/broll/lab.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 197,
+   "index": 24
+  },
+  {
+   "start": 197,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 204.2,
+   "index": 25
+  }
+ ],
+ "camera_moves": []
+}
