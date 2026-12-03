@@ -1,0 +1,629 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.35,
+   "type": "title_slide",
+   "text": "Freeze in interviews?",
+   "eyebrow": "Crack IT · Day 129",
+   "style_hint": "Practise alone in 3 steps"
+  },
+  {
+   "start": 3.9,
+   "duration": 4,
+   "type": "side_note",
+   "text": "Know the answer, still freeze?",
+   "side": "right"
+  },
+  {
+   "start": 12.5,
+   "duration": 6.4,
+   "type": "step_progress",
+   "side": "left",
+   "text": "Three steps",
+   "current_step": 2,
+   "items": [
+    {
+     "label": "Speak out loud"
+    },
+    {
+     "label": "Record and fix one thing"
+    },
+    {
+     "label": "Practise the bad moment"
+    }
+   ]
+  },
+  {
+   "start": 19.45,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Reading is not speaking",
+   "eyebrow": "Why you freeze",
+   "numeral": "",
+   "section": 1
+  },
+  {
+   "start": 23.2,
+   "duration": 6.4,
+   "type": "side_note",
+   "text": "Eyes read. Your mouth must speak.",
+   "side": "right"
+  },
+  {
+   "start": 30.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Ravi read his notes 5 times",
+   "side": "right"
+  },
+  {
+   "start": 33.6,
+   "duration": 8.2,
+   "type": "quote_pull",
+   "text": "So, um, basically, the project is, um, a project.",
+   "eyebrow": "Illustrative example: Ravi"
+  },
+  {
+   "start": 43.8,
+   "duration": 6,
+   "type": "flow_diagram",
+   "text": "Practise the way the interview works",
+   "items": [
+    {
+     "label": "Read",
+     "sublabel": "not practice"
+    },
+    {
+     "label": "Speak"
+    },
+    {
+     "label": "Listen"
+    },
+    {
+     "label": "Improve"
+    }
+   ]
+  },
+  {
+   "start": 50.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Five questions, out loud",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 2
+  },
+  {
+   "start": 55,
+   "duration": 10,
+   "type": "checklist",
+   "side": "right",
+   "text": "Your five questions",
+   "items": [
+    {
+     "label": "Tell me about yourself",
+     "state": "yes"
+    },
+    {
+     "label": "Tell me about your project",
+     "state": "yes"
+    },
+    {
+     "label": "Why should we hire you?",
+     "state": "yes"
+    },
+    {
+     "label": "One technical topic",
+     "state": "yes"
+    },
+    {
+     "label": "A question for them",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 66,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Stand up. Say it out loud.",
+   "side": "right"
+  },
+  {
+   "start": 70,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Silly for 2 minutes, then normal",
+   "side": "left"
+  },
+  {
+   "start": 73.9,
+   "duration": 7.7,
+   "type": "number_roll",
+   "text": "Maximum per answer",
+   "value": 1,
+   "suffix": " min"
+  },
+  {
+   "start": 81.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Record yourself",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 3
+  },
+  {
+   "start": 85.6,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Uncomfortable, but fastest",
+   "side": "right"
+  },
+  {
+   "start": 89.6,
+   "duration": 1.4,
+   "type": "keyword_chip",
+   "text": "Check only 3 things",
+   "side": "left"
+  },
+  {
+   "start": 92,
+   "duration": 24,
+   "type": "data_table",
+   "text": "Check only three things",
+   "columns": [
+    "Check",
+    "Look for",
+    "Aim"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Filler words",
+      "um, like, basically",
+      "Pause quietly"
+     ],
+     "at": 0.3
+    },
+    {
+     "cells": [
+      "First sentence",
+      "Point or warm-up?",
+      "Point in 10 s"
+     ],
+     "at": 9.9
+    },
+    {
+     "cells": [
+      "Speed",
+      "Can you follow it?",
+      "Slow down"
+     ],
+     "at": 17.2
+    }
+   ],
+   "footer": "FIX ONE THING PER TRY",
+   "footer_at": 21.5
+  },
+  {
+   "start": 116.6,
+   "duration": 5.1,
+   "type": "side_note",
+   "text": "Fix only one thing per try",
+   "side": "right"
+  },
+  {
+   "start": 122.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Practise the bad moment",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 4
+  },
+  {
+   "start": 126,
+   "duration": 8.8,
+   "type": "comparison",
+   "side": "right",
+   "text": "Where interviews go wrong",
+   "left": {
+    "label": "Everyone practises",
+    "text": "The good answers"
+   },
+   "right": {
+    "label": "Almost nobody",
+    "text": "The blank moment"
+   }
+  },
+  {
+   "start": 136.3,
+   "duration": 2.45,
+   "type": "quote_pull",
+   "text": "Let me think for a moment.",
+   "eyebrow": "Rescue line"
+  },
+  {
+   "start": 138.85,
+   "duration": 6.55,
+   "type": "quote_pull",
+   "text": "I have not used that directly, but here is how I would approach it.",
+   "eyebrow": "Rescue line · use your own words"
+  },
+  {
+   "start": 146.6,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Get a question you did not prepare",
+   "side": "right"
+  },
+  {
+   "start": 150.6,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Rescue line first, then an honest try",
+   "side": "left"
+  },
+  {
+   "start": 155.5,
+   "duration": 5,
+   "type": "number_roll",
+   "text": "A pause feels like an hour to you",
+   "value": 3,
+   "suffix": " sec"
+  },
+  {
+   "start": 160.9,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "To them: someone who thinks first",
+   "side": "right"
+  },
+  {
+   "start": 163.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Your 7-day plan",
+   "eyebrow": "Plan",
+   "numeral": "",
+   "section": 5
+  },
+  {
+   "start": 167,
+   "duration": 18.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "Seven days",
+   "items": [
+    {
+     "label": "Day 1",
+     "sublabel": "5 questions, key-point notes"
+    },
+    {
+     "label": "Day 2-3",
+     "sublabel": "Speak each answer aloud"
+    },
+    {
+     "label": "Day 4-5",
+     "sublabel": "Record, fix one thing"
+    },
+    {
+     "label": "Day 6",
+     "sublabel": "Practise the bad moment"
+    },
+    {
+     "label": "Day 7",
+     "sublabel": "Full run, all five"
+    }
+   ]
+  },
+  {
+   "start": 186,
+   "duration": 4.4,
+   "type": "number_roll",
+   "text": "A day is enough",
+   "value": 10,
+   "suffix": " min"
+  },
+  {
+   "start": 191.3,
+   "duration": 8.7,
+   "type": "checklist",
+   "side": "right",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Speak out loud",
+     "state": "yes"
+    },
+    {
+     "label": "Record, fix one thing",
+     "state": "yes"
+    },
+    {
+     "label": "Practise the bad moment",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 201,
+   "duration": 5.5,
+   "type": "big_statement",
+   "text": "Which question makes you freeze most?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 207,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Like if it helped",
+   "side": "left"
+  },
+  {
+   "start": 209.2,
+   "duration": 1.7,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8,
+   "index": 0
+  },
+  {
+   "start": 8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "practise alone"
+   },
+   "end": 13.2,
+   "index": 1
+  },
+  {
+   "start": 13.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "almost nobody does it"
+   },
+   "end": 19.45,
+   "index": 2
+  },
+  {
+   "start": 19.45,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 23,
+   "index": 3
+  },
+  {
+   "start": 23,
+   "kind": "broll",
+   "src": "assets/broll/cafe.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 30.3,
+   "index": 4
+  },
+  {
+   "start": 30.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "READ 5×",
+    "label": "never said out loud"
+   },
+   "end": 37,
+   "index": 5
+  },
+  {
+   "start": 37,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NEVER ALOUD",
+    "label": "not even once"
+   },
+   "end": 43.6,
+   "index": 6
+  },
+  {
+   "start": 43.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 50.9,
+   "index": 7
+  },
+  {
+   "start": 50.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 54.1,
+   "index": 8
+  },
+  {
+   "start": 54.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 QUESTIONS",
+    "label": "not fifty"
+   },
+   "end": 65.4,
+   "index": 9
+  },
+  {
+   "start": 65.4,
+   "kind": "broll",
+   "src": "assets/broll/coffee.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 73.4,
+   "index": 10
+  },
+  {
+   "start": 73.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 81.9,
+   "index": 11
+  },
+  {
+   "start": 81.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 85.1,
+   "index": 12
+  },
+  {
+   "start": 85.1,
+   "kind": "broll",
+   "src": "assets/broll/nervous.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 91,
+   "index": 13
+  },
+  {
+   "start": 91,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 102,
+   "index": 14
+  },
+  {
+   "start": 102,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 109.2,
+   "index": 15
+  },
+  {
+   "start": 109.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 116.2,
+   "index": 16
+  },
+  {
+   "start": 116.2,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 122.3,
+   "index": 17
+  },
+  {
+   "start": 122.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 125.5,
+   "index": 18
+  },
+  {
+   "start": 125.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 135.2,
+   "index": 19
+  },
+  {
+   "start": 135.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 146,
+   "index": 20
+  },
+  {
+   "start": 146,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 10,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 155.3,
+   "index": 21
+  },
+  {
+   "start": 155.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 163.6,
+   "index": 22
+  },
+  {
+   "start": 163.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 166.8,
+   "index": 23
+  },
+  {
+   "start": 166.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 176,
+   "index": 24
+  },
+  {
+   "start": 176,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 185.7,
+   "index": 25
+  },
+  {
+   "start": 185.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 190.7,
+   "index": 26
+  },
+  {
+   "start": 190.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 200,
+   "index": 27
+  },
+  {
+   "start": 200,
+   "kind": "broll",
+   "src": "assets/broll/coffee.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 211.09,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}
