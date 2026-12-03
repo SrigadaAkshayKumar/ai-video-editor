@@ -1,0 +1,100 @@
+{
+  "name": "d119-no-mentor-first-job",
+  "createdAt": "2026-12-03T14:14:09.263Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d119/d119-voice.wav",
+    "duration": 219.180042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d119/d119_no_mentor_first_job_voiceover.txt",
+    "words": 750,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/source/screen-script.md"
+  },
+  "language": "en",
+  "keyterms": [
+    "Pick"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/source/intro.mp4",
+  "introAt": 22.73,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T14:16:11.981Z",
+      "words": 747,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T14:16:20.303Z",
+      "segments": 17,
+      "kept": 214.1
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:47:24.008Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:47:24.152Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:47:24.190Z",
+      "groups": 203
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T14:47:25.003Z",
+      "music": 0,
+      "sfx": 14
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:51:29.045Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/output/final-16x9.mp4",
+      "duration": 224.11
+    }
+  },
+  "detectedLanguage": {
+    "code": "eng",
+    "probability": null
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d119-no-mentor-first-job/work/cleancut.wav",
+    "duration": 214.09975,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

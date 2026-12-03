@@ -1,0 +1,92 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title hit"
+  },
+  {
+   "time": 16.3,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "number_roll reframes"
+  },
+  {
+   "time": 26.4,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "flow_diagram reframes"
+  },
+  {
+   "time": 49.5,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote arrives"
+  },
+  {
+   "time": 54.1,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Pick the right person"
+  },
+  {
+   "time": 69.1,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "checklist reframes"
+  },
+  {
+   "time": 83.7,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Ask small, specific"
+  },
+  {
+   "time": 89,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "comparison reframes"
+  },
+  {
+   "time": 97.3,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote arrives"
+  },
+  {
+   "time": 122.6,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Give something back"
+  },
+  {
+   "time": 143.8,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "timeline reframes"
+  },
+  {
+   "time": 160,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "checklist reframes"
+  },
+  {
+   "time": 190.6,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "step_progress reframes"
+  },
+  {
+   "time": 199.6,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote arrives"
+  }
+ ]
+}

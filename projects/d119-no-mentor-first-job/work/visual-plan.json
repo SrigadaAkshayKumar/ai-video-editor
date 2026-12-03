@@ -1,0 +1,660 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "No mentor at work?",
+   "eyebrow": "Crack IT · Day 119",
+   "style_hint": "3 steps to find one"
+  },
+  {
+   "start": 3.6,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Nobody is guiding you?",
+   "side": "right"
+  },
+  {
+   "start": 9.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "First software job",
+   "side": "left"
+  },
+  {
+   "start": 16.7,
+   "duration": 5.6,
+   "type": "number_roll",
+   "value": 3,
+   "text": "steps to find a mentor"
+  },
+  {
+   "start": 23,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why nobody offers",
+   "eyebrow": "Context",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 26.8,
+   "duration": 8.5,
+   "type": "flow_diagram",
+   "text": "Why nobody offers",
+   "items": [
+    {
+     "label": "Busy seniors"
+    },
+    {
+     "label": "No one notices"
+    },
+    {
+     "label": "You make it easy",
+     "sublabel": "not: you wait"
+    }
+   ]
+  },
+  {
+   "start": 36.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "A mentor grows",
+   "side": "right"
+  },
+  {
+   "start": 40.2,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Small moments, small asks",
+   "side": "left"
+  },
+  {
+   "start": 49.4,
+   "duration": 5.6,
+   "type": "quote_pull",
+   "text": "Make it easy for one senior to help you.",
+   "eyebrow": "Your job"
+  },
+  {
+   "start": 55.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Pick the right person",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 59.6,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Not the most famous",
+   "side": "right"
+  },
+  {
+   "start": 63,
+   "duration": 5.8,
+   "type": "keyword_chip",
+   "text": "2 to 5 years ahead of you",
+   "side": "left"
+  },
+  {
+   "start": 69.5,
+   "duration": 9.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Three signs",
+   "items": [
+    {
+     "label": "Explains, not just fixes",
+     "state": "yes"
+    },
+    {
+     "label": "Answers kindly",
+     "state": "yes"
+    },
+    {
+     "label": "Does the work you want",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 79.3,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "Pick one person. Not five.",
+   "side": "left"
+  },
+  {
+   "start": 85.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Ask small, specific",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 89.4,
+   "duration": 7.1,
+   "type": "comparison",
+   "side": "left",
+   "text": "Two kinds of ask",
+   "left": {
+    "label": "Heavy ask",
+    "text": "Can you mentor me?"
+   },
+   "right": {
+    "label": "Light ask",
+    "text": "Five minutes on one question"
+   }
+  },
+  {
+   "start": 97.2,
+   "duration": 8.8,
+   "type": "quote_pull",
+   "text": "I read the wiki and tried it on my test branch. Why do we run this step twice?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 106.9,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Shows your homework",
+   "side": "right"
+  },
+  {
+   "start": 110.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Easy to answer",
+   "side": "left"
+  },
+  {
+   "start": 116.8,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Close the loop: I tried it and it worked",
+   "side": "right"
+  },
+  {
+   "start": 124.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Give something back",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 127.6,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Give attention",
+   "side": "right"
+  },
+  {
+   "start": 131.2,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Share meeting notes",
+   "side": "left"
+  },
+  {
+   "start": 136.1,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Tell them it helped",
+   "side": "right"
+  },
+  {
+   "start": 144.2,
+   "duration": 6.1,
+   "type": "timeline",
+   "side": "left",
+   "text": "How it grows",
+   "current": 3,
+   "items": [
+    {
+     "label": "Week 1",
+     "sublabel": "Small question"
+    },
+    {
+     "label": "Week 2",
+     "sublabel": "Share result"
+    },
+    {
+     "label": "Week 4",
+     "sublabel": "Short catch-up"
+    },
+    {
+     "label": "Later",
+     "sublabel": "A real mentor"
+    }
+   ]
+  },
+  {
+   "start": 151.2,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Trap: same person, every problem",
+   "side": "right"
+  },
+  {
+   "start": 156,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Try first",
+   "side": "left"
+  },
+  {
+   "start": 160.4,
+   "duration": 12.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "This week",
+   "items": [
+    {
+     "label": "Today: name one senior",
+     "state": "yes"
+    },
+    {
+     "label": "Tomorrow: one question, tried first",
+     "state": "yes"
+    },
+    {
+     "label": "By Friday: send, listen, report back",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 174.4,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Another team",
+   "side": "right"
+  },
+  {
+   "start": 178,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Your joining batch",
+   "side": "left"
+  },
+  {
+   "start": 180.8,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Online tech community",
+   "side": "right"
+  },
+  {
+   "start": 186.4,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Never share client data",
+   "side": "right"
+  },
+  {
+   "start": 191,
+   "duration": 7.7,
+   "type": "step_progress",
+   "side": "right",
+   "text": "The three steps",
+   "current_step": 2,
+   "items": [
+    {
+     "label": "Pick one person"
+    },
+    {
+     "label": "Ask small, close the loop"
+    },
+    {
+     "label": "Give something back"
+    }
+   ]
+  },
+  {
+   "start": 199.5,
+   "duration": 7.9,
+   "type": "quote_pull",
+   "text": "Who helped you most, and what did they do? No one yet? Comment looking.",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 208.6,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.5,
+   "index": 0
+  },
+  {
+   "start": 8.5,
+   "kind": "broll",
+   "src": "assets/broll/headset.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 16.5,
+   "index": 1
+  },
+  {
+   "start": 16.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "find a mentor"
+   },
+   "end": 22.95,
+   "index": 2
+  },
+  {
+   "start": 22.95,
+   "kind": "broll",
+   "src": "assets/broll/quiet.mp4",
+   "media_start": 0,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 30.4,
+   "index": 3
+  },
+  {
+   "start": 30.4,
+   "kind": "broll",
+   "src": "assets/broll/call.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 36,
+   "index": 4
+  },
+  {
+   "start": 36,
+   "kind": "broll",
+   "src": "assets/broll/helping.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 45.5,
+   "index": 5
+  },
+  {
+   "start": 45.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MAKE IT EASY",
+    "label": "for one senior"
+   },
+   "end": 55.49,
+   "index": 6
+  },
+  {
+   "start": 55.49,
+   "kind": "broll",
+   "src": "assets/broll/chat.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 62.5,
+   "index": 7
+  },
+  {
+   "start": 62.5,
+   "kind": "broll",
+   "src": "assets/broll/whiteboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 69.1,
+   "index": 8
+  },
+  {
+   "start": 69.1,
+   "kind": "broll",
+   "src": "assets/broll/peers.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 79,
+   "index": 9
+  },
+  {
+   "start": 79,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "ONE",
+    "label": "not five"
+   },
+   "end": 85.06,
+   "index": 10
+  },
+  {
+   "start": 85.06,
+   "kind": "broll",
+   "src": "assets/broll/coffee.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 91,
+   "index": 11
+  },
+  {
+   "start": 91,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 5,
+   "motion": "pan_right",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 96.79,
+   "index": 12
+  },
+  {
+   "start": 96.79,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 12,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 106.2,
+   "index": 13
+  },
+  {
+   "start": 106.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 MIN",
+    "label": "easy to answer"
+   },
+   "end": 114.65,
+   "index": 14
+  },
+  {
+   "start": 114.65,
+   "kind": "broll",
+   "src": "assets/broll/helping.mp4",
+   "media_start": 9,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 123.94,
+   "index": 15
+  },
+  {
+   "start": 123.94,
+   "kind": "broll",
+   "src": "assets/broll/peers.mp4",
+   "media_start": 8,
+   "motion": "pan_left",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 130.83,
+   "index": 16
+  },
+  {
+   "start": 130.83,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 138.5,
+   "index": 17
+  },
+  {
+   "start": 138.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RESPECT",
+    "label": "feels good"
+   },
+   "end": 144,
+   "index": 18
+  },
+  {
+   "start": 144,
+   "kind": "broll",
+   "src": "assets/broll/quiet.mp4",
+   "media_start": 7,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 150.67,
+   "index": 19
+  },
+  {
+   "start": 150.67,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 10,
+   "motion": "pan_left",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 159.65,
+   "index": 20
+  },
+  {
+   "start": 159.65,
+   "kind": "broll",
+   "src": "assets/broll/headset.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 167,
+   "index": 21
+  },
+  {
+   "start": 167,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "THIS WEEK",
+    "label": "three small moves"
+   },
+   "end": 173.9,
+   "index": 22
+  },
+  {
+   "start": 173.9,
+   "kind": "broll",
+   "src": "assets/broll/peers.mp4",
+   "media_start": 9,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 180.4,
+   "index": 23
+  },
+  {
+   "start": 180.4,
+   "kind": "broll",
+   "src": "assets/broll/coffee.mp4",
+   "media_start": 9,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 185.43,
+   "index": 24
+  },
+  {
+   "start": 185.43,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO CLIENT DATA",
+    "label": "outside the company"
+   },
+   "end": 190.74,
+   "index": 25
+  },
+  {
+   "start": 190.74,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 30,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 199.04,
+   "index": 26
+  },
+  {
+   "start": 199.04,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "who helped you?"
+   },
+   "end": 207.7,
+   "index": 27
+  },
+  {
+   "start": 207.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SUBSCRIBE",
+    "label": "Crack IT"
+   },
+   "end": 214.1,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}
