@@ -1,0 +1,104 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title hit"
+  },
+  {
+   "time": 4.5,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "soft chip tick"
+  },
+  {
+   "time": 8.5,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram arrives"
+  },
+  {
+   "time": 22.7,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Why it happens"
+  },
+  {
+   "time": 36.7,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram arrives"
+  },
+  {
+   "time": 51.4,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Pause and write"
+  },
+  {
+   "time": 62.9,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "checklist arrives"
+  },
+  {
+   "time": 84.4,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Fix, then talk"
+  },
+  {
+   "time": 89,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "quote_pull arrives"
+  },
+  {
+   "time": 98.9,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "soft chip tick"
+  },
+  {
+   "time": 111,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "quote_pull arrives"
+  },
+  {
+   "time": 123.5,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Know your limit"
+  },
+  {
+   "time": 130.5,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "comparison arrives"
+  },
+  {
+   "time": 142.7,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "checklist arrives"
+  },
+  {
+   "time": 172.5,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement arrives"
+  },
+  {
+   "time": 179.6,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "quote_pull arrives"
+  }
+ ]
+}

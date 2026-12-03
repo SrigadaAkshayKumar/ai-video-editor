@@ -1,0 +1,102 @@
+{
+  "name": "d118-harsh-manager-first-job",
+  "createdAt": "2026-12-03T02:06:07.206Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d118-harsh-manager-first-job/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d118/d118-voice.wav",
+    "duration": 198.42,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d118-harsh-manager-first-job/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d118/d118_harsh_manager_first_job_voiceover.txt",
+    "words": 683,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d118-harsh-manager-first-job/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Often",
+    "Pause",
+    "Fix"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.3,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T02:10:24.987Z",
+      "words": 683,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T02:10:24.399Z",
+      "segments": 14,
+      "kept": 192.467
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T02:27:34.600Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d118-harsh-manager-first-job/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T02:27:41.555Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T02:27:41.585Z",
+      "groups": 177
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T02:27:54.811Z",
+      "music": 0,
+      "sfx": 16
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T02:29:50.655Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d118-harsh-manager-first-job/output/final-16x9.mp4",
+      "duration": 202.474
+    }
+  },
+  "detectedLanguage": {
+    "code": "eng",
+    "probability": null
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d118-harsh-manager-first-job/work/cleancut.wav",
+    "duration": 192.466583,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
