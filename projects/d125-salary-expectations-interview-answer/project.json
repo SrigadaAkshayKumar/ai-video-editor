@@ -1,0 +1,103 @@
+{
+  "name": "d125-salary-expectations-interview-answer",
+  "createdAt": "2026-12-03T16:42:06.965Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d125-salary-expectations-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d125/d125-voice.wav",
+    "duration": 196.34,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d125-salary-expectations-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d125/d125_salary_expectations_interview_answer_voiceover.txt",
+    "words": 669,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d125-salary-expectations-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Say",
+    "Write",
+    "Trap"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 23.83,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T16:44:01.903Z",
+      "words": 657,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T16:44:35.628Z",
+      "segments": 16,
+      "kept": 185.867
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T17:00:28.190Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d125-salary-expectations-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T17:00:33.558Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T17:00:33.586Z",
+      "groups": 167
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T17:00:34.229Z",
+      "music": 0,
+      "sfx": 21
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T17:03:19.316Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d125-salary-expectations-interview-answer/output/final-16x9.mp4",
+      "duration": 195.886
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.964672,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d125-salary-expectations-interview-answer/work/cleancut.wav",
+    "duration": 185.866833,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
