@@ -1,0 +1,104 @@
+{
+  "name": "d136-first-programming-language-before-joining",
+  "createdAt": "2026-12-03T21:18:09.655Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d136-first-programming-language-before-joining/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d136/d136-voice.wav",
+    "duration": 202.200042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d136-first-programming-language-before-joining/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d136/d136_first_programming_language_before_joining_voiceover.txt",
+    "words": 661,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d136-first-programming-language-before-joining/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Learn Python",
+    "Learn",
+    "Find",
+    "Write"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 23.6,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T21:19:19.413Z",
+      "words": 657,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T21:19:22.658Z",
+      "segments": 16,
+      "kept": 198.033
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T21:54:25.818Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d136-first-programming-language-before-joining/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T21:54:25.944Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T21:54:25.977Z",
+      "groups": 179
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T21:54:26.759Z",
+      "music": 0,
+      "sfx": 25
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T21:56:43.271Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d136-first-programming-language-before-joining/output/final-16x9.mp4",
+      "duration": 208.042
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.973251,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d136-first-programming-language-before-joining/work/cleancut.wav",
+    "duration": 198.033292,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

@@ -1,0 +1,716 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "First language?",
+   "eyebrow": "Crack IT · Day 136",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 3.6,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Python? Java?",
+   "side": "right"
+  },
+  {
+   "start": 6.2,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Or the new thing?",
+   "side": "left"
+  },
+  {
+   "start": 9.2,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Stuck scrolling",
+   "side": "right"
+  },
+  {
+   "start": 12.2,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Waiting to join?",
+   "side": "left"
+  },
+  {
+   "start": 16.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "3 steps, no fear",
+   "side": "right"
+  },
+  {
+   "start": 20.2,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Step 3 saves month one",
+   "side": "left"
+  },
+  {
+   "start": 24,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why the confusion",
+   "eyebrow": "Context",
+   "numeral": "?",
+   "section": 0
+  },
+  {
+   "start": 27.3,
+   "duration": 6.3,
+   "type": "comparison",
+   "side": "right",
+   "text": "Who says what",
+   "left": {
+    "label": "Language fans",
+    "text": "Mine is the only one"
+   },
+   "right": {
+    "label": "Your company",
+    "text": "Learn what the project needs"
+   }
+  },
+  {
+   "start": 34,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Trained in a new language",
+   "side": "right"
+  },
+  {
+   "start": 38,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Basics carry over",
+   "side": "left"
+  },
+  {
+   "start": 40.9,
+   "duration": 8,
+   "type": "checklist",
+   "side": "right",
+   "text": "The real skill",
+   "items": [
+    {
+     "label": "Variables",
+     "state": "yes"
+    },
+    {
+     "label": "Conditions",
+     "state": "yes"
+    },
+    {
+     "label": "Loops",
+     "state": "yes"
+    },
+    {
+     "label": "Functions",
+     "state": "yes"
+    },
+    {
+     "label": "Lists",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 49.1,
+   "duration": 3.8,
+   "type": "big_statement",
+   "text": "Second language: weeks, not years",
+   "eyebrow": "weeks"
+  },
+  {
+   "start": 53.3,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Like driving a new car",
+   "side": "right"
+  },
+  {
+   "start": 57.1,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Strange for a day",
+   "side": "left"
+  },
+  {
+   "start": 61.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Company's language",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 65.6,
+   "duration": 15.3,
+   "type": "flow_diagram",
+   "text": "Where to look",
+   "items": [
+    {
+     "label": "Offer email"
+    },
+    {
+     "label": "Careers page"
+    },
+    {
+     "label": "Batch group"
+    },
+    {
+     "label": "Recruiter mail"
+    }
+   ]
+  },
+  {
+   "start": 81.5,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Nothing found?",
+   "side": "right"
+  },
+  {
+   "start": 84.3,
+   "duration": 6.3,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "Hi [Recruiter name],\nI am preparing before joining.\nWhich technologies does the training cover?\nThank you, [Your name]"
+  },
+  {
+   "start": 91,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Two lines, no promise",
+   "side": "right"
+  },
+  {
+   "start": 94.6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Ask for information",
+   "side": "left"
+  },
+  {
+   "start": 98.3,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Trap: random posts",
+   "side": "right"
+  },
+  {
+   "start": 101.6,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "Only your mail or recruiter can tell you",
+   "side": "left"
+  },
+  {
+   "start": 107.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "One language, four weeks",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 111.2,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Company language first",
+   "side": "right"
+  },
+  {
+   "start": 113.9,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Else: what you know",
+   "side": "left"
+  },
+  {
+   "start": 117.9,
+   "duration": 5.5,
+   "type": "side_note",
+   "text": "Trap: switching every week",
+   "side": "right"
+  },
+  {
+   "start": 124,
+   "duration": 7.9,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Each day",
+   "items": [
+    {
+     "label": "Read one short topic"
+    },
+    {
+     "label": "Write it, don't copy"
+    },
+    {
+     "label": "Change it, break it"
+    },
+    {
+     "label": "30-60 minutes"
+    }
+   ]
+  },
+  {
+   "start": 132.3,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "A simple plan",
+   "side": "right"
+  },
+  {
+   "start": 135,
+   "duration": 13.9,
+   "type": "timeline",
+   "side": "right",
+   "text": "Four weeks",
+   "items": [
+    {
+     "label": "Week 1",
+     "sublabel": "Variables, input, conditions"
+    },
+    {
+     "label": "Week 2",
+     "sublabel": "Loops and lists"
+    },
+    {
+     "label": "Week 3",
+     "sublabel": "Functions, reading errors"
+    },
+    {
+     "label": "Week 4",
+     "sublabel": "One tiny project"
+    }
+   ]
+  },
+  {
+   "start": 149.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Tools around the language",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 153.8,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Day one: no puzzles",
+   "side": "right"
+  },
+  {
+   "start": 156.9,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Clone, run, read errors",
+   "side": "left"
+  },
+  {
+   "start": 161.4,
+   "duration": 6.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "Learn the tools",
+   "items": [
+    {
+     "label": "Terminal",
+     "state": "yes"
+    },
+    {
+     "label": "Git",
+     "state": "yes"
+    },
+    {
+     "label": "Searching errors",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 168.1,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "1 hour a week",
+   "side": "right"
+  },
+  {
+   "start": 172.5,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "Don't memorise syntax",
+   "eyebrow": "syntax"
+  },
+  {
+   "start": 175.9,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Seniors search it daily",
+   "side": "left"
+  },
+  {
+   "start": 178.5,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Read. Understand. Ask.",
+   "side": "right"
+  },
+  {
+   "start": 182.9,
+   "duration": 6.4,
+   "type": "step_progress",
+   "side": "left",
+   "text": "The three steps",
+   "current_step": 2,
+   "items": [
+    {
+     "label": "Find your company's language"
+    },
+    {
+     "label": "One language, four weeks"
+    },
+    {
+     "label": "Learn the tools"
+    }
+   ]
+  },
+  {
+   "start": 189.8,
+   "duration": 3.8,
+   "type": "big_statement",
+   "text": "Which language? What stops you?",
+   "eyebrow": "stops"
+  },
+  {
+   "start": 194.1,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "One line, below",
+   "side": "right"
+  },
+  {
+   "start": 196.2,
+   "duration": 1.7,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "left"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.86,
+   "index": 0
+  },
+  {
+   "start": 8.86,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CONFUSED?",
+    "label": "every friend, different advice"
+   },
+   "end": 15.2,
+   "index": 1
+  },
+  {
+   "start": 15.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "one language, no fear"
+   },
+   "end": 19.92,
+   "index": 2
+  },
+  {
+   "start": 19.92,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "saves your first month"
+   },
+   "end": 23.72,
+   "index": 3
+  },
+  {
+   "start": 23.72,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 28.93,
+   "index": 4
+  },
+  {
+   "start": 28.93,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "FANS",
+    "label": "vs what your company needs"
+   },
+   "end": 33.84,
+   "index": 5
+  },
+  {
+   "start": 33.84,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 40.45,
+   "index": 6
+  },
+  {
+   "start": 40.45,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THINK IN STEPS",
+    "label": "not one syntax"
+   },
+   "end": 46.5,
+   "index": 7
+  },
+  {
+   "start": 46.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 BASICS",
+    "label": "carry to any language"
+   },
+   "end": 52.97,
+   "index": 8
+  },
+  {
+   "start": 52.97,
+   "kind": "broll",
+   "src": "assets/broll/driving.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 61.06,
+   "index": 9
+  },
+  {
+   "start": 61.06,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 72.7,
+   "index": 10
+  },
+  {
+   "start": 72.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ASK",
+    "label": "the batch group"
+   },
+   "end": 81.3,
+   "index": 11
+  },
+  {
+   "start": 81.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO ANSWER?",
+    "label": "email the recruiter"
+   },
+   "end": 88.6,
+   "index": 12
+  },
+  {
+   "start": 88.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 LINES",
+    "label": "short polite mail"
+   },
+   "end": 96.1,
+   "index": 13
+  },
+  {
+   "start": 96.1,
+   "kind": "broll",
+   "src": "assets/broll/codedark.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 107.31,
+   "index": 14
+  },
+  {
+   "start": 107.31,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 115,
+   "index": 15
+  },
+  {
+   "start": 115,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE ONLY",
+    "label": "stay with it"
+   },
+   "end": 124,
+   "index": 16
+  },
+  {
+   "start": 124,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "30-60 MIN",
+    "label": "every day"
+   },
+   "end": 134.3,
+   "index": 17
+  },
+  {
+   "start": 134.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "4 WEEKS",
+    "label": "one language"
+   },
+   "end": 141.8,
+   "index": 18
+  },
+  {
+   "start": 141.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BUILD",
+    "label": "marks calculator"
+   },
+   "end": 149.36,
+   "index": 19
+  },
+  {
+   "start": 149.36,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 153.5,
+   "index": 20
+  },
+  {
+   "start": 153.5,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 161.3,
+   "index": 21
+  },
+  {
+   "start": 161.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TOOLS",
+    "label": "terminal, Git, search"
+   },
+   "end": 168,
+   "index": 22
+  },
+  {
+   "start": 168,
+   "kind": "broll",
+   "src": "assets/broll/codedark.mp4",
+   "media_start": 10,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 172.5,
+   "index": 23
+  },
+  {
+   "start": 172.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO SYNTAX",
+    "label": "memorising"
+   },
+   "end": 175.8,
+   "index": 24
+  },
+  {
+   "start": 175.8,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 182.66,
+   "index": 25
+  },
+  {
+   "start": 182.66,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "company, 4 weeks, tools"
+   },
+   "end": 189.7,
+   "index": 26
+  },
+  {
+   "start": 189.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR TURN",
+    "label": "comment below"
+   },
+   "end": 194,
+   "index": 27
+  },
+  {
+   "start": 194,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 198.03,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}

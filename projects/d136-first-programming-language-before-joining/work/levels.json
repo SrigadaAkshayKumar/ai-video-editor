@@ -1,0 +1,65 @@
+{
+  "narration": {
+    "mean": -25.2,
+    "peak": -5
+  },
+  "music": {},
+  "sfx": {
+    "impact": {
+      "gain": 0.021188788112620493,
+      "limitedBy": "transient-floor",
+      "trimDb": -4.7,
+      "band": "sub",
+      "seconds": 0.37
+    },
+    "click": {
+      "gain": 0.841395141645195,
+      "limitedBy": "transient-floor",
+      "trimDb": 0,
+      "band": "vocal",
+      "seconds": 0.06
+    },
+    "clock_tick": {
+      "gain": 0.5267645771375026,
+      "limitedBy": "rms",
+      "trimDb": -6.4,
+      "band": "vocal",
+      "seconds": 0.48
+    },
+    "riser": {
+      "gain": 0.02,
+      "limitedBy": "transient-floor",
+      "trimDb": -8,
+      "band": "sub",
+      "seconds": 1.71
+    },
+    "typing": {
+      "gain": 0.7571514202250417,
+      "limitedBy": "transient-floor",
+      "trimDb": -3.3,
+      "band": "vocal",
+      "seconds": 0.3
+    },
+    "sub_drop": {
+      "gain": 0.020220845176907316,
+      "limitedBy": "transient-floor",
+      "trimDb": -5.2,
+      "band": "sub",
+      "seconds": 0.4
+    },
+    "reveal": {
+      "gain": 0.04265795188015926,
+      "limitedBy": "rms",
+      "trimDb": 0,
+      "band": "mixed",
+      "seconds": 0.17
+    },
+    "ding": {
+      "gain": 0.3845917820453535,
+      "limitedBy": "transient-floor",
+      "trimDb": -8,
+      "band": "vocal",
+      "seconds": 0.7
+    }
+  }
+}
