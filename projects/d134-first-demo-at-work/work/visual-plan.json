@@ -1,0 +1,742 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "Demo tomorrow?",
+   "eyebrow": "Crack IT · Day 134",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 3.5,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Not sure it even works",
+   "side": "left"
+  },
+  {
+   "start": 8.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "A room full of seniors",
+   "side": "right"
+  },
+  {
+   "start": 12,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "3 steps, no freezing",
+   "side": "left"
+  },
+  {
+   "start": 16.4,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Step 3 saves you",
+   "side": "right"
+  },
+  {
+   "start": 19.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What a demo is",
+   "eyebrow": "Context",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 22.9,
+   "duration": 4.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Exam vs demo",
+   "left": {
+    "label": "Exam",
+    "text": "Marks and fear"
+   },
+   "right": {
+    "label": "Demo",
+    "text": "Progress and feedback"
+   }
+  },
+  {
+   "start": 28.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Nobody expects perfect",
+   "side": "right"
+  },
+  {
+   "start": 31.8,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Seniors were nervous once too",
+   "side": "left"
+  },
+  {
+   "start": 35.7,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "See progress, not catch you out",
+   "side": "right"
+  },
+  {
+   "start": 39,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Showing everything?",
+   "side": "left"
+  },
+  {
+   "start": 42.9,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Confusion, not the work",
+   "side": "right"
+  },
+  {
+   "start": 46.1,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Small, clear, one story",
+   "side": "right"
+  },
+  {
+   "start": 49.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Know your audience",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 52.9,
+   "duration": 4.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Ask your manager",
+   "items": [
+    {
+     "label": "Who is watching",
+     "state": "yes"
+    },
+    {
+     "label": "How many minutes",
+     "state": "yes"
+    },
+    {
+     "label": "What they care about",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 57.4,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Manager: progress",
+   "side": "right"
+  },
+  {
+   "start": 59.5,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Client: problem solved",
+   "side": "left"
+  },
+  {
+   "start": 61.8,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Tester: behaviour",
+   "side": "right"
+  },
+  {
+   "start": 64,
+   "duration": 5.8,
+   "type": "flow_diagram",
+   "text": "Your story in three lines",
+   "items": [
+    {
+     "label": "Problem"
+    },
+    {
+     "label": "What I built"
+    },
+    {
+     "label": "What works now"
+    }
+   ]
+  },
+  {
+   "start": 70.2,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Plain words, no jargon",
+   "side": "right"
+  },
+  {
+   "start": 75.7,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "30 seconds = ready",
+   "side": "left"
+  },
+  {
+   "start": 80.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Rehearse one path",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 83.6,
+   "duration": 3.8,
+   "type": "checklist",
+   "side": "right",
+   "text": "One clear path",
+   "items": [
+    {
+     "label": "Start to finish",
+     "state": "yes"
+    },
+    {
+     "label": "Skip other screens",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 87.8,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Run it three times",
+   "side": "right"
+  },
+  {
+   "start": 90.5,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Same laptop, same network",
+   "side": "left"
+  },
+  {
+   "start": 93.4,
+   "duration": 7.8,
+   "type": "checklist",
+   "side": "right",
+   "text": "Check the boring things",
+   "items": [
+    {
+     "label": "Right branch running",
+     "state": "yes"
+    },
+    {
+     "label": "Test data ready",
+     "state": "yes"
+    },
+    {
+     "label": "Notifications off",
+     "state": "yes"
+    },
+    {
+     "label": "Private tabs closed",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 101.7,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "One private message pops up",
+   "side": "right"
+  },
+  {
+   "start": 105,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Many freshers only once",
+   "side": "left"
+  },
+  {
+   "start": 107.7,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "Always keep a backup",
+   "side": "right"
+  },
+  {
+   "start": 110.9,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Recording or screenshots",
+   "side": "left"
+  },
+  {
+   "start": 113.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "When it breaks",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 119.4,
+   "duration": 4.2,
+   "type": "quote_pull",
+   "text": "That did not work as expected. Let me check one thing.",
+   "eyebrow": "Say it out loud"
+  },
+  {
+   "start": 123.8,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Silence feels long, so speak",
+   "side": "left"
+  },
+  {
+   "start": 126.3,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Do not debug live for ten minutes",
+   "side": "right"
+  },
+  {
+   "start": 130.1,
+   "duration": 5.2,
+   "type": "flow_diagram",
+   "text": "When something breaks",
+   "items": [
+    {
+     "label": "Say it out loud"
+    },
+    {
+     "label": "Try once"
+    },
+    {
+     "label": "Switch to backup"
+    },
+    {
+     "label": "Follow up"
+    }
+   ]
+  },
+  {
+   "start": 135.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Note the problem",
+   "side": "right"
+  },
+  {
+   "start": 139.3,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Honest beats hidden",
+   "side": "left"
+  },
+  {
+   "start": 146.4,
+   "duration": 6.5,
+   "type": "checklist",
+   "side": "right",
+   "text": "Do this now",
+   "items": [
+    {
+     "label": "Ask who and how long",
+     "state": "yes"
+    },
+    {
+     "label": "Three line story",
+     "state": "yes"
+    },
+    {
+     "label": "Rehearse the path",
+     "state": "yes"
+    },
+    {
+     "label": "Record a backup",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 153.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Speak slowly",
+   "side": "right"
+  },
+  {
+   "start": 156.7,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Result first",
+   "side": "left"
+  },
+  {
+   "start": 158.9,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Write down every question",
+   "side": "right"
+  },
+  {
+   "start": 163,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Notes show you listen",
+   "side": "left"
+  },
+  {
+   "start": 167.2,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "By the third, it feels normal",
+   "side": "right"
+  },
+  {
+   "start": 172.3,
+   "duration": 6,
+   "type": "checklist",
+   "side": "right",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Know your story",
+     "state": "yes"
+    },
+    {
+     "label": "Rehearse one path",
+     "state": "yes"
+    },
+    {
+     "label": "Plan for a break",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 180,
+   "duration": 3.5,
+   "type": "quote_pull",
+   "text": "Comment: DEMO",
+   "eyebrow": "What scares you most?"
+  },
+  {
+   "start": 184,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Like if it helped",
+   "side": "left"
+  },
+  {
+   "start": 186,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/bluroffice.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7.86,
+   "index": 0
+  },
+  {
+   "start": 7.86,
+   "kind": "broll",
+   "src": "assets/broll/table.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 16.1,
+   "index": 1
+  },
+  {
+   "start": 16.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 3",
+    "label": "saves you when it breaks"
+   },
+   "end": 19.55,
+   "index": 2
+  },
+  {
+   "start": 19.55,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 27.94,
+   "index": 3
+  },
+  {
+   "start": 27.94,
+   "kind": "broll",
+   "src": "assets/broll/paperw.mp4",
+   "media_start": 33,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 35.5,
+   "index": 4
+  },
+  {
+   "start": 35.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "PROGRESS",
+    "label": "not perfection"
+   },
+   "end": 38.62,
+   "index": 5
+  },
+  {
+   "start": 38.62,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 45.95,
+   "index": 6
+  },
+  {
+   "start": 45.95,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE STORY",
+    "label": "small and clear"
+   },
+   "end": 49.35,
+   "index": 7
+  },
+  {
+   "start": 49.35,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 57.14,
+   "index": 8
+  },
+  {
+   "start": 57.14,
+   "kind": "broll",
+   "src": "assets/broll/bluroffice.mp4",
+   "media_start": 8.5,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 63.85,
+   "index": 9
+  },
+  {
+   "start": 63.85,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 LINES",
+    "label": "your demo story"
+   },
+   "end": 69.85,
+   "index": 10
+  },
+  {
+   "start": 69.85,
+   "kind": "broll",
+   "src": "assets/broll/paperw.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 75.49,
+   "index": 11
+  },
+  {
+   "start": 75.49,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "30 SEC",
+    "label": "then you are ready"
+   },
+   "end": 80.31,
+   "index": 12
+  },
+  {
+   "start": 80.31,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 87.51,
+   "index": 13
+  },
+  {
+   "start": 87.51,
+   "kind": "broll",
+   "src": "assets/broll/paperw.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 93.03,
+   "index": 14
+  },
+  {
+   "start": 93.03,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 101.41,
+   "index": 15
+  },
+  {
+   "start": 101.41,
+   "kind": "broll",
+   "src": "assets/broll/keyboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 107.47,
+   "index": 16
+  },
+  {
+   "start": 107.47,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BACKUP",
+    "label": "recording or screenshots"
+   },
+   "end": 113.19,
+   "index": 17
+  },
+  {
+   "start": 113.19,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 117.59,
+   "index": 18
+  },
+  {
+   "start": 117.59,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 124.5,
+   "index": 19
+  },
+  {
+   "start": 124.5,
+   "kind": "broll",
+   "src": "assets/broll/paperw.mp4",
+   "media_start": 25,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 130,
+   "index": 20
+  },
+  {
+   "start": 130,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 135.49,
+   "index": 21
+  },
+  {
+   "start": 135.49,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "FOLLOW UP",
+    "label": "after the demo"
+   },
+   "end": 144.27,
+   "index": 22
+  },
+  {
+   "start": 144.27,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 153.17,
+   "index": 23
+  },
+  {
+   "start": 153.17,
+   "kind": "broll",
+   "src": "assets/broll/keyboard.mp4",
+   "media_start": 5.9,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 158.6,
+   "index": 24
+  },
+  {
+   "start": 158.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NOTES",
+    "label": "feedback = next tasks"
+   },
+   "end": 166.08,
+   "index": 25
+  },
+  {
+   "start": 166.08,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3RD DEMO",
+    "label": "feels normal"
+   },
+   "end": 171.9,
+   "index": 26
+  },
+  {
+   "start": 171.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 178.52,
+   "index": 27
+  },
+  {
+   "start": 178.52,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 183.7,
+   "index": 28
+  },
+  {
+   "start": 183.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 187.73,
+   "index": 29
+  }
+ ],
+ "camera_moves": []
+}
