@@ -1,0 +1,103 @@
+{
+  "name": "d124-your-biggest-strength-interview-answer",
+  "createdAt": "2026-12-03T21:44:14.197Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d124-your-biggest-strength-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d124/d124-voice.wav",
+    "duration": 213.16,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d124-your-biggest-strength-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d124/d124_your_biggest_strength_interview_answer_voiceover.txt",
+    "words": 711,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d124-your-biggest-strength-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Pick",
+    "Prove",
+    "Part"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 26.17,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T21:46:20.414Z",
+      "words": 706,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T21:48:16.243Z",
+      "segments": 14,
+      "kept": 209.1
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:03:36.249Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d124-your-biggest-strength-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:03:42.050Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:03:42.079Z",
+      "groups": 183
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T22:03:44.059Z",
+      "music": 0,
+      "sfx": 21
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:06:52.507Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d124-your-biggest-strength-interview-answer/output/final-16x9.mp4",
+      "duration": 219.144
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.977901,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d124-your-biggest-strength-interview-answer/work/cleancut.wav",
+    "duration": 209.093417,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

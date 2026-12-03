@@ -1,0 +1,645 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.15,
+   "type": "title_slide",
+   "text": "Your biggest strength?",
+   "eyebrow": "Crack IT · Day 124",
+   "style_hint": "3-step formula for freshers"
+  },
+  {
+   "start": 3.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "\"I am hardworking\" = forgettable",
+   "side": "right"
+  },
+  {
+   "start": 7.2,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Every candidate says the same lines",
+   "side": "left"
+  },
+  {
+   "start": 12.6,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Preparing for an interview?",
+   "side": "right"
+  },
+  {
+   "start": 18,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "A 3-step formula",
+   "side": "left"
+  },
+  {
+   "start": 22.2,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Step 3 makes them believe you",
+   "side": "right"
+  },
+  {
+   "start": 26.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why the usual answer fails",
+   "eyebrow": "Context",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 30.2,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Their question: useful in my team?",
+   "side": "right"
+  },
+  {
+   "start": 34.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Not: are you a good person?",
+   "side": "left"
+  },
+  {
+   "start": 38.4,
+   "duration": 6.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "Claim vs evidence",
+   "left": {
+    "label": "Claim",
+    "text": "\"I am hardworking\": no example, no result"
+   },
+   "right": {
+    "label": "Evidence",
+    "text": "A real example that fits the job"
+   }
+  },
+  {
+   "start": 45.3,
+   "duration": 5.9,
+   "type": "side_note",
+   "text": "Six strengths in one breath sounds nervous",
+   "side": "left"
+  },
+  {
+   "start": 52,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "One strength, proved well",
+   "side": "right"
+  },
+  {
+   "start": 56.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Pick a strength the job needs",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 60,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Open the job description",
+   "side": "right"
+  },
+  {
+   "start": 66.6,
+   "duration": 11.8,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Strengths a role may need",
+   "items": [
+    {
+     "label": "Break a big problem into steps"
+    },
+    {
+     "label": "Debug patiently"
+    },
+    {
+     "label": "Learn a new tool quickly"
+    },
+    {
+     "label": "Explain tech in simple words"
+    },
+    {
+     "label": "Stay calm with a customer"
+    }
+   ]
+  },
+  {
+   "start": 79.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Which have you actually done?",
+   "side": "left"
+  },
+  {
+   "start": 83,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "College projects, internships, clubs",
+   "side": "right"
+  },
+  {
+   "start": 87,
+   "duration": 10.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "Choosing your strength",
+   "items": [
+    {
+     "label": "Read the job description",
+     "state": "yes"
+    },
+    {
+     "label": "Match one strength the role needs",
+     "state": "yes"
+    },
+    {
+     "label": "Find a real example",
+     "state": "yes"
+    },
+    {
+     "label": "No example? Drop it",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 98.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Prove it with a small story",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 101.8,
+   "duration": 12.1,
+   "type": "flow_diagram",
+   "text": "The 3-part story",
+   "items": [
+    {
+     "label": "Situation",
+     "sublabel": "One sentence"
+    },
+    {
+     "label": "What you did",
+     "sublabel": "Say I, not we"
+    },
+    {
+     "label": "Result",
+     "sublabel": "What changed"
+    }
+   ]
+  },
+  {
+   "start": 114.9,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Example: debugging patiently",
+   "side": "left"
+  },
+  {
+   "start": 118,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Situation: login page failed on some phones",
+   "side": "right"
+  },
+  {
+   "start": 122.4,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Action: checked the error logs",
+   "side": "left"
+  },
+  {
+   "start": 126.8,
+   "duration": 4.1,
+   "type": "quote_pull",
+   "text": "The page then worked for everyone in our testing.",
+   "eyebrow": "Result"
+  },
+  {
+   "start": 131.4,
+   "duration": 6.6,
+   "type": "side_note",
+   "text": "You did not call yourself patient. The story showed it.",
+   "side": "right"
+  },
+  {
+   "start": 138.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Link it to the job, then stop",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 144.4,
+   "duration": 8.6,
+   "type": "quote_pull",
+   "text": "In a role like this, where bugs reach real users, I think this habit will help the team.",
+   "eyebrow": "Example closing line"
+  },
+  {
+   "start": 153.9,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Then stop speaking",
+   "side": "right"
+  },
+  {
+   "start": 157.8,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Expect a follow-up: a good sign",
+   "side": "left"
+  },
+  {
+   "start": 160.5,
+   "duration": 4.5,
+   "type": "side_note",
+   "text": "Silence after a clear answer looks confident",
+   "side": "right"
+  },
+  {
+   "start": 165.8,
+   "duration": 5,
+   "type": "keyword_chip",
+   "text": "Trap 1: a copied sample answer",
+   "side": "right"
+  },
+  {
+   "start": 172.6,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Trap 2: a strength you can't prove",
+   "side": "left"
+  },
+  {
+   "start": 176.6,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "One week of a language is not expertise",
+   "side": "right"
+  },
+  {
+   "start": 180,
+   "duration": 7.5,
+   "type": "step_progress",
+   "side": "left",
+   "text": "The three steps",
+   "current_step": 2,
+   "items": [
+    {
+     "label": "Pick a strength the job needs"
+    },
+    {
+     "label": "Prove it with a small story"
+    },
+    {
+     "label": "Link to the job, then stop"
+    }
+   ]
+  },
+  {
+   "start": 188.2,
+   "duration": 6.3,
+   "type": "keyword_chip",
+   "text": "Show your value calmly",
+   "side": "right"
+  },
+  {
+   "start": 195.1,
+   "duration": 6.4,
+   "type": "big_statement",
+   "text": "Your one strength + the real example behind it",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 202,
+   "duration": 3.8,
+   "type": "quote_pull",
+   "text": "Still preparing? Comment: ready",
+   "eyebrow": "Tell me"
+  },
+  {
+   "start": 206.6,
+   "duration": 1.4,
+   "type": "keyword_chip",
+   "text": "Like + subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 6.7,
+   "index": 0
+  },
+  {
+   "start": 6.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SAME 3 LINES",
+    "label": "everyone says them"
+   },
+   "end": 12.14,
+   "index": 1
+  },
+  {
+   "start": 12.14,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 1,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 17.17,
+   "index": 2
+  },
+  {
+   "start": 17.17,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "true and remembered"
+   },
+   "end": 26.41,
+   "index": 3
+  },
+  {
+   "start": 26.41,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 34.2,
+   "index": 4
+  },
+  {
+   "start": 34.2,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 38.2,
+   "index": 5
+  },
+  {
+   "start": 38.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 44.99,
+   "index": 6
+  },
+  {
+   "start": 44.99,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "6 AT ONCE",
+    "label": "sounds nervous"
+   },
+   "end": 51.5,
+   "index": 7
+  },
+  {
+   "start": 51.5,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 56.6,
+   "index": 8
+  },
+  {
+   "start": 56.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 59.48,
+   "index": 9
+  },
+  {
+   "start": 59.48,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 66.5,
+   "index": 10
+  },
+  {
+   "start": 66.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 72.6,
+   "index": 11
+  },
+  {
+   "start": 72.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "MATCH THE ROLE",
+    "label": "not a generic word"
+   },
+   "end": 78.8,
+   "index": 12
+  },
+  {
+   "start": 78.8,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 86.5,
+   "index": 13
+  },
+  {
+   "start": 86.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 98,
+   "index": 14
+  },
+  {
+   "start": 98,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 105.8,
+   "index": 15
+  },
+  {
+   "start": 105.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "I, NOT WE",
+    "label": "you are being judged"
+   },
+   "end": 111,
+   "index": 16
+  },
+  {
+   "start": 111,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 114.6,
+   "index": 17
+  },
+  {
+   "start": 114.6,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 1,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 126.5,
+   "index": 18
+  },
+  {
+   "start": 126.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 131.1,
+   "index": 19
+  },
+  {
+   "start": 131.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SHOW, DON'T CLAIM",
+    "label": "the story proves it"
+   },
+   "end": 138.4,
+   "index": 20
+  },
+  {
+   "start": 138.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 144.2,
+   "index": 21
+  },
+  {
+   "start": 144.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 153.4,
+   "index": 22
+  },
+  {
+   "start": 153.4,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 160,
+   "index": 23
+  },
+  {
+   "start": 160,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "THEN STOP",
+    "label": "silence looks confident"
+   },
+   "end": 165.4,
+   "index": 24
+  },
+  {
+   "start": 165.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 TRAPS",
+    "label": "to avoid"
+   },
+   "end": 172.2,
+   "index": 25
+  },
+  {
+   "start": 172.2,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 179.9,
+   "index": 26
+  },
+  {
+   "start": 179.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 187.8,
+   "index": 27
+  },
+  {
+   "start": 187.8,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 11,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 194.9,
+   "index": 28
+  },
+  {
+   "start": 194.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 206.3,
+   "index": 29
+  },
+  {
+   "start": 206.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 209.09,
+   "index": 30
+  }
+ ],
+ "camera_moves": []
+}
