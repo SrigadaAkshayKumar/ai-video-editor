@@ -1,0 +1,567 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.85,
+   "type": "title_slide",
+   "text": "Switch after one year?",
+   "eyebrow": "Crack IT · Day 117",
+   "style_hint": "3 checks before you resign"
+  },
+  {
+   "start": 3.2,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Automatic hike?",
+   "side": "right"
+  },
+  {
+   "start": 6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Worse place than before",
+   "side": "left"
+  },
+  {
+   "start": 9,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Starting or waiting to join? Stay.",
+   "side": "right"
+  },
+  {
+   "start": 13,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "3 checks before you resign",
+   "side": "left"
+  },
+  {
+   "start": 16.8,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Jump or fall?",
+   "side": "right"
+  },
+  {
+   "start": 21,
+   "duration": 9.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "Why one year?",
+   "current": 3,
+   "items": [
+    {
+     "label": "Joining"
+    },
+    {
+     "label": "Probation"
+    },
+    {
+     "label": "Minimum period"
+    },
+    {
+     "label": "One year",
+     "sublabel": "Earliest, not best"
+    }
+   ]
+  },
+  {
+   "start": 32,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Group chat: easy hike",
+   "side": "left"
+  },
+  {
+   "start": 35.5,
+   "duration": 1.9,
+   "type": "side_note",
+   "text": "A year is not a reward",
+   "side": "right"
+  },
+  {
+   "start": 38,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Earliest point leaving is easy",
+   "side": "left"
+  },
+  {
+   "start": 43,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "What you learned > months passed",
+   "side": "right"
+  },
+  {
+   "start": 47.5,
+   "duration": 5.3,
+   "type": "keyword_chip",
+   "text": "Switching for friends? Learn it the hard way",
+   "side": "left"
+  },
+  {
+   "start": 53.55,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What binds you",
+   "eyebrow": "Check 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 57.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Offer + appointment letter",
+   "side": "right"
+  },
+  {
+   "start": 61.2,
+   "duration": 9.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Look for three things",
+   "items": [
+    {
+     "label": "Service agreement or bond",
+     "state": "yes"
+    },
+    {
+     "label": "Joining bonus repayment",
+     "state": "yes"
+    },
+    {
+     "label": "Notice period",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 70.9,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Ask one question",
+   "side": "left"
+  },
+  {
+   "start": 73,
+   "duration": 7.8,
+   "type": "quote_pull",
+   "text": "If I resign today: I owe ___, I serve ___.",
+   "eyebrow": "Write the answer down"
+  },
+  {
+   "start": 81.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Do it now, while calm",
+   "side": "right"
+  },
+  {
+   "start": 84.5,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Ask H.R. for the policy in writing",
+   "side": "left"
+  },
+  {
+   "start": 86.9,
+   "duration": 1.4,
+   "type": "keyword_chip",
+   "text": "Polite email is enough",
+   "side": "right"
+  },
+  {
+   "start": 88.65,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What you can do now",
+   "eyebrow": "Check 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 92.5,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "List real work",
+   "side": "right"
+  },
+  {
+   "start": 96.4,
+   "duration": 8.4,
+   "type": "checklist",
+   "side": "right",
+   "text": "Your list",
+   "items": [
+    {
+     "label": "Features built",
+     "state": "yes"
+    },
+    {
+     "label": "Bugs fixed alone",
+     "state": "yes"
+    },
+    {
+     "label": "Tools used daily",
+     "state": "yes"
+    },
+    {
+     "label": "One story for interviews",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 105.5,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Better than at campus time?",
+   "side": "left"
+  },
+  {
+   "start": 111,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Bench or support only? No fix",
+   "side": "right"
+  },
+  {
+   "start": 115.4,
+   "duration": 4.6,
+   "type": "flow_diagram",
+   "text": "Same gap, new badge",
+   "items": [
+    {
+     "label": "Company A",
+     "sublabel": "empty list"
+    },
+    {
+     "label": "Switch"
+    },
+    {
+     "label": "Company B",
+     "sublabel": "same gap"
+    }
+   ]
+  },
+  {
+   "start": 120.55,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read the new offer",
+   "eyebrow": "Check 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 124.5,
+   "duration": 3,
+   "type": "side_note",
+   "text": "More than the hike",
+   "side": "right"
+  },
+  {
+   "start": 127.8,
+   "duration": 7.2,
+   "type": "number_roll",
+   "value": 40,
+   "suffix": "%",
+   "text": "hike. On what?"
+  },
+  {
+   "start": 136.5,
+   "duration": 11.1,
+   "type": "comparison",
+   "side": "right",
+   "text": "Example offers",
+   "left": {
+    "label": "Offer A (example)",
+    "text": "Big hike, variable pay, bonus clause"
+   },
+   "right": {
+    "label": "Offer B (example)",
+    "text": "Smaller hike, fixed pay, learning team"
+   }
+  },
+  {
+   "start": 150.8,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Team · Project · First six months",
+   "side": "left"
+  },
+  {
+   "start": 154,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Smaller hike, faster learning",
+   "side": "right"
+  },
+  {
+   "start": 158,
+   "duration": 6.2,
+   "type": "flow_diagram",
+   "text": "Before you resign",
+   "items": [
+    {
+     "label": "New offer letter"
+    },
+    {
+     "label": "Signed by company"
+    },
+    {
+     "label": "Then resign"
+    }
+   ]
+  },
+  {
+   "start": 165.2,
+   "duration": 4.3,
+   "type": "big_statement",
+   "text": "A verbal yes is not an offer",
+   "eyebrow": "verbal"
+  },
+  {
+   "start": 170,
+   "duration": 5.8,
+   "type": "checklist",
+   "side": "right",
+   "text": "Switch calmly when",
+   "items": [
+    {
+     "label": "Know what binds you",
+     "state": "yes"
+    },
+    {
+     "label": "Count real skills",
+     "state": "yes"
+    },
+    {
+     "label": "Read offer beyond hike",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 176.3,
+   "duration": 6.7,
+   "type": "quote_pull",
+   "text": "Months completed? Switch or stay? Still waiting to join: comment ready.",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 183.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 5.5,
+   "index": 0
+  },
+  {
+   "start": 5.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 YEAR",
+    "label": "= automatic hike?"
+   },
+   "end": 12.2,
+   "index": 1
+  },
+  {
+   "start": 12.2,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 1,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 20.5,
+   "index": 2
+  },
+  {
+   "start": 20.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 31.8,
+   "index": 3
+  },
+  {
+   "start": 31.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "EARLIEST",
+    "label": "not the best point"
+   },
+   "end": 42.4,
+   "index": 4
+  },
+  {
+   "start": 42.4,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 53.2,
+   "index": 5
+  },
+  {
+   "start": 53.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 61,
+   "index": 6
+  },
+  {
+   "start": 61,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CHECK 1",
+    "label": "what binds you"
+   },
+   "end": 70.5,
+   "index": 7
+  },
+  {
+   "start": 70.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 81,
+   "index": 8
+  },
+  {
+   "start": 81,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 88.5,
+   "index": 9
+  },
+  {
+   "start": 88.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CHECK 2",
+    "label": "what you can do now"
+   },
+   "end": 97.5,
+   "index": 10
+  },
+  {
+   "start": 97.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "REAL WORK",
+    "label": "not months"
+   },
+   "end": 105,
+   "index": 11
+  },
+  {
+   "start": 105,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 112,
+   "index": 12
+  },
+  {
+   "start": 112,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 120.5,
+   "index": 13
+  },
+  {
+   "start": 120.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CHECK 3",
+    "label": "read the offer"
+   },
+   "end": 131,
+   "index": 14
+  },
+  {
+   "start": 131,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 141,
+   "index": 15
+  },
+  {
+   "start": 141,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ON WHAT?",
+    "label": "fixed pay or total"
+   },
+   "end": 150.5,
+   "index": 16
+  },
+  {
+   "start": 150.5,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 1,
+   "motion": "pan_right",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 155.5,
+   "index": 17
+  },
+  {
+   "start": 155.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 165,
+   "index": 18
+  },
+  {
+   "start": 165,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 176,
+   "index": 19
+  },
+  {
+   "start": 176,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 186.33,
+   "index": 20
+  }
+ ],
+ "camera_moves": []
+}

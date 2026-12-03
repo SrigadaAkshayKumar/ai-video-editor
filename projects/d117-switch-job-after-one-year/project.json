@@ -1,0 +1,102 @@
+{
+  "name": "d117-switch-job-after-one-year",
+  "createdAt": "2026-12-03T00:05:03.293Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d117-switch-job-after-one-year/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d117/d117-voice.wav",
+    "duration": 188.5,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d117-switch-job-after-one-year/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d117/d117_switch_job_after_one_year_voiceover.txt",
+    "words": 701,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d117-switch-job-after-one-year/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Check",
+    "Count"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.23,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T00:09:38.016Z",
+      "words": 697,
+      "engine": "whisper.cpp medium.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T00:09:41.458Z",
+      "segments": 10,
+      "kept": 186.333
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T00:43:12.552Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d117-switch-job-after-one-year/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T00:43:18.914Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T00:43:18.952Z",
+      "groups": 175
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T00:43:32.828Z",
+      "music": 0,
+      "sfx": 19
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T00:47:15.894Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d117-switch-job-after-one-year/output/final-16x9.mp4",
+      "duration": 196.355
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.972158,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d117-switch-job-after-one-year/work/cleancut.wav",
+    "duration": 186.333292,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
