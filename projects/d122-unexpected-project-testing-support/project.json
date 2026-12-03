@@ -1,0 +1,103 @@
+{
+  "name": "d122-unexpected-project-testing-support",
+  "createdAt": "2026-12-03T14:41:14.537Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d122-unexpected-project-testing-support/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d122/d122-voice.wav",
+    "duration": 201.7,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d122-unexpected-project-testing-support/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d122/d122_unexpected_project_testing_support_voiceover.txt",
+    "words": 713,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d122-unexpected-project-testing-support/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Learn",
+    "Ask",
+    "Build"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 23.6,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T14:43:20.949Z",
+      "words": 711,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T14:43:27.895Z",
+      "segments": 15,
+      "kept": 198.067
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T15:09:05.363Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d122-unexpected-project-testing-support/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T15:09:08.940Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T15:09:08.986Z",
+      "groups": 180
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T15:09:09.825Z",
+      "music": 0,
+      "sfx": 21
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T15:13:15.763Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d122-unexpected-project-testing-support/output/final-16x9.mp4",
+      "duration": 208.085
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.984941,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d122-unexpected-project-testing-support/work/cleancut.wav",
+    "duration": 198.066708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
