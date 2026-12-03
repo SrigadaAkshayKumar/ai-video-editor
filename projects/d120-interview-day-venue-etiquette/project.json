@@ -1,0 +1,101 @@
+{
+  "name": "d120-interview-day-venue-etiquette",
+  "createdAt": "2026-12-03T14:27:06.235Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d120-interview-day-venue-etiquette/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d120/d120-voice.wav",
+    "duration": 199.7,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d120-interview-day-venue-etiquette/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d120/d120_interview_day_venue_etiquette_voiceover.txt",
+    "words": 691,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d120-interview-day-venue-etiquette/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Thank"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 19.33,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T14:30:26.738Z",
+      "words": 691,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T14:30:36.972Z",
+      "segments": 19,
+      "kept": 193.633
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:50:27.945Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d120-interview-day-venue-etiquette/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:50:32.136Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:50:32.169Z",
+      "groups": 181
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T14:50:46.801Z",
+      "music": 0,
+      "sfx": 22
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T14:53:55.793Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d120-interview-day-venue-etiquette/output/final-16x9.mp4",
+      "duration": 203.651
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.95359,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d120-interview-day-venue-etiquette/work/cleancut.wav",
+    "duration": 193.633167,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
