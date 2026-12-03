@@ -1,0 +1,103 @@
+{
+  "name": "d121-first-salary-late-payroll-cutoff",
+  "createdAt": "2026-12-03T21:44:10.438Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d121-first-salary-late-payroll-cutoff/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d121/d121-voice.wav",
+    "duration": 219.72,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d121-first-salary-late-payroll-cutoff/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d121/d121_first_salary_late_payroll_cutoff_voiceover.txt",
+    "words": 734,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d121-first-salary-late-payroll-cutoff/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Reason",
+    "Ask",
+    "Salary"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 18.45,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-03T21:45:39.733Z",
+      "words": 734,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-03T21:45:44.041Z",
+      "segments": 17,
+      "kept": 212.967
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:09:15.739Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d121-first-salary-late-payroll-cutoff/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:09:23.106Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:09:23.136Z",
+      "groups": 197
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-03T22:09:30.378Z",
+      "music": 0,
+      "sfx": 15
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-03T22:12:40.958Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d121-first-salary-late-payroll-cutoff/output/final-16x9.mp4",
+      "duration": 222.992
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.96768,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d121-first-salary-late-payroll-cutoff/work/cleancut.wav",
+    "duration": 212.966708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
