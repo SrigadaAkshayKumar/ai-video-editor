@@ -1,0 +1,116 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title hit"
+  },
+  {
+   "time": 3.9,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 14.4,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 35,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Short sentences"
+  },
+  {
+   "time": 44.3,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 48.9,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "comparison arrives"
+  },
+  {
+   "time": 69.55,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Say it aloud"
+  },
+  {
+   "time": 79.1,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 83.8,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "checklist arrives"
+  },
+  {
+   "time": 106.1,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 119,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Record and listen"
+  },
+  {
+   "time": 123.9,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram arrives"
+  },
+  {
+   "time": 129.3,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table arrives"
+  },
+  {
+   "time": 148.9,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 171.9,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "soft tick"
+  },
+  {
+   "time": 174.9,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement arrives"
+  },
+  {
+   "time": 176.6,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "into chapter: Quick recap"
+  },
+  {
+   "time": 181.5,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "step_progress arrives"
+  }
+ ]
+}
