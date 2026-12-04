@@ -1,0 +1,106 @@
+{
+  "name": "d132-first-week-access",
+  "createdAt": "2026-12-04T03:05:17.887Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d132-first-week-access/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d132/d132-voice.wav",
+    "duration": 249.7,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d132-first-week-access/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d132/d132_first_week_access_voiceover.txt",
+    "words": 839,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d132-first-week-access/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Make",
+    "Ask",
+    "Raise",
+    "Say",
+    "Read",
+    "Freshers"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 23,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T03:07:44.993Z",
+      "words": 837,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T03:11:14.419Z",
+      "segments": 16,
+      "kept": 244.067
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:32:28.043Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d132-first-week-access/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:32:44.448Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:32:44.492Z",
+      "groups": 220
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T03:32:46.931Z",
+      "music": 0,
+      "sfx": 21
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:37:37.136Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d132-first-week-access/output/final-16x9.mp4",
+      "duration": 254.08
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.974532,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d132-first-week-access/work/cleancut.wav",
+    "duration": 244.066833,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

@@ -1,0 +1,810 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "No access?",
+   "eyebrow": "Crack IT · Day 132",
+   "style_hint": "3 steps for your first week"
+  },
+  {
+   "start": 3.5,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "No email login",
+   "side": "left"
+  },
+  {
+   "start": 7,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Day 2, day 3, nothing",
+   "side": "right"
+  },
+  {
+   "start": 10,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Stuck without access?",
+   "side": "left"
+  },
+  {
+   "start": 15.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "3 steps, first week",
+   "side": "right"
+  },
+  {
+   "start": 18.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Step 3 saves you",
+   "side": "left"
+  },
+  {
+   "start": 23.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why it happens",
+   "eyebrow": "Context",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 27.9,
+   "duration": 6,
+   "type": "keyword_chip",
+   "text": "Each tool, a different team",
+   "side": "right"
+  },
+  {
+   "start": 34.5,
+   "duration": 4,
+   "type": "flow_diagram",
+   "text": "One request, four hands",
+   "items": [
+    {
+     "label": "You"
+    },
+    {
+     "label": "Manager approval"
+    },
+    {
+     "label": "Access team"
+    },
+    {
+     "label": "Tool owner"
+    }
+   ]
+  },
+  {
+   "start": 38.7,
+   "duration": 2.5,
+   "type": "side_note",
+   "text": "Delay is usually process, not you",
+   "side": "left"
+  },
+  {
+   "start": 41.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Manager busy, access team in a queue",
+   "side": "right"
+  },
+  {
+   "start": 46,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Everyone assumes someone raised it",
+   "side": "left"
+  },
+  {
+   "start": 52.7,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Access does not arrive on its own",
+   "side": "right"
+  },
+  {
+   "start": 55.8,
+   "duration": 2,
+   "type": "side_note",
+   "text": "Chase it, politely and clearly",
+   "side": "left"
+  },
+  {
+   "start": 58.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Make a list",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 62.2,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Write every tool you need",
+   "side": "right"
+  },
+  {
+   "start": 66.2,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Tool, owner, approver",
+   "side": "left"
+  },
+  {
+   "start": 70.9,
+   "duration": 17.6,
+   "type": "data_table",
+   "text": "Your access list",
+   "columns": [
+    "Tool",
+    "Owner",
+    "Status"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Email and chat",
+      "IT helpdesk",
+      "Done"
+     ],
+     "at": 3.4
+    },
+    {
+     "cells": [
+      "Project and ticket tool",
+      "Project team",
+      "Asked"
+     ],
+     "at": 5.2
+    },
+    {
+     "cells": [
+      "Code repository",
+      "Engineering lead",
+      "Not asked"
+     ],
+     "at": 6.8
+    },
+    {
+     "cells": [
+      "Test environment",
+      "Platform team",
+      "Not asked"
+     ],
+     "at": 8.3
+    },
+    {
+     "cells": [
+      "Office network (remote)",
+      "Network team",
+      "Asked"
+     ],
+     "at": 10
+    },
+    {
+     "cells": [
+      "Learning portal",
+      "Training team",
+      "Done"
+     ],
+     "at": 12.6
+    }
+   ],
+   "footer": "Done · Asked · Not asked",
+   "footer_at": 14.3
+  },
+  {
+   "start": 89.2,
+   "duration": 8,
+   "type": "comparison",
+   "side": "right",
+   "text": "What your manager hears",
+   "left": {
+    "label": "Vague",
+    "text": "Nothing is working"
+   },
+   "right": {
+    "label": "Clear",
+    "text": "Repo and test env not yet asked"
+   }
+  },
+  {
+   "start": 97.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Raise it right",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 100.9,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Use the ticket system",
+   "side": "right"
+  },
+  {
+   "start": 104.7,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "A ticket leaves a record",
+   "side": "left"
+  },
+  {
+   "start": 107.7,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Not sure where? Ask your buddy",
+   "side": "right"
+  },
+  {
+   "start": 110.8,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Not a silly question",
+   "side": "left"
+  },
+  {
+   "start": 114.2,
+   "duration": 5.3,
+   "type": "flow_diagram",
+   "text": "Keep the request short",
+   "items": [
+    {
+     "label": "Who you are"
+    },
+    {
+     "label": "Which tool"
+    },
+    {
+     "label": "Why"
+    },
+    {
+     "label": "Your manager"
+    }
+   ]
+  },
+  {
+   "start": 119.9,
+   "duration": 8.9,
+   "type": "quote_pull",
+   "text": "Hello, I am a new joiner in the payments team. I need access to the code repository to start my onboarding tasks.",
+   "eyebrow": "Sample request"
+  },
+  {
+   "start": 129.3,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Copy your manager",
+   "side": "right"
+  },
+  {
+   "start": 132.6,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Approval is not delayed",
+   "side": "left"
+  },
+  {
+   "start": 136.2,
+   "duration": 6.7,
+   "type": "big_statement",
+   "text": "Never share your login."
+  },
+  {
+   "start": 143.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Use the wait",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 148,
+   "duration": 11.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "Week one without access",
+   "items": [
+    {
+     "label": "Day 1",
+     "sublabel": "Make the list"
+    },
+    {
+     "label": "Day 2",
+     "sublabel": "Raise tickets"
+    },
+    {
+     "label": "Day 3",
+     "sublabel": "Follow up"
+    },
+    {
+     "label": "Day 4",
+     "sublabel": "Read the docs"
+    },
+    {
+     "label": "Day 5",
+     "sublabel": "Full access"
+    }
+   ]
+  },
+  {
+   "start": 160.1,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Write down every new term",
+   "side": "right"
+  },
+  {
+   "start": 166.3,
+   "duration": 5.1,
+   "type": "quote_pull",
+   "text": "Yesterday I read these documents. Today I am still waiting for two accesses.",
+   "eyebrow": "One line, every day"
+  },
+  {
+   "start": 171.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Shows you are active",
+   "side": "left"
+  },
+  {
+   "start": 175.6,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Reminds them of the request",
+   "side": "right"
+  },
+  {
+   "start": 177.9,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Show activity, not excuses",
+   "side": "left"
+  },
+  {
+   "start": 181.2,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Noticed in month one",
+   "side": "right"
+  },
+  {
+   "start": 183.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "If nothing moves",
+   "eyebrow": "Follow up",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 187,
+   "duration": 9,
+   "type": "flow_diagram",
+   "text": "Escalate politely",
+   "items": [
+    {
+     "label": "Raise ticket"
+    },
+    {
+     "label": "Follow up once"
+    },
+    {
+     "label": "Tell manager"
+    },
+    {
+     "label": "Escalate"
+    }
+   ]
+  },
+  {
+   "start": 196.5,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "No group-chat complaints",
+   "side": "right"
+  },
+  {
+   "start": 200.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Keep it factual",
+   "side": "left"
+  },
+  {
+   "start": 203.6,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Silence is not patience",
+   "side": "right"
+  },
+  {
+   "start": 207.4,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "'I had no access' sounds like an excuse",
+   "side": "left"
+  },
+  {
+   "start": 210.2,
+   "duration": 7.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Now it sounds like a fact",
+   "items": [
+    {
+     "label": "Your access list",
+     "state": "yes"
+    },
+    {
+     "label": "Tickets raised",
+     "state": "yes"
+    },
+    {
+     "label": "Daily updates sent",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 218,
+   "duration": 13.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "List on day one",
+     "state": "yes"
+    },
+    {
+     "label": "Ticket, manager copied",
+     "state": "yes"
+    },
+    {
+     "label": "One update every day",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 232.2,
+   "duration": 5.2,
+   "type": "quote_pull",
+   "text": "Which tool took longest? How many days?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 237.8,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "About to join? Comment READY",
+   "side": "left"
+  },
+  {
+   "start": 240.6,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Like if it helped",
+   "side": "right"
+  },
+  {
+   "start": 242.8,
+   "duration": 1.2,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "left"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7.8,
+   "index": 0
+  },
+  {
+   "start": 7.8,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 15.5,
+   "index": 1
+  },
+  {
+   "start": 15.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "your first week"
+   },
+   "end": 23,
+   "index": 2
+  },
+  {
+   "start": 23,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 34.3,
+   "index": 3
+  },
+  {
+   "start": 34.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 41,
+   "index": 4
+  },
+  {
+   "start": 41,
+   "kind": "broll",
+   "src": "assets/broll/deskwhite.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 47.5,
+   "index": 5
+  },
+  {
+   "start": 47.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "A QUEUE",
+    "label": "not neglect"
+   },
+   "end": 52.5,
+   "index": 6
+  },
+  {
+   "start": 52.5,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 5,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 58,
+   "index": 7
+  },
+  {
+   "start": 58,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 62,
+   "index": 8
+  },
+  {
+   "start": 62,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 70.8,
+   "index": 9
+  },
+  {
+   "start": 70.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 80,
+   "index": 10
+  },
+  {
+   "start": 80,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 89,
+   "index": 11
+  },
+  {
+   "start": 89,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "A LIST",
+    "label": "beats 'nothing works'"
+   },
+   "end": 97.4,
+   "index": 12
+  },
+  {
+   "start": 97.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 100.6,
+   "index": 13
+  },
+  {
+   "start": 100.6,
+   "kind": "broll",
+   "src": "assets/broll/keyboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 107.4,
+   "index": 14
+  },
+  {
+   "start": 107.4,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 114,
+   "index": 15
+  },
+  {
+   "start": 114,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 119.7,
+   "index": 16
+  },
+  {
+   "start": 119.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 129,
+   "index": 17
+  },
+  {
+   "start": 129,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 136,
+   "index": 18
+  },
+  {
+   "start": 136,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NEVER",
+    "label": "share your login"
+   },
+   "end": 143,
+   "index": 19
+  },
+  {
+   "start": 143,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 152,
+   "index": 20
+  },
+  {
+   "start": 152,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 159.7,
+   "index": 21
+  },
+  {
+   "start": 159.7,
+   "kind": "broll",
+   "src": "assets/broll/deskwhite.mp4",
+   "media_start": 10,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 166.2,
+   "index": 22
+  },
+  {
+   "start": 166.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 171.6,
+   "index": 23
+  },
+  {
+   "start": 171.6,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 183.6,
+   "index": 24
+  },
+  {
+   "start": 183.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 196.2,
+   "index": 25
+  },
+  {
+   "start": 196.2,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 203.3,
+   "index": 26
+  },
+  {
+   "start": 203.3,
+   "kind": "broll",
+   "src": "assets/broll/deskwhite.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 209.8,
+   "index": 27
+  },
+  {
+   "start": 209.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 217.6,
+   "index": 28
+  },
+  {
+   "start": 217.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 224.5,
+   "index": 29
+  },
+  {
+   "start": 224.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 231.8,
+   "index": 30
+  },
+  {
+   "start": 231.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 238,
+   "index": 31
+  },
+  {
+   "start": 238,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 244.07,
+   "index": 32
+  }
+ ],
+ "camera_moves": []
+}

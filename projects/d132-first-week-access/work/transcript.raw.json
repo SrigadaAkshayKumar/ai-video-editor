@@ -1,0 +1,5867 @@
+{
+  "engine": "whisper.cpp small.en",
+  "language_code": "eng",
+  "language_probability": null,
+  "text": "You joined your first tech job, collected your laptop, and then nothing works. No email login, no project tool, no code repository, day 2, day 3, and you are just sitting there. If you are a fresher stock without access, or you are about to join and want to avoid this, stay for the next 5 minutes. I will give you 3 steps to get every access you need in your first week, and the third step is the one that saves pressures from looking idle. First, why does this happen? In most companies, access is not one switch. Your email, the project tool, the code repository, the test servers, and the chat groups are each owned by a different team. Each one needs a request, and many need your manager to approve it. Here is the catch, nobody is ignoring you. Your manager is busy, the access team works through a queue, and everybody assumes somebody else already raised your request. So, days pass, and the fresher who waits quietly is the one who stays stuck. The rule is simple, access does not arrive on its own. You have to chase it politely and clearly. Make an access list on day 1, open a simple note, and write every tool you will need. Ask your buddy or your team lead one question, which tools did you need in your first week? Then write each tool, who owns it and who approves it. Your list will usually look like this, email and chat, the project and ticket tool, the code repository, the test or development environment. A secure connection to the office network if you work remotely, and the learning portal for your training. Next to each item, write one of three words, done, asked, or not asked. This tiny list does two things, it shows you exactly what is missing, and it gives you something clear to show your manager instead of saying nothing is working. Step 2, raise each request the right way. Most companies have a ticket system or a request form for access. Use it because a ticket leaves a record, and a phone call does not. If you are not sure where to raise it, ask your buddy. That is not a silly question. It is the fastest way. When you write the request, keep it short, say who you are, which tool you need, why you need it, and who your manager is. For example, \"Hello, I am a new joiner in the payments team under the project lead named in this ticket. I need access to the code repository to start my onboarding tasks. Please let me know if you need approval from my manager.\" Then copy your manager on the message, so the approval is not delayed. Never share your password with the teammate to get around a missing access. That breaks company rules, and the action will be traced to you. Step 3, the one most precious skip. Use the waiting time well. While access is pending, you are not useless. Ask your lead for something you can do without logins. Read the project documents you already have. Watch the recorded walkthroughs, if there are any. Read the product's user guide. Write down every term you do not understand, and ask about them later. And once a day, send your manager one line. \"Yesterday I read these documents, and today I am still waiting for these two accesses.\" This does something powerful. It shows that you are active, it reminds them of the pending request, and nobody can say you are idle. Freshers who do this are noticed in the first month. Freshers who say nothing are remembered as the ones who were sitting around. Now what if two days pass and nothing moves? Follow up once, politely in the same ticket or thread. Say the date you raised it and ask whether anything is missing from your site. If another day passes, tell your manager and ask whom you should escalate to. Do not complain in a group chat and do not blame the access team. Keep it factual. One more trap to avoid. Some freshers keep quiet because they feel shy. And then in the first review, they say, \"I had no access.\" That sounds like an excuse. If you had a list, tickets and daily updates, it sounds like a fact. And your manager can say you did your part. So to sum up, make your access list on day one, raise every request through a ticket with your manager copied and use the waiting time with one clear update every day. Do these three and a slow start will not hurt your first impression. Now I want your experience. Guys comment the one tool you waited the longest for and how many days it took. If you are about to join, comment ready and I will know this help. Like the video if it did and subscribe so you don't miss the next update.",
+  "words": [
+    {
+      "text": "You",
+      "type": "word",
+      "start": 0.03,
+      "end": 0.21599514322580646,
+      "logprob": -1.8837431878442428
+    },
+    {
+      "text": "joined",
+      "type": "word",
+      "start": 0.21599514322580646,
+      "end": 0.4803040309677419,
+      "logprob": -0.14521191654169868
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 0.4803040309677419,
+      "end": 0.7544021367741935,
+      "logprob": -0.012993045217123125
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 0.7544021367741935,
+      "end": 0.9697649341935484,
+      "logprob": -0.031165642518199678
+    },
+    {
+      "text": "tech",
+      "type": "word",
+      "start": 0.9697649341935484,
+      "end": 1.175338513548387,
+      "logprob": -0.0340729456731382
+    },
+    {
+      "text": "job,",
+      "type": "word",
+      "start": 1.175338513548387,
+      "end": 1.469015055483871,
+      "logprob": -0.035426679609510195
+    },
+    {
+      "text": "collected",
+      "type": "word",
+      "start": 1.469015055483871,
+      "end": 1.9291083045161288,
+      "logprob": -0.009206247751673238
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 1.9291083045161288,
+      "end": 2.144471101935484,
+      "logprob": -0.0019018072895963312
+    },
+    {
+      "text": "laptop,",
+      "type": "word",
+      "start": 2.144471101935484,
+      "end": 2.526250606451613,
+      "logprob": -0.25002283417636845
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 2.526250606451613,
+      "end": 2.7122457496774195,
+      "logprob": -0.07437123757425255
+    },
+    {
+      "text": "then",
+      "type": "word",
+      "start": 2.7122457496774195,
+      "end": 2.9178193290322576,
+      "logprob": -0.008002938253597745
+    },
+    {
+      "text": "nothing",
+      "type": "word",
+      "start": 2.9178193290322576,
+      "end": 3.309388051612903,
+      "logprob": -0.1599211302315003
+    },
+    {
+      "text": "works.",
+      "type": "word",
+      "start": 3.309388051612903,
+      "end": 3.779270518709677,
+      "logprob": -0.056846580112198515
+    },
+    {
+      "text": "No",
+      "type": "word",
+      "start": 3.779270518709677,
+      "end": 3.916319571612903,
+      "logprob": -0.005874219493803331
+    },
+    {
+      "text": "email",
+      "type": "word",
+      "start": 3.916319571612903,
+      "end": 4.268731421935485,
+      "logprob": -0.25376900973124084
+    },
+    {
+      "text": "login,",
+      "type": "word",
+      "start": 4.268731421935485,
+      "end": 4.777770761290323,
+      "logprob": -0.1442341779291211
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 4.777770761290323,
+      "end": 4.914819814193548,
+      "logprob": -0.08577686658399354
+    },
+    {
+      "text": "project",
+      "type": "word",
+      "start": 4.914819814193548,
+      "end": 5.374913063225807,
+      "logprob": -0.014308885567882377
+    },
+    {
+      "text": "tool,",
+      "type": "word",
+      "start": 5.374913063225807,
+      "end": 5.766481785806451,
+      "logprob": -0.010867336174058703
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 5.766481785806451,
+      "end": 5.8937416206451605,
+      "logprob": -0.011631383029953512
+    },
+    {
+      "text": "code",
+      "type": "word",
+      "start": 5.8937416206451605,
+      "end": 6.158050508387096,
+      "logprob": -0.011537299421929485
+    },
+    {
+      "text": "repository,",
+      "type": "word",
+      "start": 6.158050508387096,
+      "end": 7.00971248,
+      "logprob": -0.531940311437055
+    },
+    {
+      "text": "day",
+      "type": "word",
+      "start": 7.00971248,
+      "end": 7.264232149677419,
+      "logprob": -0.3223121653112229
+    },
+    {
+      "text": "2,",
+      "type": "word",
+      "start": 7.264232149677419,
+      "end": 7.685168526451612,
+      "logprob": -0.34045997709991294
+    },
+    {
+      "text": "day",
+      "type": "word",
+      "start": 7.685168526451612,
+      "end": 7.939688196129032,
+      "logprob": -0.01727841580027286
+    },
+    {
+      "text": "3,",
+      "type": "word",
+      "start": 7.939688196129032,
+      "end": 8.311678482580644,
+      "logprob": -0.10066820843724283
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 8.311678482580644,
+      "end": 8.438938317419353,
+      "logprob": -0.14823902149679694
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 8.438938317419353,
+      "end": 8.575987370322581,
+      "logprob": -0.006780938686842454
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 8.575987370322581,
+      "end": 8.693457987096775,
+      "logprob": -0.18723118933997596
+    },
+    {
+      "text": "just",
+      "type": "word",
+      "start": 8.693457987096775,
+      "end": 8.918610002580644,
+      "logprob": -0.008367913536119355
+    },
+    {
+      "text": "sitting",
+      "type": "word",
+      "start": 8.918610002580644,
+      "end": 9.300389507096773,
+      "logprob": -0.020112915430564288
+    },
+    {
+      "text": "there.",
+      "type": "word",
+      "start": 9.300389507096773,
+      "end": 9.672379793548387,
+      "logprob": -0.016738307124603592
+    },
+    {
+      "text": "If",
+      "type": "word",
+      "start": 9.672379793548387,
+      "end": 9.780061192258065,
+      "logprob": -0.009094227414314359
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 9.780061192258065,
+      "end": 9.94647789935484,
+      "logprob": -0.0022886168868963075
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 9.94647789935484,
+      "end": 10.112894606451611,
+      "logprob": -0.07143048290625313
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 10.112894606451611,
+      "end": 10.161840696774194,
+      "logprob": -0.008773373738998069
+    },
+    {
+      "text": "fresher",
+      "type": "word",
+      "start": 10.161840696774194,
+      "end": 10.641512381935483,
+      "logprob": -0.045299189717630486
+    },
+    {
+      "text": "stock",
+      "type": "word",
+      "start": 10.641512381935483,
+      "end": 10.807929089032257,
+      "logprob": -0.7233610573159559
+    },
+    {
+      "text": "without",
+      "type": "word",
+      "start": 10.807929089032257,
+      "end": 11.189708593548385,
+      "logprob": -0.015453797180530136
+    },
+    {
+      "text": "access,",
+      "type": "word",
+      "start": 11.189708593548385,
+      "end": 11.669380278709676,
+      "logprob": -0.08816859175898122
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 11.669380278709676,
+      "end": 11.78685089548387,
+      "logprob": -0.054037055058613795
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 11.78685089548387,
+      "end": 11.982635256774193,
+      "logprob": -0.012317550508046872
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 11.982635256774193,
+      "end": 12.178419618064515,
+      "logprob": -0.08248852959228642
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 12.178419618064515,
+      "end": 12.432939287741934,
+      "logprob": -0.0027618102894648184
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 12.432939287741934,
+      "end": 12.55040990451613,
+      "logprob": -0.0041184692637480655
+    },
+    {
+      "text": "join",
+      "type": "word",
+      "start": 12.55040990451613,
+      "end": 12.785351138064517,
+      "logprob": -0.0020140267910587293
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 12.785351138064517,
+      "end": 12.961557063225806,
+      "logprob": -0.024629839560639404
+    },
+    {
+      "text": "want",
+      "type": "word",
+      "start": 12.961557063225806,
+      "end": 13.196498296774195,
+      "logprob": -0.0035533055193670677
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 13.196498296774195,
+      "end": 13.470596402580643,
+      "logprob": -0.0024189232373100413
+    },
+    {
+      "text": "avoid",
+      "type": "word",
+      "start": 13.470596402580643,
+      "end": 13.666380763870967,
+      "logprob": -0.00390862874679058
+    },
+    {
+      "text": "this,",
+      "type": "word",
+      "start": 13.666380763870967,
+      "end": 14.038371050322581,
+      "logprob": -0.09945355172679454
+    },
+    {
+      "text": "stay",
+      "type": "word",
+      "start": 14.038371050322581,
+      "end": 14.263523065806451,
+      "logprob": -0.6208953585590109
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 14.263523065806451,
+      "end": 14.46909664516129,
+      "logprob": -0.005514175158198444
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 14.46909664516129,
+      "end": 14.596356479999999,
+      "logprob": -0.014345405057628045
+    },
+    {
+      "text": "next",
+      "type": "word",
+      "start": 14.596356479999999,
+      "end": 14.821508495483872,
+      "logprob": -0.005537302601978414
+    },
+    {
+      "text": "5",
+      "type": "word",
+      "start": 14.821508495483872,
+      "end": 14.978135984516129,
+      "logprob": -0.1814571305180258
+    },
+    {
+      "text": "minutes.",
+      "type": "word",
+      "start": 14.978135984516129,
+      "end": 15.585067504516129,
+      "logprob": -0.035961948698635116
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 15.585067504516129,
+      "end": 15.63401359483871,
+      "logprob": -0.0008853918437048687
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 15.63401359483871,
+      "end": 15.859165610322577,
+      "logprob": -0.04655087325384139
+    },
+    {
+      "text": "give",
+      "type": "word",
+      "start": 15.859165610322577,
+      "end": 16.08431762580645,
+      "logprob": -0.002552254231700696
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 16.08431762580645,
+      "end": 16.24094511483871,
+      "logprob": -0.008274136452245673
+    },
+    {
+      "text": "3",
+      "type": "word",
+      "start": 16.24094511483871,
+      "end": 16.41715104,
+      "logprob": -0.39567716667706854
+    },
+    {
+      "text": "steps",
+      "type": "word",
+      "start": 16.41715104,
+      "end": 16.7206168,
+      "logprob": -0.008755215288357208
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 16.7206168,
+      "end": 16.808719762580644,
+      "logprob": -0.003773109232526038
+    },
+    {
+      "text": "get",
+      "type": "word",
+      "start": 16.808719762580644,
+      "end": 17.05345021419355,
+      "logprob": -0.0007172571674333484
+    },
+    {
+      "text": "every",
+      "type": "word",
+      "start": 17.05345021419355,
+      "end": 17.366705192258063,
+      "logprob": -0.012349947631995059
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 17.366705192258063,
+      "end": 17.60164642580645,
+      "logprob": -0.023983314201959115
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 17.60164642580645,
+      "end": 17.768063132903222,
+      "logprob": -0.006203200124640472
+    },
+    {
+      "text": "need",
+      "type": "word",
+      "start": 17.768063132903222,
+      "end": 17.993215148387094,
+      "logprob": -0.001144654867493285
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 17.993215148387094,
+      "end": 18.10089654709677,
+      "logprob": -0.003890558417066731
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 18.10089654709677,
+      "end": 18.326048562580645,
+      "logprob": -0.004428792640266975
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 18.326048562580645,
+      "end": 18.600146668387097,
+      "logprob": -0.016685430805352477
+    },
+    {
+      "text": "week,",
+      "type": "word",
+      "start": 18.600146668387097,
+      "end": 18.952558518709676,
+      "logprob": -0.13304465395815168
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 18.952558518709676,
+      "end": 19.158132098064517,
+      "logprob": -0.027198549829973537
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 19.158132098064517,
+      "end": 19.32454880516129,
+      "logprob": -0.007461769891180701
+    },
+    {
+      "text": "third",
+      "type": "word",
+      "start": 19.32454880516129,
+      "end": 19.706328309677417,
+      "logprob": -0.29913676095037517
+    },
+    {
+      "text": "step",
+      "type": "word",
+      "start": 19.706328309677417,
+      "end": 19.911901889032258,
+      "logprob": -0.004112444520126041
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 19.911901889032258,
+      "end": 20.029372505806453,
+      "logprob": -0.008487920696354425
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 20.029372505806453,
+      "end": 20.215367649032256,
+      "logprob": -0.01585807727290595
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 20.215367649032256,
+      "end": 20.420941228387093,
+      "logprob": -0.003868472901951344
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 20.420941228387093,
+      "end": 20.734196206451614,
+      "logprob": -0.0033455902510965588
+    },
+    {
+      "text": "saves",
+      "type": "word",
+      "start": 20.734196206451614,
+      "end": 20.978926658064516,
+      "logprob": -0.004957266969317613
+    },
+    {
+      "text": "pressures",
+      "type": "word",
+      "start": 20.978926658064516,
+      "end": 21.546701305806454,
+      "logprob": -0.6343538816509668
+    },
+    {
+      "text": "from",
+      "type": "word",
+      "start": 21.546701305806454,
+      "end": 21.811010193548388,
+      "logprob": -0.004047178790685569
+    },
+    {
+      "text": "looking",
+      "type": "word",
+      "start": 21.811010193548388,
+      "end": 22.261314224516127,
+      "logprob": -0.023762095655568898
+    },
+    {
+      "text": "idle.",
+      "type": "word",
+      "start": 22.261314224516127,
+      "end": 22.789932,
+      "logprob": -0.008021587075862301
+    },
+    {
+      "text": "First,",
+      "type": "word",
+      "start": 23.346077,
+      "end": 23.762609159151193,
+      "logprob": -0.04685316636152923
+    },
+    {
+      "text": "why",
+      "type": "word",
+      "start": 23.762609159151193,
+      "end": 23.94112294164456,
+      "logprob": -0.12185694777888524
+    },
+    {
+      "text": "does",
+      "type": "word",
+      "start": 23.94112294164456,
+      "end": 24.17914131830239,
+      "logprob": -0.0031018056290871517
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 24.17914131830239,
+      "end": 24.417159694960212,
+      "logprob": -0.0026013806585700647
+    },
+    {
+      "text": "happen?",
+      "type": "word",
+      "start": 24.417159694960212,
+      "end": 24.99237077188329,
+      "logprob": -0.007205900250329145
+    },
+    {
+      "text": "In",
+      "type": "word",
+      "start": 24.99237077188329,
+      "end": 25.131214824933686,
+      "logprob": -0.6445379851453231
+    },
+    {
+      "text": "most",
+      "type": "word",
+      "start": 25.131214824933686,
+      "end": 25.408902931034483,
+      "logprob": -0.0011216287904600333
+    },
+    {
+      "text": "companies,",
+      "type": "word",
+      "start": 25.408902931034483,
+      "end": 26.182462655172415,
+      "logprob": -0.026902139297678075
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 26.182462655172415,
+      "end": 26.60891224668435,
+      "logprob": -0.017673256017232245
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 26.60891224668435,
+      "end": 26.79734346153846,
+      "logprob": -0.002421930507385426
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 26.79734346153846,
+      "end": 26.956022379310348,
+      "logprob": -0.013209867375170697
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 26.956022379310348,
+      "end": 27.164288458885938,
+      "logprob": -0.09657477907302632
+    },
+    {
+      "text": "switch.",
+      "type": "word",
+      "start": 27.164288458885938,
+      "end": 27.84859129177719,
+      "logprob": -0.02850544721479476
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 27.878343588859416,
+      "end": 28.08660966843501,
+      "logprob": -0.018016323686876612
+    },
+    {
+      "text": "email,",
+      "type": "word",
+      "start": 28.08660966843501,
+      "end": 28.51305925994695,
+      "logprob": -0.018708416163590275
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 28.51305925994695,
+      "end": 28.691573042440318,
+      "logprob": -0.008826842202957647
+    },
+    {
+      "text": "project",
+      "type": "word",
+      "start": 28.691573042440318,
+      "end": 29.118022633952254,
+      "logprob": -0.00869973317653237
+    },
+    {
+      "text": "tool,",
+      "type": "word",
+      "start": 29.118022633952254,
+      "end": 29.47505019893899,
+      "logprob": -0.00669939088946871
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 29.47505019893899,
+      "end": 29.65356398143236,
+      "logprob": -0.002888166741182717
+    },
+    {
+      "text": "code",
+      "type": "word",
+      "start": 29.65356398143236,
+      "end": 29.891582358090183,
+      "logprob": -0.009500991821073359
+    },
+    {
+      "text": "repository,",
+      "type": "word",
+      "start": 29.891582358090183,
+      "end": 30.6849769469496,
+      "logprob": -0.002176867658062626
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 30.6849769469496,
+      "end": 30.86349072944297,
+      "logprob": -0.035604379975558736
+    },
+    {
+      "text": "test",
+      "type": "word",
+      "start": 30.86349072944297,
+      "end": 31.13126140318302,
+      "logprob": -0.029936663622164933
+    },
+    {
+      "text": "servers,",
+      "type": "word",
+      "start": 31.13126140318302,
+      "end": 31.71638991246684,
+      "logprob": -0.07025831467970266
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 31.71638991246684,
+      "end": 31.88498626259947,
+      "logprob": -0.20042605872149216
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 31.88498626259947,
+      "end": 32.0535826127321,
+      "logprob": -0.009632241448967118
+    },
+    {
+      "text": "chat",
+      "type": "word",
+      "start": 32.0535826127321,
+      "end": 32.281683557029176,
+      "logprob": -0.006960165855744419
+    },
+    {
+      "text": "groups",
+      "type": "word",
+      "start": 32.281683557029176,
+      "end": 32.70813314854111,
+      "logprob": -0.03772575116601245
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 32.70813314854111,
+      "end": 32.83705976923077,
+      "logprob": -0.2545568220199532
+    },
+    {
+      "text": "each",
+      "type": "word",
+      "start": 32.83705976923077,
+      "end": 33.11474787533157,
+      "logprob": -0.011504928614325555
+    },
+    {
+      "text": "owned",
+      "type": "word",
+      "start": 33.11474787533157,
+      "end": 33.48169287267904,
+      "logprob": -0.0072381321913797475
+    },
+    {
+      "text": "by",
+      "type": "word",
+      "start": 33.48169287267904,
+      "end": 33.60070206100795,
+      "logprob": -0.01568232740210722
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 33.60070206100795,
+      "end": 33.66020665517241,
+      "logprob": -0.007244175795986957
+    },
+    {
+      "text": "different",
+      "type": "word",
+      "start": 33.66020665517241,
+      "end": 34.195748002652515,
+      "logprob": -0.0012647995218014283
+    },
+    {
+      "text": "team.",
+      "type": "word",
+      "start": 34.195748002652515,
+      "end": 34.61228016180371,
+      "logprob": -0.03152988354660047
+    },
+    {
+      "text": "Each",
+      "type": "word",
+      "start": 34.61228016180371,
+      "end": 34.86021597082228,
+      "logprob": -0.003055663789062765
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 34.86021597082228,
+      "end": 35.04864718567639,
+      "logprob": -0.0026896137705088746
+    },
+    {
+      "text": "needs",
+      "type": "word",
+      "start": 35.04864718567639,
+      "end": 35.3759224535809,
+      "logprob": -0.002302649062675558
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 35.3759224535809,
+      "end": 35.42550961538461,
+      "logprob": -0.016002357477505752
+    },
+    {
+      "text": "request,",
+      "type": "word",
+      "start": 35.42550961538461,
+      "end": 36.099895015915116,
+      "logprob": -0.06579050454182293
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 36.099895015915116,
+      "end": 36.16931704244031,
+      "logprob": -0.004707060849417678
+    },
+    {
+      "text": "many",
+      "type": "word",
+      "start": 36.16931704244031,
+      "end": 36.41725285145888,
+      "logprob": -0.004867828676906319
+    },
+    {
+      "text": "need",
+      "type": "word",
+      "start": 36.41725285145888,
+      "end": 36.665188660477455,
+      "logprob": -0.0073207312826352716
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 36.665188660477455,
+      "end": 36.95279419893899,
+      "logprob": -0.0034559649733903633
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 36.95279419893899,
+      "end": 37.35940892572944,
+      "logprob": -0.012250734754487095
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 37.35940892572944,
+      "end": 37.46850068169761,
+      "logprob": -0.0006482100427433487
+    },
+    {
+      "text": "approve",
+      "type": "word",
+      "start": 37.46850068169761,
+      "end": 37.90486770557029,
+      "logprob": -0.0016934330487070979
+    },
+    {
+      "text": "it.",
+      "type": "word",
+      "start": 37.90486770557029,
+      "end": 38.301565,
+      "logprob": -0.0034725222325322535
+    },
+    {
+      "text": "Here",
+      "type": "word",
+      "start": 40.741315,
+      "end": 40.7753397826087,
+      "logprob": -0.0064356645352352596
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 40.741315,
+      "end": 40.7753397826087,
+      "logprob": -0.16751491810331418
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 40.741315,
+      "end": 40.7753397826087,
+      "logprob": -0.002731727773120137
+    },
+    {
+      "text": "catch,",
+      "type": "word",
+      "start": 40.76683358695652,
+      "end": 41.72803369565217,
+      "logprob": -0.407559299396815
+    },
+    {
+      "text": "nobody",
+      "type": "word",
+      "start": 41.72803369565217,
+      "end": 42.09380010869565,
+      "logprob": -0.04030962580352691
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 42.09380010869565,
+      "end": 42.28944260869565,
+      "logprob": -0.018749681837865784
+    },
+    {
+      "text": "ignoring",
+      "type": "word",
+      "start": 42.28944260869565,
+      "end": 42.74877717391305,
+      "logprob": -0.0005931758940401692
+    },
+    {
+      "text": "you.",
+      "type": "word",
+      "start": 42.74877717391305,
+      "end": 43.089025,
+      "logprob": -0.035350013984008145
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 43.484399,
+      "end": 43.74449189705883,
+      "logprob": -0.013679134207580594
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 43.74449189705883,
+      "end": 44.19292792647059,
+      "logprob": -0.00256729267748762
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 44.19292792647059,
+      "end": 44.37230233823529,
+      "logprob": -0.0019529056795573212
+    },
+    {
+      "text": "busy,",
+      "type": "word",
+      "start": 44.37230233823529,
+      "end": 44.829707088235295,
+      "logprob": -0.014280989633915865
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 44.829707088235295,
+      "end": 44.8835194117647,
+      "logprob": -0.013191628186449344
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 44.8835194117647,
+      "end": 45.20639335294118,
+      "logprob": -0.031149136152416157
+    },
+    {
+      "text": "team",
+      "type": "word",
+      "start": 45.20639335294118,
+      "end": 45.421642647058825,
+      "logprob": -0.008479852536540265
+    },
+    {
+      "text": "works",
+      "type": "word",
+      "start": 45.421642647058825,
+      "end": 45.690704264705886,
+      "logprob": -0.2890069497141967
+    },
+    {
+      "text": "through",
+      "type": "word",
+      "start": 45.690704264705886,
+      "end": 46.06739052941176,
+      "logprob": -0.0063481066601788075
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 46.06739052941176,
+      "end": 46.121202852941174,
+      "logprob": -0.008288252870345935
+    },
+    {
+      "text": "queue,",
+      "type": "word",
+      "start": 46.121202852941174,
+      "end": 46.533764,
+      "logprob": -0.015690453882650446
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 46.907302,
+      "end": 47.081433105,
+      "logprob": -0.4815160435161784
+    },
+    {
+      "text": "everybody",
+      "type": "word",
+      "start": 47.081433105,
+      "end": 47.612991215,
+      "logprob": -0.018588704398811853
+    },
+    {
+      "text": "assumes",
+      "type": "word",
+      "start": 47.612991215,
+      "end": 48.04373658,
+      "logprob": -0.02908695357963519
+    },
+    {
+      "text": "somebody",
+      "type": "word",
+      "start": 48.04373658,
+      "end": 48.456152355,
+      "logprob": -0.028454002757306383
+    },
+    {
+      "text": "else",
+      "type": "word",
+      "start": 48.456152355,
+      "end": 48.657777845,
+      "logprob": -0.005571491976929559
+    },
+    {
+      "text": "already",
+      "type": "word",
+      "start": 48.657777845,
+      "end": 49.015204849999996,
+      "logprob": -0.013191628186449344
+    },
+    {
+      "text": "raised",
+      "type": "word",
+      "start": 49.015204849999996,
+      "end": 49.317643085,
+      "logprob": -0.005599648810494393
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 49.317643085,
+      "end": 49.519268575,
+      "logprob": -0.014877117559817635
+    },
+    {
+      "text": "request.",
+      "type": "word",
+      "start": 49.519268575,
+      "end": 50.059991479999994,
+      "logprob": -0.06440839627084559
+    },
+    {
+      "text": "So,",
+      "type": "word",
+      "start": 50.059991479999994,
+      "end": 50.29827615,
+      "logprob": -0.1732010751208863
+    },
+    {
+      "text": "days",
+      "type": "word",
+      "start": 50.29827615,
+      "end": 50.545725614999995,
+      "logprob": -0.03899345897746772
+    },
+    {
+      "text": "pass,",
+      "type": "word",
+      "start": 50.545725614999995,
+      "end": 50.967306185,
+      "logprob": -0.09237464271253497
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 50.967306185,
+      "end": 51.095613315,
+      "logprob": -0.0037249289418690664
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 51.095613315,
+      "end": 51.278909215,
+      "logprob": -0.002838023381306359
+    },
+    {
+      "text": "fresher",
+      "type": "word",
+      "start": 51.278909215,
+      "end": 51.72798417,
+      "logprob": -0.012095860857464289
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 51.72798417,
+      "end": 51.892950479999996,
+      "logprob": -0.013242293420989548
+    },
+    {
+      "text": "waits",
+      "type": "word",
+      "start": 51.892950479999996,
+      "end": 52.2228831,
+      "logprob": -0.007008502277247362
+    },
+    {
+      "text": "quietly",
+      "type": "word",
+      "start": 52.2228831,
+      "end": 52.64446366999999,
+      "logprob": -0.0011496606065730722
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 52.64446366999999,
+      "end": 52.763606005,
+      "logprob": -0.024371589123918867
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 52.763606005,
+      "end": 52.946901905,
+      "logprob": -0.003993965271427069
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 52.946901905,
+      "end": 53.130197804999995,
+      "logprob": -0.001621313618900058
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 53.130197804999995,
+      "end": 53.313493705,
+      "logprob": -0.0028189695637982418
+    },
+    {
+      "text": "stays",
+      "type": "word",
+      "start": 53.313493705,
+      "end": 53.625096735,
+      "logprob": -0.012771205782380028
+    },
+    {
+      "text": "stuck.",
+      "type": "word",
+      "start": 53.625096735,
+      "end": 54.239138,
+      "logprob": -0.00485577019326059
+    },
+    {
+      "text": "The",
+      "type": "word",
+      "start": 54.883152,
+      "end": 55.040996924924926,
+      "logprob": -0.00622533726422115
+    },
+    {
+      "text": "rule",
+      "type": "word",
+      "start": 55.040996924924926,
+      "end": 55.265302870870876,
+      "logprob": -0.0040150495346858986
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 55.265302870870876,
+      "end": 55.38160965765766,
+      "logprob": -0.001430021994235886
+    },
+    {
+      "text": "simple,",
+      "type": "word",
+      "start": 55.38160965765766,
+      "end": 55.8468368048048,
+      "logprob": -0.07400936163128387
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 55.8468368048048,
+      "end": 56.19575716516516,
+      "logprob": -0.01539591114795666
+    },
+    {
+      "text": "does",
+      "type": "word",
+      "start": 56.19575716516516,
+      "end": 56.42837073873874,
+      "logprob": -0.03894459127843517
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 56.42837073873874,
+      "end": 56.60283091891892,
+      "logprob": -0.0010605621973211702
+    },
+    {
+      "text": "arrive",
+      "type": "word",
+      "start": 56.60283091891892,
+      "end": 56.98498178978979,
+      "logprob": -0.006340055746198747
+    },
+    {
+      "text": "on",
+      "type": "word",
+      "start": 56.98498178978979,
+      "end": 57.068058066066065,
+      "logprob": -0.0031589843411672616
+    },
+    {
+      "text": "its",
+      "type": "word",
+      "start": 57.068058066066065,
+      "end": 57.24251824624624,
+      "logprob": -0.0709762656849001
+    },
+    {
+      "text": "own.",
+      "type": "word",
+      "start": 57.24251824624624,
+      "end": 57.649592,
+      "logprob": -0.18546248434652124
+    },
+    {
+      "text": "You",
+      "type": "word",
+      "start": 58.251361,
+      "end": 58.434764406250004,
+      "logprob": -0.003172025557933075
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 58.434764406250004,
+      "end": 58.618167812500005,
+      "logprob": -0.0034900832614986224
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 58.618167812500005,
+      "end": 58.72296975892857,
+      "logprob": -0.0010685707183876356
+    },
+    {
+      "text": "chase",
+      "type": "word",
+      "start": 58.72296975892857,
+      "end": 58.98497462500001,
+      "logprob": -0.12693264092586454
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 58.98497462500001,
+      "end": 59.107243562499995,
+      "logprob": -0.0031278867413477266
+    },
+    {
+      "text": "politely",
+      "type": "word",
+      "start": 59.107243562499995,
+      "end": 59.56138533035714,
+      "logprob": -0.06083445633015663
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 59.56138533035714,
+      "end": 59.66618727678571,
+      "logprob": -0.017814744445190853
+    },
+    {
+      "text": "clearly.",
+      "type": "word",
+      "start": 59.66618727678571,
+      "end": 60.207664,
+      "logprob": -0.01660917180738932
+    },
+    {
+      "text": "Make",
+      "type": "word",
+      "start": 63.012834,
+      "end": 63.050788553542006,
+      "logprob": -0.0808576229601546
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 63.012834,
+      "end": 63.050788553542006,
+      "logprob": -0.0038032230930348638
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 63.012834,
+      "end": 63.050788553542006,
+      "logprob": -0.010406965094715948
+    },
+    {
+      "text": "list",
+      "type": "word",
+      "start": 63.04129991515651,
+      "end": 63.079254468698515,
+      "logprob": -0.003771101674068387
+    },
+    {
+      "text": "on",
+      "type": "word",
+      "start": 63.060277191927504,
+      "end": 63.36391362026359,
+      "logprob": -0.010661633769117005
+    },
+    {
+      "text": "day",
+      "type": "word",
+      "start": 63.36391362026359,
+      "end": 63.81936826276771,
+      "logprob": -0.13388688437565685
+    },
+    {
+      "text": "1,",
+      "type": "word",
+      "start": 63.81936826276771,
+      "end": 64.73976618616145,
+      "logprob": -0.37494293510582566
+    },
+    {
+      "text": "open",
+      "type": "word",
+      "start": 64.73976618616145,
+      "end": 64.88209576194399,
+      "logprob": -0.04879746419607708
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 64.88209576194399,
+      "end": 64.93902759225699,
+      "logprob": -0.004165664344623608
+    },
+    {
+      "text": "simple",
+      "type": "word",
+      "start": 64.93902759225699,
+      "end": 65.3185731276771,
+      "logprob": -0.012371208814998393
+    },
+    {
+      "text": "note,",
+      "type": "word",
+      "start": 65.3185731276771,
+      "end": 65.7265845782537,
+      "logprob": -0.1416718651169818
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 65.7265845782537,
+      "end": 65.88789143080724,
+      "logprob": -0.0330088468069926
+    },
+    {
+      "text": "write",
+      "type": "word",
+      "start": 65.88789143080724,
+      "end": 66.16306194398682,
+      "logprob": -0.0030616821691956593
+    },
+    {
+      "text": "every",
+      "type": "word",
+      "start": 66.16306194398682,
+      "end": 66.42874381878089,
+      "logprob": -0.005252771681451229
+    },
+    {
+      "text": "tool",
+      "type": "word",
+      "start": 66.42874381878089,
+      "end": 66.69442569357497,
+      "logprob": -0.0012437731652626847
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 66.69442569357497,
+      "end": 66.81777799258649,
+      "logprob": -0.005352298026609277
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 66.81777799258649,
+      "end": 67.03601667545306,
+      "logprob": -0.16632498688319672
+    },
+    {
+      "text": "need.",
+      "type": "word",
+      "start": 67.03601667545306,
+      "end": 67.28272127347611,
+      "logprob": -0.02531934644701178
+    },
+    {
+      "text": "Ask",
+      "type": "word",
+      "start": 67.28272127347611,
+      "end": 67.48198267957167,
+      "logprob": -0.004738207597322943
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 67.48198267957167,
+      "end": 67.68124408566722,
+      "logprob": -0.007342893175261775
+    },
+    {
+      "text": "buddy",
+      "type": "word",
+      "start": 67.68124408566722,
+      "end": 68.01334642915981,
+      "logprob": -0.03191903540176339
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 68.01334642915981,
+      "end": 68.07976689785832,
+      "logprob": -0.15528048448291465
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 68.07976689785832,
+      "end": 68.3074942191104,
+      "logprob": -0.06745904839523592
+    },
+    {
+      "text": "team",
+      "type": "word",
+      "start": 68.3074942191104,
+      "end": 68.53522154036244,
+      "logprob": -0.0022164545215430575
+    },
+    {
+      "text": "lead",
+      "type": "word",
+      "start": 68.53522154036244,
+      "end": 68.7629488616145,
+      "logprob": -0.3702596568790978
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 68.7629488616145,
+      "end": 69.00965345963756,
+      "logprob": -0.11223632215293775
+    },
+    {
+      "text": "question,",
+      "type": "word",
+      "start": 69.00965345963756,
+      "end": 69.54101720922571,
+      "logprob": -0.3194933963832181
+    },
+    {
+      "text": "which",
+      "type": "word",
+      "start": 69.54101720922571,
+      "end": 69.77823316886327,
+      "logprob": -0.3377284252959301
+    },
+    {
+      "text": "tools",
+      "type": "word",
+      "start": 69.77823316886327,
+      "end": 70.01544912850083,
+      "logprob": -0.030401477192371025
+    },
+    {
+      "text": "did",
+      "type": "word",
+      "start": 70.01544912850083,
+      "end": 70.15777870428336,
+      "logprob": -0.010223078045302106
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 70.15777870428336,
+      "end": 70.3001082800659,
+      "logprob": -0.002838023381306359
+    },
+    {
+      "text": "need",
+      "type": "word",
+      "start": 70.3001082800659,
+      "end": 70.48988104777595,
+      "logprob": -0.0021853862178749465
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 70.48988104777595,
+      "end": 70.58476743163098,
+      "logprob": -0.009471715407815457
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 70.58476743163098,
+      "end": 70.96431296705109,
+      "logprob": -0.011707263355587274
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 70.96431296705109,
+      "end": 71.01175615897859,
+      "logprob": -0.008840966425495055
+    },
+    {
+      "text": "week?",
+      "type": "word",
+      "start": 71.01175615897859,
+      "end": 71.38181305601319,
+      "logprob": -0.2199754500508517
+    },
+    {
+      "text": "Then",
+      "type": "word",
+      "start": 71.38181305601319,
+      "end": 71.64749493080726,
+      "logprob": -0.06986467997298589
+    },
+    {
+      "text": "write",
+      "type": "word",
+      "start": 71.64749493080726,
+      "end": 71.97959727429983,
+      "logprob": -0.1098193303028858
+    },
+    {
+      "text": "each",
+      "type": "word",
+      "start": 71.97959727429983,
+      "end": 72.32118825617793,
+      "logprob": -0.0037881660494248764
+    },
+    {
+      "text": "tool,",
+      "type": "word",
+      "start": 72.32118825617793,
+      "end": 72.64380196128502,
+      "logprob": -0.06599077514813466
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 72.64380196128502,
+      "end": 72.84306336738057,
+      "logprob": -0.004457921784329282
+    },
+    {
+      "text": "owns",
+      "type": "word",
+      "start": 72.84306336738057,
+      "end": 73.10874524217463,
+      "logprob": -0.0031910861037574524
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 73.10874524217463,
+      "end": 73.24158617957167,
+      "logprob": -0.022170969606115313
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 73.24158617957167,
+      "end": 73.44084758566723,
+      "logprob": -0.4098888785679714
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 73.44084758566723,
+      "end": 73.64010899176277,
+      "logprob": -0.019593709121101446
+    },
+    {
+      "text": "approves",
+      "type": "word",
+      "start": 73.64010899176277,
+      "end": 74.17147274135091,
+      "logprob": -0.004490065272864893
+    },
+    {
+      "text": "it.",
+      "type": "word",
+      "start": 74.17147274135091,
+      "end": 74.532041,
+      "logprob": -0.03854126403112312
+    },
+    {
+      "text": "Your",
+      "type": "word",
+      "start": 75.161156,
+      "end": 75.41438393834588,
+      "logprob": -0.008295311154124244
+    },
+    {
+      "text": "list",
+      "type": "word",
+      "start": 75.41438393834588,
+      "end": 75.66761187669175,
+      "logprob": -0.011573717833058966
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 75.66761187669175,
+      "end": 75.9208398150376,
+      "logprob": -0.012756013101200695
+    },
+    {
+      "text": "usually",
+      "type": "word",
+      "start": 75.9208398150376,
+      "end": 76.36885847518798,
+      "logprob": -0.026119154617781273
+    },
+    {
+      "text": "look",
+      "type": "word",
+      "start": 76.36885847518798,
+      "end": 76.62208641353384,
+      "logprob": -0.005390502688990368
+    },
+    {
+      "text": "like",
+      "type": "word",
+      "start": 76.62208641353384,
+      "end": 76.93375156842106,
+      "logprob": -0.003024569402048482
+    },
+    {
+      "text": "this,",
+      "type": "word",
+      "start": 76.93375156842106,
+      "end": 77.30385393984963,
+      "logprob": -0.14372257533731422
+    },
+    {
+      "text": "email",
+      "type": "word",
+      "start": 77.30385393984963,
+      "end": 77.71291445563911,
+      "logprob": -0.23934788523991593
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 77.71291445563911,
+      "end": 77.95640285789474,
+      "logprob": -0.06752751707191287
+    },
+    {
+      "text": "chat,",
+      "type": "word",
+      "start": 77.95640285789474,
+      "end": 78.45311919849625,
+      "logprob": -0.010053366161123106
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 78.45311919849625,
+      "end": 78.94009600300753,
+      "logprob": -0.08396547500784965
+    },
+    {
+      "text": "project",
+      "type": "word",
+      "start": 78.94009600300753,
+      "end": 79.20306347744362,
+      "logprob": -0.004592529538541851
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 79.20306347744362,
+      "end": 79.42707280751881,
+      "logprob": -0.030990276311849693
+    },
+    {
+      "text": "ticket",
+      "type": "word",
+      "start": 79.42707280751881,
+      "end": 79.93352868421053,
+      "logprob": -0.050583020376078223
+    },
+    {
+      "text": "tool,",
+      "type": "word",
+      "start": 79.93352868421053,
+      "end": 80.3425892,
+      "logprob": -0.015173538081190884
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 80.3425892,
+      "end": 80.52764038571429,
+      "logprob": -0.3394990126898218
+    },
+    {
+      "text": "code",
+      "type": "word",
+      "start": 80.52764038571429,
+      "end": 80.78086832406017,
+      "logprob": -0.011425017669467668
+    },
+    {
+      "text": "repository,",
+      "type": "word",
+      "start": 80.78086832406017,
+      "end": 81.56977074736844,
+      "logprob": -0.006965200790640125
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 81.56977074736844,
+      "end": 81.77430100526317,
+      "logprob": -0.3082331397593244
+    },
+    {
+      "text": "test",
+      "type": "word",
+      "start": 81.77430100526317,
+      "end": 82.04700801578949,
+      "logprob": -0.0026876083860516596
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 82.04700801578949,
+      "end": 82.18336152105265,
+      "logprob": -0.07580926468535365
+    },
+    {
+      "text": "development",
+      "type": "word",
+      "start": 82.18336152105265,
+      "end": 82.96252440827068,
+      "logprob": -0.017849356172869216
+    },
+    {
+      "text": "environment.",
+      "type": "word",
+      "start": 82.96252440827068,
+      "end": 83.73194775939851,
+      "logprob": -0.12342096143392492
+    },
+    {
+      "text": "A",
+      "type": "word",
+      "start": 83.76116636766918,
+      "end": 83.8001245120301,
+      "logprob": -0.03994113259306036
+    },
+    {
+      "text": "secure",
+      "type": "word",
+      "start": 83.78064543984964,
+      "end": 84.1117896669173,
+      "logprob": -0.0037249289418690664
+    },
+    {
+      "text": "connection",
+      "type": "word",
+      "start": 84.1117896669173,
+      "end": 84.68642229624061,
+      "logprob": -0.0024830802938063607
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 84.68642229624061,
+      "end": 84.77407812105264,
+      "logprob": -0.0025061377414381495
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 84.77407812105264,
+      "end": 84.93965023458647,
+      "logprob": -0.013732865626533816
+    },
+    {
+      "text": "office",
+      "type": "word",
+      "start": 84.93965023458647,
+      "end": 85.27079446165413,
+      "logprob": -0.030657165221378353
+    },
+    {
+      "text": "network",
+      "type": "word",
+      "start": 85.27079446165413,
+      "end": 85.65063636917294,
+      "logprob": -0.01297177080917143
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 85.65063636917294,
+      "end": 85.75777126616542,
+      "logprob": -0.08718120959218804
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 85.75777126616542,
+      "end": 85.92334337969926,
+      "logprob": -0.0010986032436147973
+    },
+    {
+      "text": "work",
+      "type": "word",
+      "start": 85.92334337969926,
+      "end": 86.13761317368422,
+      "logprob": -0.008278169694226085
+    },
+    {
+      "text": "remotely,",
+      "type": "word",
+      "start": 86.13761317368422,
+      "end": 86.68302719473685,
+      "logprob": -0.26804874053100625
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 86.68302719473685,
+      "end": 86.93625513308271,
+      "logprob": -0.017984760617497854
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 86.93625513308271,
+      "end": 87.0141714218045,
+      "logprob": -0.018186374137283697
+    },
+    {
+      "text": "learning",
+      "type": "word",
+      "start": 87.0141714218045,
+      "end": 87.52062729849625,
+      "logprob": -0.012211254816617305
+    },
+    {
+      "text": "portal",
+      "type": "word",
+      "start": 87.52062729849625,
+      "end": 87.78359477293233,
+      "logprob": -0.0042229039208857
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 87.78359477293233,
+      "end": 87.94916688646617,
+      "logprob": -0.005397540549159155
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 87.94916688646617,
+      "end": 88.1536971443609,
+      "logprob": -0.015074044685236841
+    },
+    {
+      "text": "training.",
+      "type": "word",
+      "start": 88.1536971443609,
+      "end": 88.71859023759399,
+      "logprob": -0.01311664834991077
+    },
+    {
+      "text": "Next",
+      "type": "word",
+      "start": 88.71859023759399,
+      "end": 88.9523391037594,
+      "logprob": -0.0031489527516919656
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 88.9523391037594,
+      "end": 89.0692135368421,
+      "logprob": -0.008334636790057628
+    },
+    {
+      "text": "each",
+      "type": "word",
+      "start": 89.0692135368421,
+      "end": 89.30296240300753,
+      "logprob": -0.005931556953437598
+    },
+    {
+      "text": "item,",
+      "type": "word",
+      "start": 89.30296240300753,
+      "end": 89.68280431052632,
+      "logprob": -0.22275362734444265
+    },
+    {
+      "text": "write",
+      "type": "word",
+      "start": 89.68280431052632,
+      "end": 89.9457717849624,
+      "logprob": -0.005210551375890588
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 89.9457717849624,
+      "end": 90.17952065112782,
+      "logprob": -0.09009540043217228
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 90.17952065112782,
+      "end": 90.23795786766917,
+      "logprob": -0.011558543333905566
+    },
+    {
+      "text": "three",
+      "type": "word",
+      "start": 90.23795786766917,
+      "end": 90.53014395037593,
+      "logprob": -0.38094275391337007
+    },
+    {
+      "text": "words,",
+      "type": "word",
+      "start": 90.53014395037593,
+      "end": 91.01712075488722,
+      "logprob": -0.2778908301601178
+    },
+    {
+      "text": "done,",
+      "type": "word",
+      "start": 91.01712075488722,
+      "end": 91.33852544586466,
+      "logprob": -0.22895226426924895
+    },
+    {
+      "text": "asked,",
+      "type": "word",
+      "start": 91.33852544586466,
+      "end": 91.75732549774436,
+      "logprob": -0.46407165822678376
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 91.75732549774436,
+      "end": 91.9228976112782,
+      "logprob": -0.02818653423212776
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 91.9228976112782,
+      "end": 92.04951158045112,
+      "logprob": -0.0017164722960659863
+    },
+    {
+      "text": "asked.",
+      "type": "word",
+      "start": 92.04951158045112,
+      "end": 92.57544652932332,
+      "logprob": -0.0648217612462639
+    },
+    {
+      "text": "This",
+      "type": "word",
+      "start": 92.57544652932332,
+      "end": 92.80919539548871,
+      "logprob": -0.006240431049455979
+    },
+    {
+      "text": "tiny",
+      "type": "word",
+      "start": 92.80919539548871,
+      "end": 93.04294426165413,
+      "logprob": -0.002263559919880436
+    },
+    {
+      "text": "list",
+      "type": "word",
+      "start": 93.04294426165413,
+      "end": 93.32539080827067,
+      "logprob": -0.002275587185692188
+    },
+    {
+      "text": "does",
+      "type": "word",
+      "start": 93.32539080827067,
+      "end": 93.53966060225564,
+      "logprob": -0.2763399712864583
+    },
+    {
+      "text": "two",
+      "type": "word",
+      "start": 93.53966060225564,
+      "end": 93.70523271578946,
+      "logprob": -0.05545034401035976
+    },
+    {
+      "text": "things,",
+      "type": "word",
+      "start": 93.70523271578946,
+      "end": 94.1727304481203,
+      "logprob": -0.15735815160291644
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 94.1727304481203,
+      "end": 94.34804209774435,
+      "logprob": -0.042171863516937705
+    },
+    {
+      "text": "shows",
+      "type": "word",
+      "start": 94.34804209774435,
+      "end": 94.62074910827067,
+      "logprob": -0.00441171732960897
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 94.62074910827067,
+      "end": 94.87397704661655,
+      "logprob": -0.018284140780604963
+    },
+    {
+      "text": "exactly",
+      "type": "word",
+      "start": 94.87397704661655,
+      "end": 95.27329802631579,
+      "logprob": -0.011648582065796154
+    },
+    {
+      "text": "what",
+      "type": "word",
+      "start": 95.27329802631579,
+      "end": 95.50704689248118,
+      "logprob": -0.0031048149534787565
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 95.50704689248118,
+      "end": 95.64340039774436,
+      "logprob": -0.030574678068705636
+    },
+    {
+      "text": "missing,",
+      "type": "word",
+      "start": 95.64340039774436,
+      "end": 96.3056888518797,
+      "logprob": -0.2944596551309837
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 96.3056888518797,
+      "end": 96.35438653233082,
+      "logprob": -0.314394356539593
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 96.35438653233082,
+      "end": 96.40308421278195,
+      "logprob": -0.04646077929416149
+    },
+    {
+      "text": "gives",
+      "type": "word",
+      "start": 96.40308421278195,
+      "end": 96.64657261503758,
+      "logprob": -0.005525236042838039
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 96.64657261503758,
+      "end": 96.79266565639097,
+      "logprob": -0.02093665005699936
+    },
+    {
+      "text": "something",
+      "type": "word",
+      "start": 96.79266565639097,
+      "end": 97.24068431654135,
+      "logprob": -0.009655464330574374
+    },
+    {
+      "text": "clear",
+      "type": "word",
+      "start": 97.24068431654135,
+      "end": 97.52313086315789,
+      "logprob": -0.021004048713953467
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 97.52313086315789,
+      "end": 97.68870297669173,
+      "logprob": -0.02806516826834337
+    },
+    {
+      "text": "show",
+      "type": "word",
+      "start": 97.68870297669173,
+      "end": 97.87375416240602,
+      "logprob": -0.002905216056327229
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 97.87375416240602,
+      "end": 98.12698210075187,
+      "logprob": -0.018188410844864486
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 98.12698210075187,
+      "end": 98.61395890526316,
+      "logprob": -0.002853066125263584
+    },
+    {
+      "text": "instead",
+      "type": "word",
+      "start": 98.61395890526316,
+      "end": 99.08145663759397,
+      "logprob": -0.5256059837859185
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 99.08145663759397,
+      "end": 99.22754967894737,
+      "logprob": -0.002518167925169288
+    },
+    {
+      "text": "saying",
+      "type": "word",
+      "start": 99.22754967894737,
+      "end": 99.66582880300751,
+      "logprob": -0.0038162727142195324
+    },
+    {
+      "text": "nothing",
+      "type": "word",
+      "start": 99.66582880300751,
+      "end": 100.17228467969925,
+      "logprob": -0.31886456549942294
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 100.17228467969925,
+      "end": 100.37681493759396,
+      "logprob": -0.0057867107617339784
+    },
+    {
+      "text": "working.",
+      "type": "word",
+      "start": 100.37681493759396,
+      "end": 101.068322,
+      "logprob": -0.008826337770127977
+    },
+    {
+      "text": "Step",
+      "type": "word",
+      "start": 101.769773,
+      "end": 102.04058220547945,
+      "logprob": -0.10913540939014252
+    },
+    {
+      "text": "2,",
+      "type": "word",
+      "start": 102.04058220547945,
+      "end": 102.42140765068493,
+      "logprob": -0.31903377431106594
+    },
+    {
+      "text": "raise",
+      "type": "word",
+      "start": 102.42140765068493,
+      "end": 102.71760521917808,
+      "logprob": -0.5491923017111813
+    },
+    {
+      "text": "each",
+      "type": "word",
+      "start": 102.71760521917808,
+      "end": 103.03919115068493,
+      "logprob": -0.0026475015414121382
+    },
+    {
+      "text": "request",
+      "type": "word",
+      "start": 103.03919115068493,
+      "end": 103.46233053424658,
+      "logprob": -0.006231374750976382
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 103.46233053424658,
+      "end": 103.65697465068494,
+      "logprob": -0.011173188238580961
+    },
+    {
+      "text": "right",
+      "type": "word",
+      "start": 103.65697465068494,
+      "end": 104.00394894520548,
+      "logprob": -0.002098199682226757
+    },
+    {
+      "text": "way.",
+      "type": "word",
+      "start": 104.00394894520548,
+      "end": 104.240907,
+      "logprob": -0.2009846336244685
+    },
+    {
+      "text": "Most",
+      "type": "word",
+      "start": 104.651338,
+      "end": 104.86714647222222,
+      "logprob": -0.016034874200757804
+    },
+    {
+      "text": "companies",
+      "type": "word",
+      "start": 104.86714647222222,
+      "end": 105.35918978888888,
+      "logprob": -0.0028741263469683736
+    },
+    {
+      "text": "have",
+      "type": "word",
+      "start": 105.35918978888888,
+      "end": 105.5749982611111,
+      "logprob": -0.001357921558297472
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 105.5749982611111,
+      "end": 105.6526893111111,
+      "logprob": -0.0062213122933015555
+    },
+    {
+      "text": "ticket",
+      "type": "word",
+      "start": 105.6526893111111,
+      "end": 105.95482117222221,
+      "logprob": -0.003481051836655784
+    },
+    {
+      "text": "system",
+      "type": "word",
+      "start": 105.95482117222221,
+      "end": 106.28285005,
+      "logprob": -0.002508142762009608
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 106.28285005,
+      "end": 106.38643811666665,
+      "logprob": -0.08499922091595719
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 106.38643811666665,
+      "end": 106.43823214999999,
+      "logprob": -0.08721939862462992
+    },
+    {
+      "text": "request",
+      "type": "word",
+      "start": 106.43823214999999,
+      "end": 106.86121675555556,
+      "logprob": -0.002901204426612677
+    },
+    {
+      "text": "form",
+      "type": "word",
+      "start": 106.86121675555556,
+      "end": 107.04249587222222,
+      "logprob": -0.020622183040261904
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 107.04249587222222,
+      "end": 107.19787797222222,
+      "logprob": -0.0023958678005112444
+    },
+    {
+      "text": "access.",
+      "type": "word",
+      "start": 107.19787797222222,
+      "end": 107.75898,
+      "logprob": -0.052235316898831576
+    },
+    {
+      "text": "Use",
+      "type": "word",
+      "start": 108.240113,
+      "end": 108.43792382035929,
+      "logprob": -0.15656843357309252
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 108.43792382035929,
+      "end": 108.54153901197604,
+      "logprob": -0.0014420392389822535
+    },
+    {
+      "text": "because",
+      "type": "word",
+      "start": 108.54153901197604,
+      "end": 108.97483890419161,
+      "logprob": -0.09168665271524995
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 108.97483890419161,
+      "end": 109.03135628143713,
+      "logprob": -0.02640557887977151
+    },
+    {
+      "text": "ticket",
+      "type": "word",
+      "start": 109.03135628143713,
+      "end": 109.39871923353293,
+      "logprob": -0.002243514798311205
+    },
+    {
+      "text": "leaves",
+      "type": "word",
+      "start": 109.39871923353293,
+      "end": 109.76608218562875,
+      "logprob": -0.004615635676587984
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 109.76608218562875,
+      "end": 109.82259956287425,
+      "logprob": -0.004906014834428841
+    },
+    {
+      "text": "record,",
+      "type": "word",
+      "start": 109.82259956287425,
+      "end": 110.31241683233533,
+      "logprob": -0.3051158277420726
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 110.31241683233533,
+      "end": 110.4913885269461,
+      "logprob": -0.0030977932106520858
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 110.4913885269461,
+      "end": 110.54790590419161,
+      "logprob": -0.007442627770505063
+    },
+    {
+      "text": "phone",
+      "type": "word",
+      "start": 110.54790590419161,
+      "end": 110.84933191616766,
+      "logprob": -0.0019188397961354057
+    },
+    {
+      "text": "call",
+      "type": "word",
+      "start": 110.84933191616766,
+      "end": 111.09424055089819,
+      "logprob": -0.011858029353384777
+    },
+    {
+      "text": "does",
+      "type": "word",
+      "start": 111.09424055089819,
+      "end": 111.33914918562874,
+      "logprob": -0.008494980389590593
+    },
+    {
+      "text": "not.",
+      "type": "word",
+      "start": 111.33914918562874,
+      "end": 111.78186864071856,
+      "logprob": -0.006778421680056837
+    },
+    {
+      "text": "If",
+      "type": "word",
+      "start": 111.81012732934131,
+      "end": 111.89490339520957,
+      "logprob": -0.005348276568106699
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 111.89490339520957,
+      "end": 112.07387508982036,
+      "logprob": -0.002132271676353615
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 112.07387508982036,
+      "end": 112.25284678443114,
+      "logprob": -0.14018663254326322
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 112.25284678443114,
+      "end": 112.43181847904191,
+      "logprob": -0.0010415422168311014
+    },
+    {
+      "text": "sure",
+      "type": "word",
+      "start": 112.43181847904191,
+      "end": 112.71440536526946,
+      "logprob": -0.0008313454719047211
+    },
+    {
+      "text": "where",
+      "type": "word",
+      "start": 112.71440536526946,
+      "end": 112.959314,
+      "logprob": -0.0054478124194441814
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 112.959314,
+      "end": 113.19480307185628,
+      "logprob": -0.0026856030056158922
+    },
+    {
+      "text": "raise",
+      "type": "word",
+      "start": 113.19480307185628,
+      "end": 113.36435520359281,
+      "logprob": -0.005473954790800036
+    },
+    {
+      "text": "it,",
+      "type": "word",
+      "start": 113.36435520359281,
+      "end": 113.59042471257484,
+      "logprob": -0.024049894178107087
+    },
+    {
+      "text": "ask",
+      "type": "word",
+      "start": 113.59042471257484,
+      "end": 113.76939640718562,
+      "logprob": -0.010233180851457583
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 113.76939640718562,
+      "end": 114.00488547904192,
+      "logprob": -0.00651517775334321
+    },
+    {
+      "text": "buddy.",
+      "type": "word",
+      "start": 114.00488547904192,
+      "end": 114.532381,
+      "logprob": -0.1239935938099779
+    },
+    {
+      "text": "That",
+      "type": "word",
+      "start": 114.926122,
+      "end": 115.13815185106384,
+      "logprob": -0.009864494537210106
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 115.13815185106384,
+      "end": 115.24416677659575,
+      "logprob": -0.06028411729467991
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 115.24416677659575,
+      "end": 115.40318916489362,
+      "logprob": -0.0036586848323011626
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 115.40318916489362,
+      "end": 115.50163159574468,
+      "logprob": -0.003696824844289762
+    },
+    {
+      "text": "silly",
+      "type": "word",
+      "start": 115.50163159574468,
+      "end": 115.7288064361702,
+      "logprob": -0.0005451485664816249
+    },
+    {
+      "text": "question.",
+      "type": "word",
+      "start": 115.7288064361702,
+      "end": 116.349751,
+      "logprob": -0.21367291470385108
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 116.784195,
+      "end": 116.92290167045454,
+      "logprob": -0.006076424128599991
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 116.92290167045454,
+      "end": 117.00876770454545,
+      "logprob": -0.0419351138077276
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 117.00876770454545,
+      "end": 117.18049977272727,
+      "logprob": -0.0031128398627973323
+    },
+    {
+      "text": "fastest",
+      "type": "word",
+      "start": 117.18049977272727,
+      "end": 117.583409625,
+      "logprob": -0.0065896642245207035
+    },
+    {
+      "text": "way.",
+      "type": "word",
+      "start": 117.583409625,
+      "end": 117.946689,
+      "logprob": -0.028104250614852413
+    },
+    {
+      "text": "When",
+      "type": "word",
+      "start": 118.558186,
+      "end": 118.77065802051837,
+      "logprob": -0.0029142422820259833
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 118.77065802051837,
+      "end": 118.92518312634989,
+      "logprob": -0.0015642227587807226
+    },
+    {
+      "text": "write",
+      "type": "word",
+      "start": 118.92518312634989,
+      "end": 119.1859442424406,
+      "logprob": -0.0019188397961354057
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 119.1859442424406,
+      "end": 119.34046934827214,
+      "logprob": -0.023037333321310582
+    },
+    {
+      "text": "request,",
+      "type": "word",
+      "start": 119.34046934827214,
+      "end": 119.81370248488122,
+      "logprob": -0.021729893280750576
+    },
+    {
+      "text": "keep",
+      "type": "word",
+      "start": 119.81370248488122,
+      "end": 120.02617450539957,
+      "logprob": -0.009271851072637895
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 120.02617450539957,
+      "end": 120.13241051565875,
+      "logprob": -0.002109222847408481
+    },
+    {
+      "text": "short,",
+      "type": "word",
+      "start": 120.13241051565875,
+      "end": 120.52838109935205,
+      "logprob": -0.19428462985442235
+    },
+    {
+      "text": "say",
+      "type": "word",
+      "start": 120.52838109935205,
+      "end": 120.70222184341253,
+      "logprob": -0.032071847295782184
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 120.70222184341253,
+      "end": 120.876062587473,
+      "logprob": -0.004358484408952151
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 120.876062587473,
+      "end": 121.04990333153349,
+      "logprob": -0.009533297823531458
+    },
+    {
+      "text": "are,",
+      "type": "word",
+      "start": 121.04990333153349,
+      "end": 121.3396379049676,
+      "logprob": -0.007347426350169123
+    },
+    {
+      "text": "which",
+      "type": "word",
+      "start": 121.3396379049676,
+      "end": 121.58108338282938,
+      "logprob": -0.02500503638960454
+    },
+    {
+      "text": "tool",
+      "type": "word",
+      "start": 121.58108338282938,
+      "end": 121.77423976511879,
+      "logprob": -0.012515999367617181
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 121.77423976511879,
+      "end": 121.91910705183585,
+      "logprob": -0.0076350731319819645
+    },
+    {
+      "text": "need,",
+      "type": "word",
+      "start": 121.91910705183585,
+      "end": 122.30541981641468,
+      "logprob": -0.005118075030168227
+    },
+    {
+      "text": "why",
+      "type": "word",
+      "start": 122.30541981641468,
+      "end": 122.39234018844493,
+      "logprob": -0.04093762620534076
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 122.39234018844493,
+      "end": 122.55652311339094,
+      "logprob": -0.002842034757569451
+    },
+    {
+      "text": "need",
+      "type": "word",
+      "start": 122.55652311339094,
+      "end": 122.7689951339093,
+      "logprob": -0.0023347233467201803
+    },
+    {
+      "text": "it,",
+      "type": "word",
+      "start": 122.7689951339093,
+      "end": 123.0007827926566,
+      "logprob": -0.11776209837556989
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 123.0007827926566,
+      "end": 123.13599226025919,
+      "logprob": -0.04731595135532477
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 123.13599226025919,
+      "end": 123.29051736609071,
+      "logprob": -0.002026051056025589
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 123.29051736609071,
+      "end": 123.48367374838013,
+      "logprob": -0.008472792950100914
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 123.48367374838013,
+      "end": 123.81203959827214,
+      "logprob": -0.0018597282230240582
+    },
+    {
+      "text": "is.",
+      "type": "word",
+      "start": 123.81203959827214,
+      "end": 124.08245853347732,
+      "logprob": -0.07273253388738135
+    },
+    {
+      "text": "For",
+      "type": "word",
+      "start": 124.08245853347732,
+      "end": 124.2852727348812,
+      "logprob": -0.011911663008212413
+    },
+    {
+      "text": "example,",
+      "type": "word",
+      "start": 124.2852727348812,
+      "end": 124.89371533909286,
+      "logprob": -0.05319721095014366
+    },
+    {
+      "text": "\"Hello,",
+      "type": "word",
+      "start": 124.89371533909286,
+      "end": 125.36694847570195,
+      "logprob": -0.32474170908063893
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 125.36694847570195,
+      "end": 125.53113140064795,
+      "logprob": -0.005012541823544286
+    },
+    {
+      "text": "am",
+      "type": "word",
+      "start": 125.53113140064795,
+      "end": 125.56976267710584,
+      "logprob": -0.22819126963583677
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 125.54078921976242,
+      "end": 125.59873613444924,
+      "logprob": -0.023067009599170785
+    },
+    {
+      "text": "new",
+      "type": "word",
+      "start": 125.59873613444924,
+      "end": 125.84018161231101,
+      "logprob": -0.0030285815266891556
+    },
+    {
+      "text": "joiner",
+      "type": "word",
+      "start": 125.84018161231101,
+      "end": 126.12025836663068,
+      "logprob": -0.1311730328851443
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 126.12025836663068,
+      "end": 126.23615219600431,
+      "logprob": -0.022022729901219066
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 126.23615219600431,
+      "end": 126.41965075917928,
+      "logprob": -0.007949513823197857
+    },
+    {
+      "text": "payments",
+      "type": "word",
+      "start": 126.41965075917928,
+      "end": 126.90254171490281,
+      "logprob": -0.20851605665259557
+    },
+    {
+      "text": "team",
+      "type": "word",
+      "start": 126.90254171490281,
+      "end": 127.14398719276458,
+      "logprob": -0.004346432065624924
+    },
+    {
+      "text": "under",
+      "type": "word",
+      "start": 127.14398719276458,
+      "end": 127.44337958531317,
+      "logprob": -0.03323728958797967
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 127.44337958531317,
+      "end": 127.829692349892,
+      "logprob": -0.0063682342287088465
+    },
+    {
+      "text": "project",
+      "type": "word",
+      "start": 127.829692349892,
+      "end": 128.03250655129588,
+      "logprob": -0.040697002332104174
+    },
+    {
+      "text": "lead",
+      "type": "word",
+      "start": 128.03250655129588,
+      "end": 128.27395202915767,
+      "logprob": -0.008158187701463582
+    },
+    {
+      "text": "named",
+      "type": "word",
+      "start": 128.27395202915767,
+      "end": 128.57334442170625,
+      "logprob": -0.03956237151185186
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 128.57334442170625,
+      "end": 128.68923825107993,
+      "logprob": -0.037370665547194246
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 128.68923825107993,
+      "end": 128.9306837289417,
+      "logprob": -0.00831951136244891
+    },
+    {
+      "text": "ticket.",
+      "type": "word",
+      "start": 128.9306837289417,
+      "end": 129.56809979049675,
+      "logprob": -0.09297585645828473
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 129.56809979049675,
+      "end": 129.6260467051836,
+      "logprob": -0.015922086343927618
+    },
+    {
+      "text": "need",
+      "type": "word",
+      "start": 129.6260467051836,
+      "end": 129.88680782127432,
+      "logprob": -0.0011286366708215076
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 129.88680782127432,
+      "end": 130.311751862311,
+      "logprob": -0.006700397611857378
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 130.311751862311,
+      "end": 130.39867223434126,
+      "logprob": -0.001372942053763805
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 130.39867223434126,
+      "end": 130.59182861663066,
+      "logprob": -0.0038835311548027704
+    },
+    {
+      "text": "code",
+      "type": "word",
+      "start": 130.59182861663066,
+      "end": 130.85258973272138,
+      "logprob": -0.08752823781190197
+    },
+    {
+      "text": "repository",
+      "type": "word",
+      "start": 130.85258973272138,
+      "end": 131.49966361339094,
+      "logprob": -0.002828997843547172
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 131.49966361339094,
+      "end": 131.62521526187905,
+      "logprob": -0.0038524110155024965
+    },
+    {
+      "text": "start",
+      "type": "word",
+      "start": 131.62521526187905,
+      "end": 131.95358111177106,
+      "logprob": -0.0014991231237663958
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 131.95358111177106,
+      "end": 132.07913276025917,
+      "logprob": -0.0022846077299819058
+    },
+    {
+      "text": "onboarding",
+      "type": "word",
+      "start": 132.07913276025917,
+      "end": 132.74552227915765,
+      "logprob": -0.01128190200066207
+    },
+    {
+      "text": "tasks.",
+      "type": "word",
+      "start": 132.74552227915765,
+      "end": 133.31533360691145,
+      "logprob": -0.04906315142706306
+    },
+    {
+      "text": "Please",
+      "type": "word",
+      "start": 133.31533360691145,
+      "end": 133.69198855237582,
+      "logprob": -0.006782952296832323
+    },
+    {
+      "text": "let",
+      "type": "word",
+      "start": 133.69198855237582,
+      "end": 133.87548711555075,
+      "logprob": -0.013949848270801589
+    },
+    {
+      "text": "me",
+      "type": "word",
+      "start": 133.87548711555075,
+      "end": 134.05898567872572,
+      "logprob": -0.0008083266079446951
+    },
+    {
+      "text": "know",
+      "type": "word",
+      "start": 134.05898567872572,
+      "end": 134.2617998801296,
+      "logprob": -0.000946447740397218
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 134.2617998801296,
+      "end": 134.37769370950323,
+      "logprob": -0.013324376548950027
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 134.37769370950323,
+      "end": 134.5611922726782,
+      "logprob": -0.0019949886672151673
+    },
+    {
+      "text": "need",
+      "type": "word",
+      "start": 134.5611922726782,
+      "end": 134.81229556965442,
+      "logprob": -0.0015071351578416275
+    },
+    {
+      "text": "approval",
+      "type": "word",
+      "start": 134.81229556965442,
+      "end": 135.3145021636069,
+      "logprob": -0.014614270129058726
+    },
+    {
+      "text": "from",
+      "type": "word",
+      "start": 135.3145021636069,
+      "end": 135.59457891792658,
+      "logprob": -0.0025141578478449626
+    },
+    {
+      "text": "my",
+      "type": "word",
+      "start": 135.59457891792658,
+      "end": 135.69115710907127,
+      "logprob": -0.009609019106649571
+    },
+    {
+      "text": "manager.\"",
+      "type": "word",
+      "start": 135.69115710907127,
+      "end": 136.444467,
+      "logprob": -0.19494307409116085
+    },
+    {
+      "text": "Then",
+      "type": "word",
+      "start": 137.091156,
+      "end": 137.29212037378957,
+      "logprob": -0.021488227121701044
+    },
+    {
+      "text": "copy",
+      "type": "word",
+      "start": 137.29212037378957,
+      "end": 137.52179394383472,
+      "logprob": -0.4218384222261097
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 137.52179394383472,
+      "end": 137.79931617430603,
+      "logprob": -0.012539289315828586
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 137.79931617430603,
+      "end": 138.17253572562944,
+      "logprob": -0.004617644931214854
+    },
+    {
+      "text": "on",
+      "type": "word",
+      "start": 138.17253572562944,
+      "end": 138.27780277856684,
+      "logprob": -0.015582783374615833
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 138.27780277856684,
+      "end": 138.4979066165268,
+      "logprob": -0.019191993770784885
+    },
+    {
+      "text": "message,",
+      "type": "word",
+      "start": 138.4979066165268,
+      "end": 138.9763932207876,
+      "logprob": -0.22916099486733466
+    },
+    {
+      "text": "so",
+      "type": "word",
+      "start": 138.9763932207876,
+      "end": 139.08166027372496,
+      "logprob": -0.008494980389590593
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 139.08166027372496,
+      "end": 139.3209035758554,
+      "logprob": -0.175689994291979
+    },
+    {
+      "text": "approval",
+      "type": "word",
+      "start": 139.3209035758554,
+      "end": 139.73240205551969,
+      "logprob": -0.006250493699515287
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 139.73240205551969,
+      "end": 139.84723884054227,
+      "logprob": -0.007359011223849998
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 139.84723884054227,
+      "end": 140.00992428599096,
+      "logprob": -0.004665868253429268
+    },
+    {
+      "text": "delayed.",
+      "type": "word",
+      "start": 140.00992428599096,
+      "end": 140.77550285280827,
+      "logprob": -0.33661254646417854
+    },
+    {
+      "text": "Never",
+      "type": "word",
+      "start": 140.77550285280827,
+      "end": 140.89033963783086,
+      "logprob": -0.013354779417361634
+    },
+    {
+      "text": "share",
+      "type": "word",
+      "start": 140.89033963783086,
+      "end": 141.17743160038737,
+      "logprob": -0.0067295930020080785
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 141.17743160038737,
+      "end": 141.39753543834732,
+      "logprob": -0.006721539016140758
+    },
+    {
+      "text": "password",
+      "type": "word",
+      "start": 141.39753543834732,
+      "end": 141.9621496313751,
+      "logprob": -0.005832978792444079
+    },
+    {
+      "text": "with",
+      "type": "word",
+      "start": 141.9621496313751,
+      "end": 142.17268373724986,
+      "logprob": -0.016206620685077184
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 142.17268373724986,
+      "end": 142.3257994506133,
+      "logprob": -0.6423571127696622
+    },
+    {
+      "text": "teammate",
+      "type": "word",
+      "start": 142.3257994506133,
+      "end": 142.76600712653325,
+      "logprob": -0.217052141677893
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 142.76600712653325,
+      "end": 142.89998337572626,
+      "logprob": -0.041229369152700895
+    },
+    {
+      "text": "get",
+      "type": "word",
+      "start": 142.89998337572626,
+      "end": 143.10094774951583,
+      "logprob": -0.0032633188376573444
+    },
+    {
+      "text": "around",
+      "type": "word",
+      "start": 143.10094774951583,
+      "end": 143.5028764970949,
+      "logprob": -0.006229362251341201
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 143.5028764970949,
+      "end": 143.56986462169144,
+      "logprob": -0.045183575735324666
+    },
+    {
+      "text": "missing",
+      "type": "word",
+      "start": 143.56986462169144,
+      "end": 144.038781493867,
+      "logprob": -0.002322695369645348
+    },
+    {
+      "text": "access.",
+      "type": "word",
+      "start": 144.038781493867,
+      "end": 144.4502799735313,
+      "logprob": -0.026918062067110234
+    },
+    {
+      "text": "That",
+      "type": "word",
+      "start": 144.4502799735313,
+      "end": 144.67038381149126,
+      "logprob": -0.006208231249695669
+    },
+    {
+      "text": "breaks",
+      "type": "word",
+      "start": 144.67038381149126,
+      "end": 145.00532443447386,
+      "logprob": -0.00699641795283143
+    },
+    {
+      "text": "company",
+      "type": "word",
+      "start": 145.00532443447386,
+      "end": 145.39768344996773,
+      "logprob": -0.0824168570705232
+    },
+    {
+      "text": "rules,",
+      "type": "word",
+      "start": 145.39768344996773,
+      "end": 145.88573978631374,
+      "logprob": -0.3106027558363493
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 145.88573978631374,
+      "end": 145.94315817882506,
+      "logprob": -0.009085145234207675
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 145.94315817882506,
+      "end": 146.19197121304066,
+      "logprob": -0.013263573584989417
+    },
+    {
+      "text": "action",
+      "type": "word",
+      "start": 146.19197121304066,
+      "end": 146.4407842472563,
+      "logprob": -0.03433578387187115
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 146.4407842472563,
+      "end": 146.70873674564234,
+      "logprob": -0.0030827467849051733
+    },
+    {
+      "text": "be",
+      "type": "word",
+      "start": 146.70873674564234,
+      "end": 146.76615513815364,
+      "logprob": -0.003709873077082505
+    },
+    {
+      "text": "traced",
+      "type": "word",
+      "start": 146.76615513815364,
+      "end": 147.1010957611362,
+      "logprob": -0.0034539580515168746
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 147.1010957611362,
+      "end": 147.2063628140736,
+      "logprob": -0.0053060522301931375
+    },
+    {
+      "text": "you.",
+      "type": "word",
+      "start": 147.2063628140736,
+      "end": 147.6274310258231,
+      "logprob": -0.0032417487943334307
+    },
+    {
+      "text": "Step",
+      "type": "word",
+      "start": 147.6274310258231,
+      "end": 147.9145229883796,
+      "logprob": -0.015194859382542447
+    },
+    {
+      "text": "3,",
+      "type": "word",
+      "start": 147.9145229883796,
+      "end": 148.2686030755326,
+      "logprob": -0.035822015275619706
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 148.2686030755326,
+      "end": 148.5748345022595,
+      "logprob": -0.139367820051566
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 148.5748345022595,
+      "end": 148.68967128728212,
+      "logprob": -0.06592615011616682
+    },
+    {
+      "text": "most",
+      "type": "word",
+      "start": 148.68967128728212,
+      "end": 149.06289083860554,
+      "logprob": -0.15068220195715448
+    },
+    {
+      "text": "precious",
+      "type": "word",
+      "start": 149.06289083860554,
+      "end": 149.55094717495157,
+      "logprob": -0.3065224428656485
+    },
+    {
+      "text": "skip.",
+      "type": "word",
+      "start": 149.55094717495157,
+      "end": 149.92416672627502,
+      "logprob": -0.18894987564423085
+    },
+    {
+      "text": "Use",
+      "type": "word",
+      "start": 149.92416672627502,
+      "end": 150.17297976049062,
+      "logprob": -0.006975270736484108
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 150.17297976049062,
+      "end": 150.42179279470625,
+      "logprob": -0.02750172946725733
+    },
+    {
+      "text": "waiting",
+      "type": "word",
+      "start": 150.42179279470625,
+      "end": 150.99597671981923,
+      "logprob": -0.06258416546866512
+    },
+    {
+      "text": "time",
+      "type": "word",
+      "start": 150.99597671981923,
+      "end": 151.35962653905744,
+      "logprob": -0.0035763876571554038
+    },
+    {
+      "text": "well.",
+      "type": "word",
+      "start": 151.35962653905744,
+      "end": 151.914671,
+      "logprob": -0.36319184718461744
+    },
+    {
+      "text": "While",
+      "type": "word",
+      "start": 152.59771,
+      "end": 152.89830432049177,
+      "logprob": -0.005348276568106699
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 152.89830432049177,
+      "end": 153.25707818688522,
+      "logprob": -0.011413891335508634
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 153.25707818688522,
+      "end": 153.37343727868853,
+      "logprob": -0.0017695647565984232
+    },
+    {
+      "text": "pending,",
+      "type": "word",
+      "start": 153.37343727868853,
+      "end": 154.052198647541,
+      "logprob": -0.016584261794808382
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 154.052198647541,
+      "end": 154.0909850114754,
+      "logprob": -0.0030095240780095445
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 154.0812884204918,
+      "end": 154.36248955901638,
+      "logprob": -0.048099452765484316
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 154.36248955901638,
+      "end": 154.43036569590163,
+      "logprob": -0.006203200124640472
+    },
+    {
+      "text": "useless.",
+      "type": "word",
+      "start": 154.43036569590163,
+      "end": 155.08003729180325,
+      "logprob": -0.022176592924072175
+    },
+    {
+      "text": "Ask",
+      "type": "word",
+      "start": 155.08003729180325,
+      "end": 155.28366570245902,
+      "logprob": -0.003517178025437148
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 155.28366570245902,
+      "end": 155.48729411311476,
+      "logprob": -0.005990909716602822
+    },
+    {
+      "text": "lead",
+      "type": "word",
+      "start": 155.48729411311476,
+      "end": 155.7200122967213,
+      "logprob": -0.008199524409625713
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 155.7200122967213,
+      "end": 155.8945509344262,
+      "logprob": -0.002635469801682575
+    },
+    {
+      "text": "something",
+      "type": "word",
+      "start": 155.8945509344262,
+      "end": 156.53452593934423,
+      "logprob": -0.0017665594477203124
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 156.53452593934423,
+      "end": 156.6024020762295,
+      "logprob": -0.010414038348872742
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 156.6024020762295,
+      "end": 156.83512025983606,
+      "logprob": -0.0044860472802941516
+    },
+    {
+      "text": "do",
+      "type": "word",
+      "start": 156.83512025983606,
+      "end": 156.89329980573768,
+      "logprob": -0.010383724754739046
+    },
+    {
+      "text": "without",
+      "type": "word",
+      "start": 156.89329980573768,
+      "end": 157.3684327639344,
+      "logprob": -0.07141115031042197
+    },
+    {
+      "text": "logins.",
+      "type": "word",
+      "start": 157.3684327639344,
+      "end": 157.87265549508197,
+      "logprob": -0.02815053431646664
+    },
+    {
+      "text": "Read",
+      "type": "word",
+      "start": 157.87265549508197,
+      "end": 158.0859804967213,
+      "logprob": -0.007505092885773518
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 158.0859804967213,
+      "end": 158.24112595245902,
+      "logprob": -0.0033917454711096195
+    },
+    {
+      "text": "project",
+      "type": "word",
+      "start": 158.24112595245902,
+      "end": 158.60959640983606,
+      "logprob": -0.007745922347937983
+    },
+    {
+      "text": "documents",
+      "type": "word",
+      "start": 158.60959640983606,
+      "end": 159.08472936803278,
+      "logprob": -0.009113401176535058
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 159.08472936803278,
+      "end": 159.32714414262296,
+      "logprob": -0.005874219493803331
+    },
+    {
+      "text": "already",
+      "type": "word",
+      "start": 159.32714414262296,
+      "end": 159.63743505409835,
+      "logprob": -0.005699209686772644
+    },
+    {
+      "text": "have.",
+      "type": "word",
+      "start": 159.63743505409835,
+      "end": 160.0059055114754,
+      "logprob": -0.0733215122636213
+    },
+    {
+      "text": "Watch",
+      "type": "word",
+      "start": 160.0059055114754,
+      "end": 160.27741005901638,
+      "logprob": -0.017866662485958088
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 160.27741005901638,
+      "end": 160.43255551475409,
+      "logprob": -0.003108827400088148
+    },
+    {
+      "text": "recorded",
+      "type": "word",
+      "start": 160.43255551475409,
+      "end": 160.96586801885246,
+      "logprob": -0.007894076394149841
+    },
+    {
+      "text": "walkthroughs,",
+      "type": "word",
+      "start": 160.96586801885246,
+      "end": 161.61553961475408,
+      "logprob": -0.18523950988128904
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 161.61553961475408,
+      "end": 161.7706850704918,
+      "logprob": -0.008684602225718275
+    },
+    {
+      "text": "there",
+      "type": "word",
+      "start": 161.7706850704918,
+      "end": 161.99370666311475,
+      "logprob": -0.005027617314063332
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 161.99370666311475,
+      "end": 162.14885211885246,
+      "logprob": -0.018745606139927977
+    },
+    {
+      "text": "any.",
+      "type": "word",
+      "start": 162.14885211885246,
+      "end": 162.5270191672131,
+      "logprob": -0.008132983230188991
+    },
+    {
+      "text": "Read",
+      "type": "word",
+      "start": 162.5270191672131,
+      "end": 162.79852371475408,
+      "logprob": -0.2390760522199301
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 162.79852371475408,
+      "end": 163.00215212540982,
+      "logprob": -0.006608790024470443
+    },
+    {
+      "text": "product's",
+      "type": "word",
+      "start": 163.00215212540982,
+      "end": 163.59364417540982,
+      "logprob": -0.3248821617744307
+    },
+    {
+      "text": "user",
+      "type": "word",
+      "start": 163.59364417540982,
+      "end": 163.98150781475408,
+      "logprob": -0.022613774871586383
+    },
+    {
+      "text": "guide.",
+      "type": "word",
+      "start": 163.98150781475408,
+      "end": 164.427551,
+      "logprob": -0.01775519471746061
+    },
+    {
+      "text": "Write",
+      "type": "word",
+      "start": 164.811111,
+      "end": 165.0841435082353,
+      "logprob": -0.0027086651234312425
+    },
+    {
+      "text": "down",
+      "type": "word",
+      "start": 165.0841435082353,
+      "end": 165.32304695294118,
+      "logprob": -0.003463992701162138
+    },
+    {
+      "text": "every",
+      "type": "word",
+      "start": 165.32304695294118,
+      "end": 165.62167625882353,
+      "logprob": -0.008533305308255669
+    },
+    {
+      "text": "term",
+      "type": "word",
+      "start": 165.62167625882353,
+      "end": 165.8605797035294,
+      "logprob": -0.01359702195603173
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 165.8605797035294,
+      "end": 166.0653540847059,
+      "logprob": -0.005669038677489778
+    },
+    {
+      "text": "do",
+      "type": "word",
+      "start": 166.0653540847059,
+      "end": 166.15920900941177,
+      "logprob": -0.06527692702544273
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 166.15920900941177,
+      "end": 166.33838659294116,
+      "logprob": -0.0009424439608292966
+    },
+    {
+      "text": "understand,",
+      "type": "word",
+      "start": 166.33838659294116,
+      "end": 167.05509692705883,
+      "logprob": -0.20140591011066186
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 167.05509692705883,
+      "end": 167.23427451058822,
+      "logprob": -0.014473233775436545
+    },
+    {
+      "text": "ask",
+      "type": "word",
+      "start": 167.23427451058822,
+      "end": 167.41345209411764,
+      "logprob": -0.004284163939051861
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 167.41345209411764,
+      "end": 167.7120814,
+      "logprob": -0.01376733635885789
+    },
+    {
+      "text": "them",
+      "type": "word",
+      "start": 167.7120814,
+      "end": 168.09603336470587,
+      "logprob": -0.004047178790685569
+    },
+    {
+      "text": "later.",
+      "type": "word",
+      "start": 168.09603336470587,
+      "end": 168.437324,
+      "logprob": -0.02048897277736251
+    },
+    {
+      "text": "And",
+      "type": "word",
+      "start": 169.098367,
+      "end": 169.29944119347826,
+      "logprob": -0.04617693163779568
+    },
+    {
+      "text": "once",
+      "type": "word",
+      "start": 169.29944119347826,
+      "end": 169.5005153869565,
+      "logprob": -0.020011909194108442
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 169.5005153869565,
+      "end": 169.55796515652173,
+      "logprob": -0.004901995170231579
+    },
+    {
+      "text": "day,",
+      "type": "word",
+      "start": 169.55796515652173,
+      "end": 169.8452140043478,
+      "logprob": -0.06984752231123159
+    },
+    {
+      "text": "send",
+      "type": "word",
+      "start": 169.8452140043478,
+      "end": 170.0750130826087,
+      "logprob": -0.0015391839360848847
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 170.0750130826087,
+      "end": 170.30481216086955,
+      "logprob": -0.010555513939516587
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 170.30481216086955,
+      "end": 170.71653550942028,
+      "logprob": -0.0065977171483360695
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 170.71653550942028,
+      "end": 170.88888481811594,
+      "logprob": -0.038116283260561455
+    },
+    {
+      "text": "line.",
+      "type": "word",
+      "start": 170.88888481811594,
+      "end": 171.20485855072462,
+      "logprob": -0.061230399012396075
+    },
+    {
+      "text": "\"Yesterday",
+      "type": "word",
+      "start": 171.20485855072462,
+      "end": 171.7123315152174,
+      "logprob": -0.14583245571355458
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 171.7123315152174,
+      "end": 171.7602063231884,
+      "logprob": -0.3294142032426508
+    },
+    {
+      "text": "read",
+      "type": "word",
+      "start": 171.7602063231884,
+      "end": 171.96128051666668,
+      "logprob": -0.04737886052708343
+    },
+    {
+      "text": "these",
+      "type": "word",
+      "start": 171.96128051666668,
+      "end": 172.21980447971012,
+      "logprob": -0.021617994077800684
+    },
+    {
+      "text": "documents,",
+      "type": "word",
+      "start": 172.21980447971012,
+      "end": 172.7751522521739,
+      "logprob": -0.18462019664345827
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 172.7751522521739,
+      "end": 172.94750156086957,
+      "logprob": -0.012710436442518975
+    },
+    {
+      "text": "today",
+      "type": "word",
+      "start": 172.94750156086957,
+      "end": 173.18687560072465,
+      "logprob": -0.005420665295604876
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 173.18687560072465,
+      "end": 173.22517544710144,
+      "logprob": -0.03137199508260466
+    },
+    {
+      "text": "am",
+      "type": "word",
+      "start": 173.22517544710144,
+      "end": 173.33050002463767,
+      "logprob": -0.5663612374116737
+    },
+    {
+      "text": "still",
+      "type": "word",
+      "start": 173.33050002463767,
+      "end": 173.58902398768114,
+      "logprob": -0.0036807657145737876
+    },
+    {
+      "text": "waiting",
+      "type": "word",
+      "start": 173.58902398768114,
+      "end": 173.94329756666667,
+      "logprob": -0.002865100483356095
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 173.94329756666667,
+      "end": 174.0964969521739,
+      "logprob": -0.003776120577769219
+    },
+    {
+      "text": "these",
+      "type": "word",
+      "start": 174.0964969521739,
+      "end": 174.35502091521738,
+      "logprob": -0.03137921819367084
+    },
+    {
+      "text": "two",
+      "type": "word",
+      "start": 174.35502091521738,
+      "end": 174.50822030072464,
+      "logprob": -0.06691360608683422
+    },
+    {
+      "text": "accesses.\"",
+      "type": "word",
+      "start": 174.50822030072464,
+      "end": 175.188042573913,
+      "logprob": -0.2001051517084676
+    },
+    {
+      "text": "This",
+      "type": "word",
+      "start": 175.188042573913,
+      "end": 175.3891167673913,
+      "logprob": -0.04835550864583189
+    },
+    {
+      "text": "does",
+      "type": "word",
+      "start": 175.3891167673913,
+      "end": 175.59019096086956,
+      "logprob": -0.003341576854378304
+    },
+    {
+      "text": "something",
+      "type": "word",
+      "start": 175.59019096086956,
+      "end": 176.1359637717391,
+      "logprob": -0.003525206244627654
+    },
+    {
+      "text": "powerful.",
+      "type": "word",
+      "start": 176.1359637717391,
+      "end": 176.60513688985506,
+      "logprob": -0.07711487296763785
+    },
+    {
+      "text": "It",
+      "type": "word",
+      "start": 176.60513688985506,
+      "end": 176.7104614673913,
+      "logprob": -0.03334067451392924
+    },
+    {
+      "text": "shows",
+      "type": "word",
+      "start": 176.7104614673913,
+      "end": 176.9881353536232,
+      "logprob": -0.003794188839663107
+    },
+    {
+      "text": "that",
+      "type": "word",
+      "start": 176.9881353536232,
+      "end": 177.20835947028985,
+      "logprob": -0.01431294322310545
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 177.20835947028985,
+      "end": 177.3711338173913,
+      "logprob": -0.006649056062187081
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 177.3711338173913,
+      "end": 177.54348312608693,
+      "logprob": -0.03698353749794247
+    },
+    {
+      "text": "active,",
+      "type": "word",
+      "start": 177.54348312608693,
+      "end": 178.0413811289855,
+      "logprob": -0.2985455334147144
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 178.0413811289855,
+      "end": 178.13713074492753,
+      "logprob": -0.029534892527383887
+    },
+    {
+      "text": "reminds",
+      "type": "word",
+      "start": 178.13713074492753,
+      "end": 178.55842905507245,
+      "logprob": -0.009353608927115087
+    },
+    {
+      "text": "them",
+      "type": "word",
+      "start": 178.55842905507245,
+      "end": 178.86482782608692,
+      "logprob": -0.005252771681451229
+    },
+    {
+      "text": "of",
+      "type": "word",
+      "start": 178.86482782608692,
+      "end": 178.91270263405795,
+      "logprob": -0.003074722117076216
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 178.91270263405795,
+      "end": 179.09462690434782,
+      "logprob": -0.02827293931773807
+    },
+    {
+      "text": "pending",
+      "type": "word",
+      "start": 179.09462690434782,
+      "end": 179.51592521449274,
+      "logprob": -0.006116668735325105
+    },
+    {
+      "text": "request,",
+      "type": "word",
+      "start": 179.51592521449274,
+      "end": 180.3202219884058,
+      "logprob": -0.09957837560653807
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 180.3202219884058,
+      "end": 180.35852183478258,
+      "logprob": -0.03732083905755362
+    },
+    {
+      "text": "nobody",
+      "type": "word",
+      "start": 180.32979694999997,
+      "end": 180.78939510652174,
+      "logprob": -0.010988149200377393
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 180.78939510652174,
+      "end": 181.0096192231884,
+      "logprob": -0.0017355051181682667
+    },
+    {
+      "text": "say",
+      "type": "word",
+      "start": 181.0096192231884,
+      "end": 181.2968680710145,
+      "logprob": -0.0027427579240378768
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 181.2968680710145,
+      "end": 181.47879234130434,
+      "logprob": -0.15057175847997933
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 181.47879234130434,
+      "end": 181.70859141956518,
+      "logprob": -0.5800881744702564
+    },
+    {
+      "text": "idle.",
+      "type": "word",
+      "start": 181.70859141956518,
+      "end": 182.311814,
+      "logprob": -0.09899029312220523
+    },
+    {
+      "text": "Freshers",
+      "type": "word",
+      "start": 182.897687,
+      "end": 183.31710495757068,
+      "logprob": -0.12062024422885263
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 183.31710495757068,
+      "end": 183.47316745341095,
+      "logprob": -0.0073207312826352716
+    },
+    {
+      "text": "do",
+      "type": "word",
+      "start": 183.47316745341095,
+      "end": 183.64873776123125,
+      "logprob": -0.0017314981781481424
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 183.64873776123125,
+      "end": 183.8633236930116,
+      "logprob": -0.09083540655238238
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 183.8633236930116,
+      "end": 183.95110884692178,
+      "logprob": -0.008533305308255669
+    },
+    {
+      "text": "noticed",
+      "type": "word",
+      "start": 183.95110884692178,
+      "end": 184.3607728985025,
+      "logprob": -0.00605026600272764
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 184.3607728985025,
+      "end": 184.4290502404326,
+      "logprob": -0.0024379694338603395
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 184.4290502404326,
+      "end": 184.672897890183,
+      "logprob": -0.01087188535410688
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 184.672897890183,
+      "end": 184.84846819800333,
+      "logprob": -0.008030155570264336
+    },
+    {
+      "text": "month.",
+      "type": "word",
+      "start": 184.84846819800333,
+      "end": 185.3166556855241,
+      "logprob": -0.034152100301746466
+    },
+    {
+      "text": "Freshers",
+      "type": "word",
+      "start": 185.3166556855241,
+      "end": 185.74582754908485,
+      "logprob": -0.009604475667968227
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 185.74582754908485,
+      "end": 185.9018900449251,
+      "logprob": -0.01102050328346542
+    },
+    {
+      "text": "say",
+      "type": "word",
+      "start": 185.9018900449251,
+      "end": 186.05795254076537,
+      "logprob": -0.004135539567795743
+    },
+    {
+      "text": "nothing",
+      "type": "word",
+      "start": 186.05795254076537,
+      "end": 186.44810878036603,
+      "logprob": -0.03032313426886172
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 186.44810878036603,
+      "end": 186.58466346422625,
+      "logprob": -0.01578188133959839
+    },
+    {
+      "text": "remembered",
+      "type": "word",
+      "start": 186.58466346422625,
+      "end": 187.12112829367717,
+      "logprob": -0.005448817882628422
+    },
+    {
+      "text": "as",
+      "type": "word",
+      "start": 187.12112829367717,
+      "end": 187.22842125956737,
+      "logprob": -0.004272112491421771
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 187.22842125956737,
+      "end": 187.3747298494176,
+      "logprob": -0.3163284910419026
+    },
+    {
+      "text": "ones",
+      "type": "word",
+      "start": 187.3747298494176,
+      "end": 187.61857749916803,
+      "logprob": -0.013721713585177892
+    },
+    {
+      "text": "who",
+      "type": "word",
+      "start": 187.61857749916803,
+      "end": 187.81365561896837,
+      "logprob": -0.011356238678590114
+    },
+    {
+      "text": "were",
+      "type": "word",
+      "start": 187.81365561896837,
+      "end": 187.96971811480864,
+      "logprob": -0.08281329220073624
+    },
+    {
+      "text": "sitting",
+      "type": "word",
+      "start": 187.96971811480864,
+      "end": 188.34036654242925,
+      "logprob": -0.0014760888833670299
+    },
+    {
+      "text": "around.",
+      "type": "word",
+      "start": 188.34036654242925,
+      "end": 188.86707746589016,
+      "logprob": -0.006255525062516487
+    },
+    {
+      "text": "Now",
+      "type": "word",
+      "start": 188.86707746589016,
+      "end": 189.07190949168051,
+      "logprob": -0.08688774826833866
+    },
+    {
+      "text": "what",
+      "type": "word",
+      "start": 189.07190949168051,
+      "end": 189.27674151747087,
+      "logprob": -0.4441331739990794
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 189.27674151747087,
+      "end": 189.39378838935107,
+      "logprob": -0.004165664344623608
+    },
+    {
+      "text": "two",
+      "type": "word",
+      "start": 189.39378838935107,
+      "end": 189.61812822712145,
+      "logprob": -0.16928293033167224
+    },
+    {
+      "text": "days",
+      "type": "word",
+      "start": 189.61812822712145,
+      "end": 189.8327141589018,
+      "logprob": -0.004740217098243241
+    },
+    {
+      "text": "pass",
+      "type": "word",
+      "start": 189.8327141589018,
+      "end": 190.03754618469216,
+      "logprob": -0.013315255868668786
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 190.03754618469216,
+      "end": 190.33016336439266,
+      "logprob": -0.3255888758293491
+    },
+    {
+      "text": "nothing",
+      "type": "word",
+      "start": 190.33016336439266,
+      "end": 190.6422883560732,
+      "logprob": -0.0019529056795573212
+    },
+    {
+      "text": "moves?",
+      "type": "word",
+      "start": 190.6422883560732,
+      "end": 191.12998365557405,
+      "logprob": -0.09059232639714704
+    },
+    {
+      "text": "Follow",
+      "type": "word",
+      "start": 191.12998365557405,
+      "end": 191.49087817720462,
+      "logprob": -0.27506204109567867
+    },
+    {
+      "text": "up",
+      "type": "word",
+      "start": 191.49087817720462,
+      "end": 191.60792504908483,
+      "logprob": -0.10781686334453348
+    },
+    {
+      "text": "once,",
+      "type": "word",
+      "start": 191.60792504908483,
+      "end": 191.96881957071545,
+      "logprob": -0.06932328320975044
+    },
+    {
+      "text": "politely",
+      "type": "word",
+      "start": 191.96881957071545,
+      "end": 192.5735617420965,
+      "logprob": -0.005205525267771923
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 192.5735617420965,
+      "end": 192.61257736605654,
+      "logprob": -0.20210639224841015
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 192.59306955407655,
+      "end": 192.7588859559068,
+      "logprob": -0.00843447035045244
+    },
+    {
+      "text": "same",
+      "type": "word",
+      "start": 192.7588859559068,
+      "end": 193.00273360565723,
+      "logprob": -0.0009344364497838852
+    },
+    {
+      "text": "ticket",
+      "type": "word",
+      "start": 193.00273360565723,
+      "end": 193.43190546921795,
+      "logprob": -0.005855107737809588
+    },
+    {
+      "text": "or",
+      "type": "word",
+      "start": 193.43190546921795,
+      "end": 193.48067499916806,
+      "logprob": -0.010837514284031015
+    },
+    {
+      "text": "thread.",
+      "type": "word",
+      "start": 193.48067499916806,
+      "end": 194.0951710765391,
+      "logprob": -0.08979178419638252
+    },
+    {
+      "text": "Say",
+      "type": "word",
+      "start": 194.12443279450915,
+      "end": 194.30000310232944,
+      "logprob": -0.008087616782701732
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 194.30000310232944,
+      "end": 194.4072960682196,
+      "logprob": -0.016620356096513463
+    },
+    {
+      "text": "date",
+      "type": "word",
+      "start": 194.4072960682196,
+      "end": 194.62188199999997,
+      "logprob": -0.006783959103347799
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 194.62188199999997,
+      "end": 194.83646793178036,
+      "logprob": -0.0073207312826352716
+    },
+    {
+      "text": "raised",
+      "type": "word",
+      "start": 194.83646793178036,
+      "end": 195.0998233935108,
+      "logprob": -0.12048092168028807
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 195.0998233935108,
+      "end": 195.22662417138102,
+      "logprob": -0.008430436478025664
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 195.22662417138102,
+      "end": 195.36317885524124,
+      "logprob": -0.7128296150795662
+    },
+    {
+      "text": "ask",
+      "type": "word",
+      "start": 195.36317885524124,
+      "end": 195.5582569750416,
+      "logprob": -0.0073297974520729
+    },
+    {
+      "text": "whether",
+      "type": "word",
+      "start": 195.5582569750416,
+      "end": 195.88988977870216,
+      "logprob": -0.013114621945866009
+    },
+    {
+      "text": "anything",
+      "type": "word",
+      "start": 195.88988977870216,
+      "end": 196.39709289018302,
+      "logprob": -0.0029182539640440295
+    },
+    {
+      "text": "is",
+      "type": "word",
+      "start": 196.39709289018302,
+      "end": 196.43610851414306,
+      "logprob": -0.00526081384652275
+    },
+    {
+      "text": "missing",
+      "type": "word",
+      "start": 196.42635460815305,
+      "end": 196.7970030357737,
+      "logprob": -0.0031318992805326887
+    },
+    {
+      "text": "from",
+      "type": "word",
+      "start": 196.7970030357737,
+      "end": 197.01158896755408,
+      "logprob": -0.0047914607361307605
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 197.01158896755408,
+      "end": 197.30420614725458,
+      "logprob": -0.003966857586145635
+    },
+    {
+      "text": "site.",
+      "type": "word",
+      "start": 197.30420614725458,
+      "end": 197.68460848086522,
+      "logprob": -0.06656296894991412
+    },
+    {
+      "text": "If",
+      "type": "word",
+      "start": 197.68460848086522,
+      "end": 197.8016553527454,
+      "logprob": -0.011394673413885703
+    },
+    {
+      "text": "another",
+      "type": "word",
+      "start": 197.8016553527454,
+      "end": 198.22107331031611,
+      "logprob": -0.005931556953437598
+    },
+    {
+      "text": "day",
+      "type": "word",
+      "start": 198.22107331031611,
+      "end": 198.4259053361065,
+      "logprob": -0.008931769762681013
+    },
+    {
+      "text": "passes,",
+      "type": "word",
+      "start": 198.4259053361065,
+      "end": 198.86483110565723,
+      "logprob": -0.021341110154251948
+    },
+    {
+      "text": "tell",
+      "type": "word",
+      "start": 198.86483110565723,
+      "end": 199.14769437936772,
+      "logprob": -0.004738207597322943
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 199.14769437936772,
+      "end": 199.45981937104824,
+      "logprob": -0.0022084368023836645
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 199.45981937104824,
+      "end": 199.75243655074874,
+      "logprob": -0.004428792640266975
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 199.75243655074874,
+      "end": 199.98653029450915,
+      "logprob": -0.18010082444636155
+    },
+    {
+      "text": "ask",
+      "type": "word",
+      "start": 199.98653029450915,
+      "end": 200.10357716638936,
+      "logprob": -0.0015141457403158804
+    },
+    {
+      "text": "whom",
+      "type": "word",
+      "start": 200.10357716638936,
+      "end": 200.33767091014977,
+      "logprob": -0.022433765706997344
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 200.33767091014977,
+      "end": 200.51324121797003,
+      "logprob": -0.01076473238809119
+    },
+    {
+      "text": "should",
+      "type": "word",
+      "start": 200.51324121797003,
+      "end": 200.8936435515807,
+      "logprob": -0.0015241609433943024
+    },
+    {
+      "text": "escalate",
+      "type": "word",
+      "start": 200.8936435515807,
+      "end": 201.45937009900166,
+      "logprob": -0.008852064168869925
+    },
+    {
+      "text": "to.",
+      "type": "word",
+      "start": 201.45937009900166,
+      "end": 201.70321774875205,
+      "logprob": -0.015740737949544868
+    },
+    {
+      "text": "Do",
+      "type": "word",
+      "start": 201.70321774875205,
+      "end": 201.82026462063226,
+      "logprob": -0.008088624903619706
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 201.82026462063226,
+      "end": 201.99583492845258,
+      "logprob": -0.0010905944820295721
+    },
+    {
+      "text": "complain",
+      "type": "word",
+      "start": 201.99583492845258,
+      "end": 202.47377632196338,
+      "logprob": -0.002740752433003366
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 202.47377632196338,
+      "end": 202.6493466297837,
+      "logprob": -0.003525206244627654
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 202.6493466297837,
+      "end": 202.68836225374378,
+      "logprob": -0.03316906139151388
+    },
+    {
+      "text": "group",
+      "type": "word",
+      "start": 202.65910053577372,
+      "end": 202.9517177154742,
+      "logprob": -0.0017715683008682947
+    },
+    {
+      "text": "chat",
+      "type": "word",
+      "start": 202.9517177154742,
+      "end": 203.1858114592346,
+      "logprob": -0.007385203606904993
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 203.1858114592346,
+      "end": 203.4686747329451,
+      "logprob": -0.5855832941073676
+    },
+    {
+      "text": "do",
+      "type": "word",
+      "start": 203.4686747329451,
+      "end": 203.50769035690513,
+      "logprob": -0.02202988579596404
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 203.4784286389351,
+      "end": 203.6539989467554,
+      "logprob": -0.0011366457370845682
+    },
+    {
+      "text": "blame",
+      "type": "word",
+      "start": 203.6539989467554,
+      "end": 204.005139562396,
+      "logprob": -0.0009384401972915618
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 204.005139562396,
+      "end": 204.13194034026623,
+      "logprob": -0.0029794341089998564
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 204.13194034026623,
+      "end": 204.49283486189682,
+      "logprob": -0.020996900156200402
+    },
+    {
+      "text": "team.",
+      "type": "word",
+      "start": 204.49283486189682,
+      "end": 204.98053016139767,
+      "logprob": -0.1509298722011897
+    },
+    {
+      "text": "Keep",
+      "type": "word",
+      "start": 204.98053016139767,
+      "end": 205.32191687104824,
+      "logprob": -0.007889036780264966
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 205.32191687104824,
+      "end": 205.48773327287856,
+      "logprob": -0.004078304991870781
+    },
+    {
+      "text": "factual.",
+      "type": "word",
+      "start": 205.48773327287856,
+      "end": 206.346077,
+      "logprob": -0.021575077157798404
+    },
+    {
+      "text": "One",
+      "type": "word",
+      "start": 206.903356,
+      "end": 207.13347408888887,
+      "logprob": -0.022792793390251403
+    },
+    {
+      "text": "more",
+      "type": "word",
+      "start": 207.13347408888887,
+      "end": 207.4402982074074,
+      "logprob": -0.003709873077082505
+    },
+    {
+      "text": "trap",
+      "type": "word",
+      "start": 207.4402982074074,
+      "end": 207.7567105796296,
+      "logprob": -0.011690063310462094
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 207.7567105796296,
+      "end": 207.90053438518518,
+      "logprob": -0.0018657394098426962
+    },
+    {
+      "text": "avoid.",
+      "type": "word",
+      "start": 207.90053438518518,
+      "end": 208.51418262222222,
+      "logprob": -0.08341421816637835
+    },
+    {
+      "text": "Some",
+      "type": "word",
+      "start": 208.51418262222222,
+      "end": 208.79224197962964,
+      "logprob": -0.002872120592458627
+    },
+    {
+      "text": "freshers",
+      "type": "word",
+      "start": 208.79224197962964,
+      "end": 209.34836069444444,
+      "logprob": -0.04970455709925341
+    },
+    {
+      "text": "keep",
+      "type": "word",
+      "start": 209.34836069444444,
+      "end": 209.62642005185185,
+      "logprob": -0.013834253525569365
+    },
+    {
+      "text": "quiet",
+      "type": "word",
+      "start": 209.62642005185185,
+      "end": 209.97159718518517,
+      "logprob": -0.003519185074192324
+    },
+    {
+      "text": "because",
+      "type": "word",
+      "start": 209.97159718518517,
+      "end": 210.4605981240741,
+      "logprob": -0.14633529962757275
+    },
+    {
+      "text": "they",
+      "type": "word",
+      "start": 210.4605981240741,
+      "end": 210.7770104962963,
+      "logprob": -0.0018847750731584834
+    },
+    {
+      "text": "feel",
+      "type": "word",
+      "start": 210.7770104962963,
+      "end": 211.0167168388889,
+      "logprob": -0.003559326895251537
+    },
+    {
+      "text": "shy.",
+      "type": "word",
+      "start": 211.0167168388889,
+      "end": 211.2755996888889,
+      "logprob": -0.1582217052175392
+    },
+    {
+      "text": "And",
+      "type": "word",
+      "start": 211.2755996888889,
+      "end": 211.47695301666664,
+      "logprob": -0.009982661375793766
+    },
+    {
+      "text": "then",
+      "type": "word",
+      "start": 211.47695301666664,
+      "end": 211.63995332962963,
+      "logprob": -0.009086154361257193
+    },
+    {
+      "text": "in",
+      "type": "word",
+      "start": 211.63995332962963,
+      "end": 211.74542412037036,
+      "logprob": -0.03978711352769321
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 211.74542412037036,
+      "end": 211.89883617962965,
+      "logprob": -0.08664671621372597
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 211.89883617962965,
+      "end": 212.22483680555555,
+      "logprob": -0.001903811098837646
+    },
+    {
+      "text": "review,",
+      "type": "word",
+      "start": 212.22483680555555,
+      "end": 212.71383774444445,
+      "logprob": -0.24512590248336166
+    },
+    {
+      "text": "they",
+      "type": "word",
+      "start": 212.71383774444445,
+      "end": 212.80013202777778,
+      "logprob": -0.0031810541922467875
+    },
+    {
+      "text": "say,",
+      "type": "word",
+      "start": 212.80013202777778,
+      "end": 213.1165444,
+      "logprob": -0.2407119763001394
+    },
+    {
+      "text": "\"I",
+      "type": "word",
+      "start": 213.1165444,
+      "end": 213.25077995185185,
+      "logprob": -0.07226858793548184
+    },
+    {
+      "text": "had",
+      "type": "word",
+      "start": 213.25077995185185,
+      "end": 213.53842756296297,
+      "logprob": -0.003208140584295878
+    },
+    {
+      "text": "no",
+      "type": "word",
+      "start": 213.53842756296297,
+      "end": 213.6151335925926,
+      "logprob": -0.002090182911141596
+    },
+    {
+      "text": "access.\"",
+      "type": "word",
+      "start": 213.6151335925926,
+      "end": 214.38219388888888,
+      "logprob": -0.10504667602174837
+    },
+    {
+      "text": "That",
+      "type": "word",
+      "start": 214.38219388888888,
+      "end": 214.6410767388889,
+      "logprob": -0.009540364900694357
+    },
+    {
+      "text": "sounds",
+      "type": "word",
+      "start": 214.6410767388889,
+      "end": 215.02460688703704,
+      "logprob": -0.008094673650470657
+    },
+    {
+      "text": "like",
+      "type": "word",
+      "start": 215.02460688703704,
+      "end": 215.32184275185188,
+      "logprob": -0.0013539161309433978
+    },
+    {
+      "text": "an",
+      "type": "word",
+      "start": 215.32184275185188,
+      "end": 215.4177252888889,
+      "logprob": -0.0038303263428667504
+    },
+    {
+      "text": "excuse.",
+      "type": "word",
+      "start": 215.4177252888889,
+      "end": 216.03137352592591,
+      "logprob": -0.032447781325853735
+    },
+    {
+      "text": "If",
+      "type": "word",
+      "start": 216.03137352592591,
+      "end": 216.1560208240741,
+      "logprob": -0.008239854552178108
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 216.1560208240741,
+      "end": 216.34778589814815,
+      "logprob": -0.0015031291327799253
+    },
+    {
+      "text": "had",
+      "type": "word",
+      "start": 216.34778589814815,
+      "end": 216.53955097222223,
+      "logprob": -0.01255751661018973
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 216.53955097222223,
+      "end": 216.59708049444444,
+      "logprob": -0.0034619857631775783
+    },
+    {
+      "text": "list,",
+      "type": "word",
+      "start": 216.59708049444444,
+      "end": 216.9710223888889,
+      "logprob": -0.006534805406694381
+    },
+    {
+      "text": "tickets",
+      "type": "word",
+      "start": 216.9710223888889,
+      "end": 217.46961158148147,
+      "logprob": -0.023115107506051273
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 217.46961158148147,
+      "end": 217.60384713333335,
+      "logprob": -0.5289301935781561
+    },
+    {
+      "text": "daily",
+      "type": "word",
+      "start": 217.60384713333335,
+      "end": 217.92025950555555,
+      "logprob": -0.0019058149120943317
+    },
+    {
+      "text": "updates,",
+      "type": "word",
+      "start": 217.92025950555555,
+      "end": 218.52431948888892,
+      "logprob": -0.04185221251262111
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 218.52431948888892,
+      "end": 218.65855504074074,
+      "logprob": -0.028268824620554054
+    },
+    {
+      "text": "sounds",
+      "type": "word",
+      "start": 218.65855504074074,
+      "end": 219.07084995000002,
+      "logprob": -0.008117860852346023
+    },
+    {
+      "text": "like",
+      "type": "word",
+      "start": 219.07084995000002,
+      "end": 219.3489093074074,
+      "logprob": -0.002998490984244702
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 219.3489093074074,
+      "end": 219.41602708333332,
+      "logprob": -0.0035974631178432226
+    },
+    {
+      "text": "fact.",
+      "type": "word",
+      "start": 219.41602708333332,
+      "end": 219.71326294814816,
+      "logprob": -0.23808524959198574
+    },
+    {
+      "text": "And",
+      "type": "word",
+      "start": 219.71326294814816,
+      "end": 219.93379278333336,
+      "logprob": -0.00892672491652103
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 219.93379278333336,
+      "end": 220.22144039444444,
+      "logprob": -0.011840826714904332
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 220.22144039444444,
+      "end": 220.72961784074073,
+      "logprob": -0.0028310035115650485
+    },
+    {
+      "text": "can",
+      "type": "word",
+      "start": 220.72961784074073,
+      "end": 220.95014767592593,
+      "logprob": -0.003890558417066731
+    },
+    {
+      "text": "say",
+      "type": "word",
+      "start": 220.95014767592593,
+      "end": 221.17067751111114,
+      "logprob": -0.05067033057506951
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 221.17067751111114,
+      "end": 221.45832512222225,
+      "logprob": -0.080058874470885
+    },
+    {
+      "text": "did",
+      "type": "word",
+      "start": 221.45832512222225,
+      "end": 221.6117371814815,
+      "logprob": -0.004091358203287235
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 221.6117371814815,
+      "end": 221.97609082222223,
+      "logprob": -0.0034449269529287885
+    },
+    {
+      "text": "part.",
+      "type": "word",
+      "start": 221.97609082222223,
+      "end": 222.436327,
+      "logprob": -0.007778675604307441
+    },
+    {
+      "text": "So",
+      "type": "word",
+      "start": 223.13,
+      "end": 223.2359985966965,
+      "logprob": -0.03923783329983018
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 223.2359985966965,
+      "end": 223.37090590158292,
+      "logprob": -0.5822518105075375
+    },
+    {
+      "text": "sum",
+      "type": "word",
+      "start": 223.37090590158292,
+      "end": 223.5732668589126,
+      "logprob": -0.0024279450746674627
+    },
+    {
+      "text": "up,",
+      "type": "word",
+      "start": 223.5732668589126,
+      "end": 223.83344523262218,
+      "logprob": -0.06168286906258443
+    },
+    {
+      "text": "make",
+      "type": "word",
+      "start": 223.83344523262218,
+      "end": 224.11289607845836,
+      "logprob": -0.06295151443247989
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 224.11289607845836,
+      "end": 224.38271068823124,
+      "logprob": -0.010147310252336159
+    },
+    {
+      "text": "access",
+      "type": "word",
+      "start": 224.38271068823124,
+      "end": 224.85488625533378,
+      "logprob": -0.009681716933117507
+    },
+    {
+      "text": "list",
+      "type": "word",
+      "start": 224.85488625533378,
+      "end": 225.05724721266344,
+      "logprob": -0.005407594721037273
+    },
+    {
+      "text": "on",
+      "type": "word",
+      "start": 225.05724721266344,
+      "end": 225.1921545175499,
+      "logprob": -0.006484982115805349
+    },
+    {
+      "text": "day",
+      "type": "word",
+      "start": 225.1921545175499,
+      "end": 225.39451547487954,
+      "logprob": -0.11204950380862289
+    },
+    {
+      "text": "one,",
+      "type": "word",
+      "start": 225.39451547487954,
+      "end": 225.77032868134893,
+      "logprob": -0.6576458758384581
+    },
+    {
+      "text": "raise",
+      "type": "word",
+      "start": 225.77032868134893,
+      "end": 226.1268694156917,
+      "logprob": -0.05419434046068884
+    },
+    {
+      "text": "every",
+      "type": "word",
+      "start": 226.1268694156917,
+      "end": 226.49304638609775,
+      "logprob": -0.004709070287749469
+    },
+    {
+      "text": "request",
+      "type": "word",
+      "start": 226.49304638609775,
+      "end": 227.00376689745354,
+      "logprob": -0.0064215742446530185
+    },
+    {
+      "text": "through",
+      "type": "word",
+      "start": 227.00376689745354,
+      "end": 227.53375988093597,
+      "logprob": -0.03743399029364401
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 227.53375988093597,
+      "end": 227.5819410612526,
+      "logprob": -0.012867431456983663
+    },
+    {
+      "text": "ticket",
+      "type": "word",
+      "start": 227.5819410612526,
+      "end": 228.0348441562285,
+      "logprob": -0.003966857586145635
+    },
+    {
+      "text": "with",
+      "type": "word",
+      "start": 228.0348441562285,
+      "end": 228.30465876600138,
+      "logprob": -0.0024760629152682924
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 228.30465876600138,
+      "end": 228.57447337577426,
+      "logprob": -0.009819049470945829
+    },
+    {
+      "text": "manager",
+      "type": "word",
+      "start": 228.57447337577426,
+      "end": 229.04664894287683,
+      "logprob": -0.0021743622131043527
+    },
+    {
+      "text": "copied",
+      "type": "word",
+      "start": 229.04664894287683,
+      "end": 229.48027956572608,
+      "logprob": -0.00828926119354985
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 229.48027956572608,
+      "end": 229.6537318148658,
+      "logprob": -0.5059807126583565
+    },
+    {
+      "text": "use",
+      "type": "word",
+      "start": 229.6537318148658,
+      "end": 229.85609277219547,
+      "logprob": -0.004953247099099114
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 229.85609277219547,
+      "end": 230.05845372952513,
+      "logprob": -0.015838773754026265
+    },
+    {
+      "text": "waiting",
+      "type": "word",
+      "start": 230.05845372952513,
+      "end": 230.53062929662767,
+      "logprob": -0.0029794341089998564
+    },
+    {
+      "text": "time",
+      "type": "word",
+      "start": 230.53062929662767,
+      "end": 230.80044390640055,
+      "logprob": -0.009269832444739591
+    },
+    {
+      "text": "with",
+      "type": "word",
+      "start": 230.80044390640055,
+      "end": 231.07025851617345,
+      "logprob": -0.025874886200472836
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 231.07025851617345,
+      "end": 231.2726194735031,
+      "logprob": -0.046941723588813204
+    },
+    {
+      "text": "clear",
+      "type": "word",
+      "start": 231.2726194735031,
+      "end": 231.77370374879558,
+      "logprob": -0.0015011261262670914
+    },
+    {
+      "text": "update",
+      "type": "word",
+      "start": 231.77370374879558,
+      "end": 232.01460965037853,
+      "logprob": -0.0038012154741210273
+    },
+    {
+      "text": "every",
+      "type": "word",
+      "start": 232.01460965037853,
+      "end": 232.35187791259463,
+      "logprob": -0.16876427347549205
+    },
+    {
+      "text": "day.",
+      "type": "word",
+      "start": 232.35187791259463,
+      "end": 232.77587229938058,
+      "logprob": -0.009516135129775536
+    },
+    {
+      "text": "Do",
+      "type": "word",
+      "start": 232.77587229938058,
+      "end": 232.9878694927736,
+      "logprob": -0.012792475923812127
+    },
+    {
+      "text": "these",
+      "type": "word",
+      "start": 232.9878694927736,
+      "end": 233.2865928107364,
+      "logprob": -0.035384719991750975
+    },
+    {
+      "text": "three",
+      "type": "word",
+      "start": 233.2865928107364,
+      "end": 233.729859669649,
+      "logprob": -0.13948393102389592
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 233.729859669649,
+      "end": 233.89367568272542,
+      "logprob": -0.086422096104266
+    },
+    {
+      "text": "a",
+      "type": "word",
+      "start": 233.89367568272542,
+      "end": 233.94185686304198,
+      "logprob": -0.006948082115423839
+    },
+    {
+      "text": "slow",
+      "type": "word",
+      "start": 233.94185686304198,
+      "end": 234.24058018100482,
+      "logprob": -0.0016062893923344517
+    },
+    {
+      "text": "start",
+      "type": "word",
+      "start": 234.24058018100482,
+      "end": 234.60675715141087,
+      "logprob": -0.0074919950383038805
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 234.60675715141087,
+      "end": 234.9054804693737,
+      "logprob": -0.03961959269514955
+    },
+    {
+      "text": "not",
+      "type": "word",
+      "start": 234.9054804693737,
+      "end": 235.12711389883003,
+      "logprob": -0.002243514798311205
+    },
+    {
+      "text": "hurt",
+      "type": "word",
+      "start": 235.12711389883003,
+      "end": 235.44510968891947,
+      "logprob": -0.0016784077385719057
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 235.44510968891947,
+      "end": 235.72456053475565,
+      "logprob": -0.007084032613539339
+    },
+    {
+      "text": "first",
+      "type": "word",
+      "start": 235.72456053475565,
+      "end": 236.09073750516174,
+      "logprob": -0.0036426263150639905
+    },
+    {
+      "text": "impression.",
+      "type": "word",
+      "start": 236.09073750516174,
+      "end": 237.131451,
+      "logprob": -0.02120831481210883
+    },
+    {
+      "text": "Now",
+      "type": "word",
+      "start": 237.707528,
+      "end": 237.91668502027028,
+      "logprob": -0.004314293193555928
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 237.91668502027028,
+      "end": 237.9565244527027,
+      "logprob": -0.07464273049609589
+    },
+    {
+      "text": "want",
+      "type": "word",
+      "start": 237.91668502027028,
+      "end": 238.12584204054056,
+      "logprob": -0.0008353488066826005
+    },
+    {
+      "text": "your",
+      "type": "word",
+      "start": 238.12584204054056,
+      "end": 238.33499906081082,
+      "logprob": -0.05085759984252076
+    },
+    {
+      "text": "experience.",
+      "type": "word",
+      "start": 238.33499906081082,
+      "end": 239.0620687027027,
+      "logprob": -0.031085176558352193
+    },
+    {
+      "text": "Guys",
+      "type": "word",
+      "start": 239.0620687027027,
+      "end": 239.32102501351352,
+      "logprob": -0.005468927358616283
+    },
+    {
+      "text": "comment",
+      "type": "word",
+      "start": 239.32102501351352,
+      "end": 239.828977777027,
+      "logprob": -0.5645763210611914
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 239.828977777027,
+      "end": 240.0480946554054,
+      "logprob": -0.028385071333243278
+    },
+    {
+      "text": "one",
+      "type": "word",
+      "start": 240.0480946554054,
+      "end": 240.1775728108108,
+      "logprob": -0.07355074281944375
+    },
+    {
+      "text": "tool",
+      "type": "word",
+      "start": 240.1775728108108,
+      "end": 240.55604741891892,
+      "logprob": -0.01292415829801273
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 240.55604741891892,
+      "end": 240.63572628378378,
+      "logprob": -0.010994215511221194
+    },
+    {
+      "text": "waited",
+      "type": "word",
+      "start": 240.63572628378378,
+      "end": 241.0341206081081,
+      "logprob": -0.0021533167232773787
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 241.0341206081081,
+      "end": 241.23331777027025,
+      "logprob": -0.03340891442065317
+    },
+    {
+      "text": "longest",
+      "type": "word",
+      "start": 241.23331777027025,
+      "end": 241.69147124324323,
+      "logprob": -0.0023267046792622877
+    },
+    {
+      "text": "for",
+      "type": "word",
+      "start": 241.69147124324323,
+      "end": 241.93050783783784,
+      "logprob": -0.00734893741303814
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 241.93050783783784,
+      "end": 242.07990570945947,
+      "logprob": -0.12367272085169335
+    },
+    {
+      "text": "how",
+      "type": "word",
+      "start": 242.07990570945947,
+      "end": 242.22930358108107,
+      "logprob": -0.0037670865692440284
+    },
+    {
+      "text": "many",
+      "type": "word",
+      "start": 242.22930358108107,
+      "end": 242.42850074324326,
+      "logprob": -0.0040511950202693275
+    },
+    {
+      "text": "days",
+      "type": "word",
+      "start": 242.42850074324326,
+      "end": 242.6276979054054,
+      "logprob": -0.00491103943739732
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 242.6276979054054,
+      "end": 242.92649364864866,
+      "logprob": -0.006772884287428762
+    },
+    {
+      "text": "took.",
+      "type": "word",
+      "start": 242.92649364864866,
+      "end": 243.1256908108108,
+      "logprob": -0.019065598968297053
+    },
+    {
+      "text": "If",
+      "type": "word",
+      "start": 243.1256908108108,
+      "end": 243.2252893918919,
+      "logprob": -0.006610803287849532
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 243.2252893918919,
+      "end": 243.37468726351352,
+      "logprob": -0.0033797047735517165
+    },
+    {
+      "text": "are",
+      "type": "word",
+      "start": 243.37468726351352,
+      "end": 243.52408513513512,
+      "logprob": -0.04391113600844014
+    },
+    {
+      "text": "about",
+      "type": "word",
+      "start": 243.52408513513512,
+      "end": 243.78304144594594,
+      "logprob": -0.00976350830558699
+    },
+    {
+      "text": "to",
+      "type": "word",
+      "start": 243.78304144594594,
+      "end": 243.88264002702704,
+      "logprob": -0.004524218861556522
+    },
+    {
+      "text": "join,",
+      "type": "word",
+      "start": 243.88264002702704,
+      "end": 244.18143577027027,
+      "logprob": -0.04203888045904408
+    },
+    {
+      "text": "comment",
+      "type": "word",
+      "start": 244.18143577027027,
+      "end": 244.619669527027,
+      "logprob": -0.01589363736209441
+    },
+    {
+      "text": "ready",
+      "type": "word",
+      "start": 244.619669527027,
+      "end": 244.79894697297297,
+      "logprob": -0.25073445364157354
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 244.79894697297297,
+      "end": 244.9483448445946,
+      "logprob": -0.052890358489462934
+    },
+    {
+      "text": "I",
+      "type": "word",
+      "start": 244.9483448445946,
+      "end": 244.99814413513514,
+      "logprob": -0.007911211271336073
+    },
+    {
+      "text": "will",
+      "type": "word",
+      "start": 244.99814413513514,
+      "end": 245.1973412972973,
+      "logprob": -0.10385165456147409
+    },
+    {
+      "text": "know",
+      "type": "word",
+      "start": 245.1973412972973,
+      "end": 245.47621732432432,
+      "logprob": -0.004377567582966662
+    },
+    {
+      "text": "this",
+      "type": "word",
+      "start": 245.47621732432432,
+      "end": 245.59573562162163,
+      "logprob": -0.011634418132431195
+    },
+    {
+      "text": "help.",
+      "type": "word",
+      "start": 245.59573562162163,
+      "end": 246.0339693783784,
+      "logprob": -0.06450012187483238
+    },
+    {
+      "text": "Like",
+      "type": "word",
+      "start": 246.0339693783784,
+      "end": 246.26304611486486,
+      "logprob": -0.010612109780545949
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 246.26304611486486,
+      "end": 246.44232356081082,
+      "logprob": -0.02293398488298243
+    },
+    {
+      "text": "video",
+      "type": "word",
+      "start": 246.44232356081082,
+      "end": 246.8008784527027,
+      "logprob": -0.002442981651140002
+    },
+    {
+      "text": "if",
+      "type": "word",
+      "start": 246.8008784527027,
+      "end": 246.85067774324324,
+      "logprob": -0.04843947566783332
+    },
+    {
+      "text": "it",
+      "type": "word",
+      "start": 246.85067774324324,
+      "end": 247.01999533108108,
+      "logprob": -0.017963379749403312
+    },
+    {
+      "text": "did",
+      "type": "word",
+      "start": 247.01999533108108,
+      "end": 247.14947348648647,
+      "logprob": -0.0026665520920488186
+    },
+    {
+      "text": "and",
+      "type": "word",
+      "start": 247.14947348648647,
+      "end": 247.32875093243243,
+      "logprob": -0.051797632070738155
+    },
+    {
+      "text": "subscribe",
+      "type": "word",
+      "start": 247.32875093243243,
+      "end": 247.85662341216215,
+      "logprob": -0.09307847191791503
+    },
+    {
+      "text": "so",
+      "type": "word",
+      "start": 247.85662341216215,
+      "end": 247.97614170945945,
+      "logprob": -0.049743968896575626
+    },
+    {
+      "text": "you",
+      "type": "word",
+      "start": 247.97614170945945,
+      "end": 248.1554191554054,
+      "logprob": -0.014812160416285228
+    },
+    {
+      "text": "don't",
+      "type": "word",
+      "start": 248.1554191554054,
+      "end": 248.44425504054053,
+      "logprob": -0.008120885309619744
+    },
+    {
+      "text": "miss",
+      "type": "word",
+      "start": 248.44425504054053,
+      "end": 248.67333177702702,
+      "logprob": -0.0011306389313736182
+    },
+    {
+      "text": "the",
+      "type": "word",
+      "start": 248.67333177702702,
+      "end": 248.85260922297297,
+      "logprob": -0.024318307651206305
+    },
+    {
+      "text": "next",
+      "type": "word",
+      "start": 248.85260922297297,
+      "end": 249.08168595945946,
+      "logprob": -0.002022042951638509
+    },
+    {
+      "text": "update.",
+      "type": "word",
+      "start": 249.08168595945946,
+      "end": 249.5,
+      "logprob": -0.017012393621203135
+    }
+  ]
+}
