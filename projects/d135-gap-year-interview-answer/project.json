@@ -1,0 +1,106 @@
+{
+  "name": "d135-gap-year-interview-answer",
+  "createdAt": "2026-12-04T03:06:13.431Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d135-gap-year-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d135/d135-voice.wav",
+    "duration": 197.72,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d135-gap-year-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d135/d135_gap_year_interview_answer_voiceover.txt",
+    "words": 683,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d135-gap-year-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Say",
+    "Show",
+    "Maybe",
+    "Python",
+    "GitHub",
+    "Connect"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.2,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T03:08:21.857Z",
+      "words": 681,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T03:08:33.819Z",
+      "segments": 13,
+      "kept": 194.367
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:28:52.932Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d135-gap-year-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:29:02.045Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:29:02.082Z",
+      "groups": 186
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T03:29:11.622Z",
+      "music": 0,
+      "sfx": 23
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:32:42.667Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d135-gap-year-interview-answer/output/final-16x9.mp4",
+      "duration": 204.373
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.994006,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d135-gap-year-interview-answer/work/cleancut.wav",
+    "duration": 194.366583,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
