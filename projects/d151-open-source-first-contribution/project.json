@@ -1,0 +1,104 @@
+{
+  "name": "d151-open-source-first-contribution",
+  "createdAt": "2026-12-04T22:45:11.704Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d151-open-source-first-contribution/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d151/d151-voice.wav",
+    "duration": 209.4,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d151-open-source-first-contribution/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d151/d151_open_source_first_contribution_voiceover.txt",
+    "words": 694,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d151-open-source-first-contribution/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "GitHub",
+    "Pick",
+    "Read",
+    "Send"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "introAt": 21.15,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T22:46:58.924Z",
+      "words": 689,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T22:47:05.132Z",
+      "segments": 16,
+      "kept": 204.433
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:02:24.947Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d151-open-source-first-contribution/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:02:31.836Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:02:31.867Z",
+      "groups": 176
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T23:05:52.178Z",
+      "music": 0,
+      "sfx": 30
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:09:07.466Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d151-open-source-first-contribution/output/final-16x9.mp4",
+      "duration": 214.459
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.941951,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d151-open-source-first-contribution/work/cleancut.wav",
+    "duration": 204.433417,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
