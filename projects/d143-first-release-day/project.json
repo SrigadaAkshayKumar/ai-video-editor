@@ -1,0 +1,101 @@
+{
+  "name": "d143-first-release-day",
+  "createdAt": "2026-12-04T07:13:50.378Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d143-first-release-day/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d143/d143-voice.wav",
+    "duration": 188.1,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d143-first-release-day/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d143/d143_first_release_day_voiceover.txt",
+    "words": 673,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d143-first-release-day/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Know"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.48,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T07:16:03.203Z",
+      "words": 671,
+      "engine": "whisper.cpp small.en (no prompt)"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T07:16:06.301Z",
+      "segments": 1,
+      "kept": 188.1
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T07:41:40.131Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d143-first-release-day/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T07:41:43.578Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T07:41:43.603Z",
+      "groups": 171
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T07:41:44.138Z",
+      "music": 0,
+      "sfx": 27
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T07:43:49.735Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d143-first-release-day/output/final-16x9.mp4",
+      "duration": 198.142
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.933313,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d143-first-release-day/work/cleancut.wav",
+    "duration": 188.1,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
