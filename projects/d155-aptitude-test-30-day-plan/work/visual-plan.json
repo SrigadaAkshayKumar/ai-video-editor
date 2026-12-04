@@ -1,0 +1,791 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Aptitude test?",
+   "eyebrow": "Crack IT · Day 155",
+   "style_hint": "A 30-day plan in 3 steps"
+  },
+  {
+   "start": 4.6,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Rejected before the interview",
+   "side": "right"
+  },
+  {
+   "start": 8,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Most lose it in section one",
+   "side": "left"
+  },
+  {
+   "start": 12.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "One trap wastes your best marks",
+   "side": "right"
+  },
+  {
+   "start": 15.4,
+   "duration": 4.8,
+   "type": "timeline",
+   "side": "right",
+   "text": "30 days, 3 steps",
+   "current": 0,
+   "items": [
+    {
+     "label": "Find weak section",
+     "sublabel": ""
+    },
+    {
+     "label": "Daily blocks",
+     "sublabel": ""
+    },
+    {
+     "label": "Full mocks",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 20.71,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why it is so strict",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 25.7,
+   "duration": 5.3,
+   "type": "flow_diagram",
+   "text": "The filter",
+   "items": [
+    {
+     "label": "Thousands apply"
+    },
+    {
+     "label": "Timed test"
+    },
+    {
+     "label": "Short list"
+    },
+    {
+     "label": "Interview"
+    }
+   ]
+  },
+  {
+   "start": 31.3,
+   "duration": 4.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "Usual sections",
+   "items": [
+    {
+     "label": "Quantitative aptitude",
+     "state": "yes"
+    },
+    {
+     "label": "Logical reasoning",
+     "state": "yes"
+    },
+    {
+     "label": "Verbal ability",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 36,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Every section has its own bar",
+   "side": "right"
+  },
+  {
+   "start": 39.6,
+   "duration": 7.7,
+   "type": "comparison",
+   "side": "right",
+   "text": "Sample, not real data",
+   "left": {
+    "label": "Strong in two, weak in one",
+    "text": "Section cut-off missed"
+   },
+   "right": {
+    "label": "Balanced across all",
+    "text": "Clears the filter"
+   }
+  },
+  {
+   "start": 48.4,
+   "duration": 3.8,
+   "type": "big_statement",
+   "text": "Cover all three sections.",
+   "eyebrow": "Not just your favourite"
+  },
+  {
+   "start": 52.38,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: weak section",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 55.6,
+   "duration": 3.8,
+   "type": "number_roll",
+   "value": 3,
+   "suffix": " days",
+   "text": "to find your weak section"
+  },
+  {
+   "start": 59.7,
+   "duration": 6.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "Your first full test",
+   "items": [
+    {
+     "label": "One timed full test",
+     "state": "yes"
+    },
+    {
+     "label": "Mark wrong and skipped",
+     "state": "yes"
+    },
+    {
+     "label": "Write the reason for each",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 66.3,
+   "duration": 4.2,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Why you lost it",
+   "items": [
+    {
+     "label": "Concept gap"
+    },
+    {
+     "label": "Calculation slip"
+    },
+    {
+     "label": "No time"
+    }
+   ]
+  },
+  {
+   "start": 71,
+   "duration": 5.5,
+   "type": "big_statement",
+   "text": "One section takes most of the damage.",
+   "eyebrow": "Give it the biggest share"
+  },
+  {
+   "start": 77.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Sample story, not a real person",
+   "side": "left"
+  },
+  {
+   "start": 81.4,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Slow in percentages and ratios",
+   "side": "right"
+  },
+  {
+   "start": 85.6,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Focus: percentages first",
+   "side": "right"
+  },
+  {
+   "start": 89.48,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: daily blocks",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 95.4,
+   "duration": 6.1,
+   "type": "stat_trio",
+   "text": "Sample plan",
+   "items": [
+    {
+     "label": "min · weak section",
+     "sublabel": "",
+     "value": 45
+    },
+    {
+     "label": "min · other sections",
+     "sublabel": "",
+     "value": 30
+    },
+    {
+     "label": "min · mistake revision",
+     "sublabel": "",
+     "value": 15
+    }
+   ]
+  },
+  {
+   "start": 101.9,
+   "duration": 9.9,
+   "type": "timeline",
+   "side": "right",
+   "text": "Sample 30-day plan",
+   "current": 1,
+   "items": [
+    {
+     "label": "Days 1-3",
+     "sublabel": "Find weak section"
+    },
+    {
+     "label": "Days 4-28",
+     "sublabel": "Daily blocks"
+    },
+    {
+     "label": "Days 29-30",
+     "sublabel": "Rest and mock"
+    }
+   ]
+  },
+  {
+   "start": 112.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Fixed time per question",
+   "side": "right"
+  },
+  {
+   "start": 116.4,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "No timer, not the real test",
+   "side": "right"
+  },
+  {
+   "start": 121.38,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: full mocks",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 125,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Desk, timer, real-test rules only",
+   "side": "right"
+  },
+  {
+   "start": 129,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Exam conditions",
+   "side": "left"
+  },
+  {
+   "start": 132.7,
+   "duration": 6.4,
+   "type": "flow_diagram",
+   "text": "Mock plan",
+   "items": [
+    {
+     "label": "Mock 1: 5 days before"
+    },
+    {
+     "label": "Fix time habits"
+    },
+    {
+     "label": "Mock 2: 2 days before"
+    },
+    {
+     "label": "Rest"
+    }
+   ]
+  },
+  {
+   "start": 139.5,
+   "duration": 4.3,
+   "type": "number_roll",
+   "value": 4,
+   "suffix": " min",
+   "text": "on one hard question: fix that habit"
+  },
+  {
+   "start": 144.3,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Marks, not pride",
+   "side": "right"
+  },
+  {
+   "start": 148.7,
+   "duration": 7.8,
+   "type": "checklist",
+   "side": "right",
+   "text": "Day before the test",
+   "items": [
+    {
+     "label": "No new topics",
+     "state": "yes"
+    },
+    {
+     "label": "Early sleep",
+     "state": "yes"
+    },
+    {
+     "label": "Login and internet checked",
+     "state": "yes"
+    },
+    {
+     "label": "Photo identity ready",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 156.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 160.6,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Too long on hard questions",
+   "side": "left"
+  },
+  {
+   "start": 163.2,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "1 stuck = 3 easy questions lost",
+   "side": "right"
+  },
+  {
+   "start": 167.1,
+   "duration": 6.1,
+   "type": "flow_diagram",
+   "text": "In the test",
+   "items": [
+    {
+     "label": "Read question"
+    },
+    {
+     "label": "Easy? Answer"
+    },
+    {
+     "label": "Hard? Mark, move on"
+    },
+    {
+     "label": "Return if time is left"
+    }
+   ]
+  },
+  {
+   "start": 173.6,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Check negative marking first",
+   "side": "left"
+  },
+  {
+   "start": 178.7,
+   "duration": 3.7,
+   "type": "big_statement",
+   "text": "Never leave a section empty.",
+   "eyebrow": "Take the easy marks"
+  },
+  {
+   "start": 182.9,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Strong sections do the rest",
+   "side": "right"
+  },
+  {
+   "start": 185.07,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Quick recap",
+   "eyebrow": "Section 06",
+   "numeral": "",
+   "section": 5
+  },
+  {
+   "start": 188.3,
+   "duration": 5.7,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Find weak section"
+    },
+    {
+     "label": "Daily blocks"
+    },
+    {
+     "label": "Two full mocks"
+    },
+    {
+     "label": "Avoid the trap"
+    }
+   ]
+  },
+  {
+   "start": 194.5,
+   "duration": 9.8,
+   "type": "poll_prompt",
+   "text": "Which section scares you most?",
+   "eyebrow": "Tell me in the comments",
+   "items": [
+    {
+     "label": "Quant",
+     "value": 40
+    },
+    {
+     "label": "Reasoning",
+     "value": 35
+    },
+    {
+     "label": "Verbal",
+     "value": 25
+    }
+   ]
+  },
+  {
+   "start": 204.9,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 11.8,
+   "index": 0
+  },
+  {
+   "start": 11.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "?",
+    "label": "one trap, kept for the end"
+   },
+   "end": 20.71,
+   "index": 1
+  },
+  {
+   "start": 20.71,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 25.5,
+   "index": 2
+  },
+  {
+   "start": 25.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "1ST FILTER",
+    "label": "a timed test cuts the list"
+   },
+   "end": 35.73,
+   "index": 3
+  },
+  {
+   "start": 35.73,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "EACH SECTION",
+    "label": "has its own cut-off"
+   },
+   "end": 39.31,
+   "index": 4
+  },
+  {
+   "start": 39.31,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 OF 3",
+    "label": "is not enough"
+   },
+   "end": 48.06,
+   "index": 5
+  },
+  {
+   "start": 48.06,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 52.38,
+   "index": 6
+  },
+  {
+   "start": 52.38,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 56.3,
+   "index": 7
+  },
+  {
+   "start": 56.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "1 TIMED TEST",
+    "label": "one sitting, no peeking"
+   },
+   "end": 66.3,
+   "index": 8
+  },
+  {
+   "start": 66.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 REASONS",
+    "label": "for every miss"
+   },
+   "end": 70.79,
+   "index": 9
+  },
+  {
+   "start": 70.79,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 76.83,
+   "index": 10
+  },
+  {
+   "start": 76.83,
+   "kind": "broll",
+   "src": "assets/broll/study-woman.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 85.2,
+   "index": 11
+  },
+  {
+   "start": 85.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MEENA",
+    "label": "sample story, not a real person"
+   },
+   "end": 89.48,
+   "index": 12
+  },
+  {
+   "start": 89.48,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 93.27,
+   "index": 13
+  },
+  {
+   "start": 93.27,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "45 · 30 · 15",
+    "label": "minutes a day, sample plan"
+   },
+   "end": 101.71,
+   "index": 14
+  },
+  {
+   "start": 101.71,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "25 DAYS",
+    "label": "short daily blocks"
+   },
+   "end": 111.95,
+   "index": 15
+  },
+  {
+   "start": 111.95,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TIMER ON",
+    "label": "fixed time per question"
+   },
+   "end": 121.38,
+   "index": 16
+  },
+  {
+   "start": 121.38,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 124.5,
+   "index": 17
+  },
+  {
+   "start": 124.5,
+   "kind": "broll",
+   "src": "assets/broll/laptop-form.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 132.5,
+   "index": 18
+  },
+  {
+   "start": 132.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 139.3,
+   "index": 19
+  },
+  {
+   "start": 139.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 143.95,
+   "index": 20
+  },
+  {
+   "start": 143.95,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MARKS",
+    "label": "not pride"
+   },
+   "end": 148.59,
+   "index": 21
+  },
+  {
+   "start": 148.59,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 156.8,
+   "index": 22
+  },
+  {
+   "start": 156.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 160.5,
+   "index": 23
+  },
+  {
+   "start": 160.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 STUCK",
+    "label": "costs three easy ones"
+   },
+   "end": 167.04,
+   "index": 24
+  },
+  {
+   "start": 167.04,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 173.34,
+   "index": 25
+  },
+  {
+   "start": 173.34,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NEGATIVE MARKS?",
+    "label": "read the rules first"
+   },
+   "end": 178.5,
+   "index": 26
+  },
+  {
+   "start": 178.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 182.6,
+   "index": 27
+  },
+  {
+   "start": 182.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STRONG",
+    "label": "sections carry the rest"
+   },
+   "end": 185.07,
+   "index": 28
+  },
+  {
+   "start": 185.07,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 194.22,
+   "index": 29
+  },
+  {
+   "start": 194.22,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 204.55,
+   "index": 30
+  },
+  {
+   "start": 204.55,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 208.93,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}
