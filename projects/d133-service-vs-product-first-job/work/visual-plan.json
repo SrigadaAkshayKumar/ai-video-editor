@@ -1,0 +1,799 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.55,
+   "type": "title_slide",
+   "text": "Service or product?",
+   "eyebrow": "Crack IT · Day 133",
+   "style_hint": "3 questions before your first job"
+  },
+  {
+   "start": 4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Two offers",
+   "side": "right"
+  },
+  {
+   "start": 7.8,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Your first tech job",
+   "side": "left"
+  },
+  {
+   "start": 15.7,
+   "duration": 5.2,
+   "type": "flow_diagram",
+   "text": "3 questions",
+   "items": [
+    {
+     "label": "What will I do?"
+    },
+    {
+     "label": "How will I grow?"
+    },
+    {
+     "label": "Next job?",
+     "sublabel": "the one few ask"
+    }
+   ]
+  },
+  {
+   "start": 21.75,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The plain meaning",
+   "eyebrow": "Section 01",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 25.9,
+   "duration": 15.6,
+   "type": "data_table",
+   "text": "Service vs product",
+   "columns": [
+    "",
+    "Service",
+    "Product"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Builds for",
+      "Other companies",
+      "Its own users"
+     ],
+     "at": 0.6
+    },
+    {
+     "cells": [
+      "Work on",
+      "Client projects",
+      "One product"
+     ],
+     "at": 3.2
+    },
+    {
+     "cells": [
+      "Team",
+      "Many domains",
+      "Deep ownership"
+     ],
+     "at": 7.4
+    }
+   ],
+   "footer": "General pattern, not a rule",
+   "footer_at": 11.5
+  },
+  {
+   "start": 42.1,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Pattern, not a rule",
+   "side": "right"
+  },
+  {
+   "start": 45.6,
+   "duration": 4.9,
+   "type": "side_note",
+   "text": "Strong teams and dull work exist on both sides",
+   "side": "left"
+  },
+  {
+   "start": 50.9,
+   "duration": 3.3,
+   "type": "big_statement",
+   "text": "Judge the role.",
+   "eyebrow": "role"
+  },
+  {
+   "start": 54.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "First year?",
+   "eyebrow": "Question 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 58.2,
+   "duration": 6.7,
+   "type": "checklist",
+   "side": "right",
+   "text": "Ask for the role",
+   "items": [
+    {
+     "label": "Code?",
+     "state": "yes"
+    },
+    {
+     "label": "Test?",
+     "state": "yes"
+    },
+    {
+     "label": "Live support?",
+     "state": "yes"
+    },
+    {
+     "label": "Training?",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 65.2,
+   "duration": 4.6,
+   "type": "keyword_chip",
+   "text": "New work or maintenance?",
+   "side": "left"
+  },
+  {
+   "start": 70.2,
+   "duration": 5.5,
+   "type": "keyword_chip",
+   "text": "Service: depends on client",
+   "side": "right"
+  },
+  {
+   "start": 76.1,
+   "duration": 5.1,
+   "type": "side_note",
+   "text": "Many tools, or very little",
+   "side": "left"
+  },
+  {
+   "start": 81.8,
+   "duration": 7.7,
+   "type": "comparison",
+   "side": "right",
+   "text": "First year",
+   "left": {
+    "label": "Service",
+    "text": "Project depends on the client"
+   },
+   "right": {
+    "label": "Product",
+    "text": "One product, go deep"
+   }
+  },
+  {
+   "start": 90.4,
+   "duration": 5.8,
+   "type": "big_statement",
+   "text": "A vague answer is an answer.",
+   "eyebrow": "vague"
+  },
+  {
+   "start": 96.85,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "How will I grow?",
+   "eyebrow": "Question 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 101.1,
+   "duration": 4.1,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Growth means",
+   "items": [
+    {
+     "label": "What you learn"
+    },
+    {
+     "label": "Who you learn from"
+    },
+    {
+     "label": "How your role changes"
+    }
+   ]
+  },
+  {
+   "start": 105.4,
+   "duration": 9.2,
+   "type": "flow_diagram",
+   "text": "Ask about the path",
+   "items": [
+    {
+     "label": "Training"
+    },
+    {
+     "label": "Mentor"
+    },
+    {
+     "label": "First role"
+    },
+    {
+     "label": "Bigger role"
+    }
+   ]
+  },
+  {
+   "start": 114.9,
+   "duration": 9,
+   "type": "data_table",
+   "text": "Typical pattern",
+   "columns": [
+    "",
+    "Service",
+    "Product"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Training",
+      "Structured",
+      "Hands-on"
+     ],
+     "at": 0.4
+    },
+    {
+     "cells": [
+      "Levels",
+      "Clear",
+      "Looser"
+     ],
+     "at": 3.2
+    },
+    {
+     "cells": [
+      "Ownership",
+      "Later",
+      "Early"
+     ],
+     "at": 5.4
+    }
+   ],
+   "footer": "Often, not always",
+   "footer_at": 7.2
+  },
+  {
+   "start": 124.1,
+   "duration": 4.1,
+   "type": "big_statement",
+   "text": "Neither is better.",
+   "eyebrow": "Neither"
+  },
+  {
+   "start": 128.5,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Structure or building?",
+   "side": "left"
+  },
+  {
+   "start": 132.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Next job?",
+   "eyebrow": "Question 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 137.4,
+   "duration": 11.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "Show after 1-2 years",
+   "items": [
+    {
+     "label": "Project to explain",
+     "state": "yes"
+    },
+    {
+     "label": "Skill in demand",
+     "state": "yes"
+    },
+    {
+     "label": "Name recruiters know",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 151.6,
+   "duration": 7.8,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "The paper side",
+   "items": [
+    {
+     "label": "Service bond"
+    },
+    {
+     "label": "Notice period"
+    },
+    {
+     "label": "Joining bonus repayment"
+    }
+   ]
+  },
+  {
+   "start": 159.8,
+   "duration": 5.5,
+   "type": "side_note",
+   "text": "Heavy bond + vague role = trap",
+   "side": "right"
+  },
+  {
+   "start": 165.8,
+   "duration": 5.2,
+   "type": "quote_pull",
+   "text": "Which job leaves me stronger and freer in two years?",
+   "eyebrow": "Ask this"
+  },
+  {
+   "start": 172.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Do this now",
+   "eyebrow": "Section 05",
+   "numeral": "",
+   "section": 4
+  },
+  {
+   "start": 176.3,
+   "duration": 4.1,
+   "type": "flow_diagram",
+   "text": "Your page",
+   "items": [
+    {
+     "label": "3 questions"
+    },
+    {
+     "label": "Your answers"
+    },
+    {
+     "label": "Mark assumed"
+    }
+   ]
+  },
+  {
+   "start": 181,
+   "duration": 8.4,
+   "type": "checklist",
+   "side": "right",
+   "text": "Fill the gaps",
+   "items": [
+    {
+     "label": "Ask the recruiter",
+     "state": "yes"
+    },
+    {
+     "label": "Ask a recent joiner",
+     "state": "yes"
+    },
+    {
+     "label": "Keep it short, polite",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 189.8,
+   "duration": 3.1,
+   "type": "quote_pull",
+   "text": "Hi, what does the first year look like in this role?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 193.1,
+   "duration": 2.3,
+   "type": "big_statement",
+   "text": "Not just the package.",
+   "eyebrow": "package"
+  },
+  {
+   "start": 195.8,
+   "duration": 6.8,
+   "type": "side_note",
+   "text": "Clear role beats a bigger number",
+   "side": "right"
+  },
+  {
+   "start": 203.5,
+   "duration": 8.5,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Sum up: ask",
+   "items": [
+    {
+     "label": "What will I do?"
+    },
+    {
+     "label": "How will I grow?"
+    },
+    {
+     "label": "What is my next move?"
+    }
+   ]
+  },
+  {
+   "start": 213.2,
+   "duration": 4.1,
+   "type": "poll_prompt",
+   "text": "Service or product? Why?",
+   "eyebrow": "Tell me in the comments",
+   "items": [
+    {
+     "label": "Service",
+     "value": 50
+    },
+    {
+     "label": "Product",
+     "value": 50
+    },
+    {
+     "label": "Confused",
+     "value": 30
+    }
+   ]
+  },
+  {
+   "start": 217.6,
+   "duration": 3.3,
+   "type": "quote_pull",
+   "text": "Subscribe to Crack IT",
+   "eyebrow": "Like · Subscribe"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/corridor.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 12,
+   "index": 0
+  },
+  {
+   "start": 12,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 QUESTIONS",
+    "label": "which job suits you"
+   },
+   "end": 21.4,
+   "index": 1
+  },
+  {
+   "start": 21.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 28.8,
+   "index": 2
+  },
+  {
+   "start": 28.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CLIENT PROJECTS",
+    "label": "service company"
+   },
+   "end": 33,
+   "index": 3
+  },
+  {
+   "start": 33,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ONE PRODUCT",
+    "label": "product company"
+   },
+   "end": 41.6,
+   "index": 4
+  },
+  {
+   "start": 41.6,
+   "kind": "broll",
+   "src": "assets/broll/office-team.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 50.67,
+   "index": 5
+  },
+  {
+   "start": 50.67,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THE ROLE",
+    "label": "not the label"
+   },
+   "end": 54.3,
+   "index": 6
+  },
+  {
+   "start": 54.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 58.1,
+   "index": 7
+  },
+  {
+   "start": 58.1,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "FIRST YEAR",
+    "label": "what will I do?"
+   },
+   "end": 65,
+   "index": 8
+  },
+  {
+   "start": 65,
+   "kind": "broll",
+   "src": "assets/broll/keyboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 75.9,
+   "index": 9
+  },
+  {
+   "start": 75.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MANY TOOLS",
+    "label": "or very little"
+   },
+   "end": 81.5,
+   "index": 10
+  },
+  {
+   "start": 81.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE PRODUCT",
+    "label": "go deep"
+   },
+   "end": 90.2,
+   "index": 11
+  },
+  {
+   "start": 90.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "VAGUE?",
+    "label": "that is an answer"
+   },
+   "end": 96.77,
+   "index": 12
+  },
+  {
+   "start": 96.77,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 101.1,
+   "index": 13
+  },
+  {
+   "start": 101.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LEARN",
+    "label": "who from, how you move"
+   },
+   "end": 105.3,
+   "index": 14
+  },
+  {
+   "start": 105.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "GROW",
+    "label": "learn, mentor, move up"
+   },
+   "end": 114.9,
+   "index": 15
+  },
+  {
+   "start": 114.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STRUCTURE",
+    "label": "or ownership"
+   },
+   "end": 124,
+   "index": 16
+  },
+  {
+   "start": 124,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "NEITHER IS BETTER",
+    "label": "it depends how you learn"
+   },
+   "end": 132.6,
+   "index": 17
+  },
+  {
+   "start": 132.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 137.4,
+   "index": 18
+  },
+  {
+   "start": 137.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NEXT JOB",
+    "label": "what you can show"
+   },
+   "end": 144.8,
+   "index": 19
+  },
+  {
+   "start": 144.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "A NAME",
+    "label": "recruiters recognise"
+   },
+   "end": 151.4,
+   "index": 20
+  },
+  {
+   "start": 151.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THE PAPER SIDE",
+    "label": "bond, notice, repayment"
+   },
+   "end": 159.5,
+   "index": 21
+  },
+  {
+   "start": 159.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "A TRAP",
+    "label": "heavy bond + vague role"
+   },
+   "end": 165.6,
+   "index": 22
+  },
+  {
+   "start": 165.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STRONGER + FREER",
+    "label": "in two years"
+   },
+   "end": 172.2,
+   "index": 23
+  },
+  {
+   "start": 172.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 176.3,
+   "index": 24
+  },
+  {
+   "start": 176.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WRITE IT DOWN",
+    "label": "3 questions, 3 answers"
+   },
+   "end": 181,
+   "index": 25
+  },
+  {
+   "start": 181,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "FILL GAPS",
+    "label": "short, polite message"
+   },
+   "end": 189.8,
+   "index": 26
+  },
+  {
+   "start": 189.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "KEEP IT SHORT",
+    "label": "and respectful"
+   },
+   "end": 195.5,
+   "index": 27
+  },
+  {
+   "start": 195.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CLEAR ROLE",
+    "label": "beats a bigger number"
+   },
+   "end": 203.2,
+   "index": 28
+  },
+  {
+   "start": 203.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 209.3,
+   "index": 29
+  },
+  {
+   "start": 209.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "DO · GROW · NEXT",
+    "label": "the choice gets clearer"
+   },
+   "end": 213.1,
+   "index": 30
+  },
+  {
+   "start": 213.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 221.07,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}
