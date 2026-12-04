@@ -1,0 +1,106 @@
+{
+  "name": "d157-phone-screening-call",
+  "createdAt": "2026-12-04T12:26:49.885Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d157/d157-voice.wav",
+    "duration": 208.22,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d157/d157_phone_screening_call_voiceover.txt",
+    "words": 705,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Prepare",
+    "Keep",
+    "Write",
+    "Recruiters",
+    "Ravi",
+    "Thank"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 17.8,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T12:28:29.649Z",
+      "words": 705,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T12:28:35.007Z",
+      "segments": 16,
+      "kept": 203.2
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:50:09.606Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:50:09.710Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:50:09.740Z",
+      "groups": 187
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T12:53:31.520Z",
+      "music": 0,
+      "sfx": 17
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:56:08.893Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/output/final-16x9.mp4",
+      "duration": 213.205
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.991443,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/work/cleancut.wav",
+    "duration": 203.2,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
