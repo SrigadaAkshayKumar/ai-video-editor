@@ -1,0 +1,624 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.45,
+   "type": "title_slide",
+   "text": "Pair programming?",
+   "eyebrow": "Crack IT · Day 149",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 4.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Someone watching",
+   "side": "right"
+  },
+  {
+   "start": 8.7,
+   "duration": 2.7,
+   "type": "side_note",
+   "text": "Fresher, first tech job",
+   "side": "left"
+  },
+  {
+   "start": 12.2,
+   "duration": 7.4,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Prepare"
+    },
+    {
+     "label": "Think aloud, ask why"
+    },
+    {
+     "label": "Close the loop"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 20.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What it really is",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 24,
+   "duration": 7.2,
+   "type": "comparison",
+   "side": "left",
+   "text": "Two roles, then swap",
+   "left": {
+    "label": "Driver",
+    "text": "Types"
+   },
+   "right": {
+    "label": "Navigator",
+    "text": "Thinks, asks"
+   }
+  },
+  {
+   "start": 32.2,
+   "duration": 3.6,
+   "type": "quote_pull",
+   "text": "Not an exam. A look inside how they think.",
+   "eyebrow": "Pair programming"
+  },
+  {
+   "start": 36.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Most stay silent",
+   "side": "right"
+  },
+  {
+   "start": 40.4,
+   "duration": 4.8,
+   "type": "progress_ring",
+   "side": "left",
+   "text": "Understand about half",
+   "value": 50
+  },
+  {
+   "start": 45.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: Prepare",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 49.6,
+   "duration": 7.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "Before the session",
+   "items": [
+    {
+     "label": "Read the ticket",
+     "state": "yes"
+    },
+    {
+     "label": "Run the code",
+     "state": "yes"
+    },
+    {
+     "label": "Write 2 things tried",
+     "state": "yes"
+    },
+    {
+     "label": "Write 1 doubt",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 59,
+   "duration": 8,
+   "type": "bar_chart",
+   "side": "left",
+   "text": "Minutes in the session",
+   "items": [
+    {
+     "label": "I tried two things",
+     "value": 20
+    },
+    {
+     "label": "I do not know",
+     "value": 60
+    }
+   ]
+  },
+  {
+   "start": 67.8,
+   "duration": 6.8,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Open before the call",
+   "items": [
+    {
+     "label": "Editor"
+    },
+    {
+     "label": "Terminal"
+    },
+    {
+     "label": "Notes"
+    }
+   ]
+  },
+  {
+   "start": 76,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: Think aloud",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 81.2,
+   "duration": 4.7,
+   "type": "quote_pull",
+   "text": "I am searching for this function, because the error mentions it.",
+   "eyebrow": "Say it out loud"
+  },
+  {
+   "start": 86.3,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Fix thinking early",
+   "side": "left"
+  },
+  {
+   "start": 89.6,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "Do not just watch",
+   "side": "right"
+  },
+  {
+   "start": 92.6,
+   "duration": 3.8,
+   "type": "quote_pull",
+   "text": "Why did you check the log first?",
+   "eyebrow": "Ask why"
+  },
+  {
+   "start": 96.8,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Not rude. The whole point.",
+   "side": "left"
+  },
+  {
+   "start": 101.7,
+   "duration": 4.9,
+   "type": "quote_pull",
+   "text": "Can you go slower on this part? I want to note it.",
+   "eyebrow": "Too fast? Say so"
+  },
+  {
+   "start": 107.4,
+   "duration": 5.4,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "A good note has",
+   "items": [
+    {
+     "label": "The command"
+    },
+    {
+     "label": "The reason"
+    }
+   ]
+  },
+  {
+   "start": 113.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Three mistakes",
+   "eyebrow": "Before step 3",
+   "numeral": "",
+   "section": 3
+  },
+  {
+   "start": 116.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "1 · Agreeing to all",
+   "side": "right"
+  },
+  {
+   "start": 120.2,
+   "duration": 3.6,
+   "type": "quote_pull",
+   "text": "Okay, without understanding, is the costliest word.",
+   "eyebrow": "Mistake one"
+  },
+  {
+   "start": 124.3,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "2 · Copying blindly",
+   "side": "left"
+  },
+  {
+   "start": 128.2,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Same problem, stuck again",
+   "side": "right"
+  },
+  {
+   "start": 131.7,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "3 · Silent takeover",
+   "side": "right"
+  },
+  {
+   "start": 135.1,
+   "duration": 3.8,
+   "type": "big_statement",
+   "text": "Ask for the keyboard once.",
+   "eyebrow": "keyboard"
+  },
+  {
+   "start": 139.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: Close the loop",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 4
+  },
+  {
+   "start": 143.3,
+   "duration": 6.7,
+   "type": "timeline",
+   "side": "right",
+   "text": "Within one hour",
+   "current": 1,
+   "items": [
+    {
+     "label": "Session"
+    },
+    {
+     "label": "Message",
+     "sublabel": "within 1 hour"
+    },
+    {
+     "label": "Fix"
+    },
+    {
+     "label": "Pull request"
+    }
+   ]
+  },
+  {
+   "start": 150.3,
+   "duration": 6,
+   "type": "quote_pull",
+   "text": "Thanks for the session. I will fix the remaining test today.",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 156.8,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Then actually do it",
+   "side": "left"
+  },
+  {
+   "start": 160.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Time used well",
+   "side": "right"
+  },
+  {
+   "start": 164.4,
+   "duration": 5.2,
+   "type": "side_note",
+   "text": "Ask in the same message",
+   "side": "left"
+  },
+  {
+   "start": 170.1,
+   "duration": 5.7,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Prepare",
+     "sublabel": "10 minutes"
+    },
+    {
+     "label": "Think aloud",
+     "sublabel": "ask why"
+    },
+    {
+     "label": "Close the loop",
+     "sublabel": "within 1 hour"
+    }
+   ]
+  },
+  {
+   "start": 176.4,
+   "duration": 6,
+   "type": "quote_pull",
+   "text": "Have you paired with a senior yet?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 182.9,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "What confused you?",
+   "side": "left"
+  },
+  {
+   "start": 186.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/focus.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 11.8,
+   "index": 0
+  },
+  {
+   "start": 11.8,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 20.4,
+   "index": 1
+  },
+  {
+   "start": 20.4,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 3,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 32,
+   "index": 2
+  },
+  {
+   "start": 32,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 36,
+   "index": 3
+  },
+  {
+   "start": 36,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 45.7,
+   "index": 4
+  },
+  {
+   "start": 45.7,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 57.4,
+   "index": 5
+  },
+  {
+   "start": 57.4,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 68,
+   "index": 6
+  },
+  {
+   "start": 68,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "10 MIN",
+    "label": "prepare before the call"
+   },
+   "end": 76,
+   "index": 7
+  },
+  {
+   "start": 76,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 89,
+   "index": 8
+  },
+  {
+   "start": 89,
+   "kind": "broll",
+   "src": "assets/broll/senior.mp4",
+   "media_start": 0,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 100,
+   "index": 9
+  },
+  {
+   "start": 100,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ASK WHY",
+    "label": "the whole reason it exists"
+   },
+   "end": 107,
+   "index": 10
+  },
+  {
+   "start": 107,
+   "kind": "broll",
+   "src": "assets/broll/handnote.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 113.3,
+   "index": 11
+  },
+  {
+   "start": 113.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 120,
+   "index": 12
+  },
+  {
+   "start": 120,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "OKAY?",
+    "label": "the costliest word"
+   },
+   "end": 124,
+   "index": 13
+  },
+  {
+   "start": 124,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COPY-PASTE",
+    "label": "without knowing why"
+   },
+   "end": 131.5,
+   "index": 14
+  },
+  {
+   "start": 131.5,
+   "kind": "broll",
+   "src": "assets/broll/hands.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 139.2,
+   "index": 15
+  },
+  {
+   "start": 139.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 143,
+   "index": 16
+  },
+  {
+   "start": 143,
+   "kind": "broll",
+   "src": "assets/broll/focus.mp4",
+   "media_start": 22,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 155.5,
+   "index": 17
+  },
+  {
+   "start": 155.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 HOUR",
+    "label": "then send the pull request"
+   },
+   "end": 164,
+   "index": 18
+  },
+  {
+   "start": 164,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 170,
+   "index": 19
+  },
+  {
+   "start": 170,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RECAP",
+    "label": "prepare · ask why · close the loop"
+   },
+   "end": 176.1,
+   "index": 20
+  },
+  {
+   "start": 176.1,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 18,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 186.6,
+   "index": 21
+  },
+  {
+   "start": 186.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "comment · like · subscribe"
+   },
+   "end": 190.43,
+   "index": 22
+  }
+ ],
+ "camera_moves": []
+}

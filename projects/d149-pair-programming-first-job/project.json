@@ -1,0 +1,102 @@
+{
+  "name": "d149-pair-programming-first-job",
+  "createdAt": "2026-12-04T12:14:00.889Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d149-pair-programming-first-job/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d149/d149-voice.wav",
+    "duration": 195.960042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d149-pair-programming-first-job/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d149/d149_pair_programming_first_job_voiceover.txt",
+    "words": 659,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d149-pair-programming-first-job/source/screen-script.md"
+  },
+  "language": "en",
+  "keyterms": [
+    "Prepare",
+    "Ask",
+    "Close"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.02,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T12:17:35.103Z",
+      "words": 659,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T12:17:40.621Z",
+      "segments": 18,
+      "kept": 190.433
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:38:03.608Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d149-pair-programming-first-job/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:38:14.818Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:38:14.846Z",
+      "groups": 182
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T12:38:22.089Z",
+      "music": 0,
+      "sfx": 17
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T12:40:55.003Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d149-pair-programming-first-job/output/final-16x9.mp4",
+      "duration": 200.461
+    }
+  },
+  "detectedLanguage": {
+    "code": "eng",
+    "probability": null
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d149-pair-programming-first-job/work/cleancut.wav",
+    "duration": 190.426875,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
