@@ -1,0 +1,673 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.55,
+   "type": "title_slide",
+   "text": "Write a document?",
+   "eyebrow": "Crack IT · Day 150",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 4,
+   "duration": 1.5,
+   "type": "keyword_chip",
+   "text": "Boring page?",
+   "side": "right"
+  },
+  {
+   "start": 6.2,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "Fresher, first tech job",
+   "side": "left"
+  },
+  {
+   "start": 9.2,
+   "duration": 5.6,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Know the reader"
+    },
+    {
+     "label": "Do it, write it"
+    },
+    {
+     "label": "Test it"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 15.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why you?",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 19,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "You remember last week",
+   "side": "right"
+  },
+  {
+   "start": 22.4,
+   "duration": 6.4,
+   "type": "comparison",
+   "side": "left",
+   "text": "Two kinds of page",
+   "left": {
+    "label": "Long page",
+    "text": "Nobody reads"
+   },
+   "right": {
+    "label": "Short page",
+    "text": "One job done"
+   }
+  },
+  {
+   "start": 29.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Out of date fast",
+   "side": "right"
+  },
+  {
+   "start": 33.4,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "No project history first",
+   "side": "left"
+  },
+  {
+   "start": 36.4,
+   "duration": 2.8,
+   "type": "big_statement",
+   "text": "One page. One job.",
+   "eyebrow": "Your goal"
+  },
+  {
+   "start": 39.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: Reader and job",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 43.2,
+   "duration": 7.4,
+   "type": "checklist",
+   "side": "right",
+   "text": "Answer first",
+   "items": [
+    {
+     "label": "Who will read this?",
+     "state": "yes"
+    },
+    {
+     "label": "What can they do after?",
+     "state": "yes"
+    },
+    {
+     "label": "One line at the top",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 51,
+   "duration": 5,
+   "type": "quote_pull",
+   "text": "How to set up the project",
+   "eyebrow": "Sample page title"
+  },
+  {
+   "start": 56.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Goal in one line",
+   "side": "left"
+  },
+  {
+   "start": 60,
+   "duration": 5.4,
+   "type": "quote_pull",
+   "text": "Who will use this document, and for what?",
+   "eyebrow": "Ask your manager"
+  },
+  {
+   "start": 66.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Cut what does not help",
+   "side": "right"
+  },
+  {
+   "start": 70,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Tired, in a hurry reader",
+   "side": "left"
+  },
+  {
+   "start": 74,
+   "duration": 5.2,
+   "type": "progress_ring",
+   "side": "right",
+   "text": "Can they still finish?",
+   "value": 100
+  },
+  {
+   "start": 79.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: Do it first",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 83.5,
+   "duration": 6.1,
+   "type": "flow_diagram",
+   "text": "Do, write, check",
+   "items": [
+    {
+     "label": "Do",
+     "sublabel": "the task"
+    },
+    {
+     "label": "Write",
+     "sublabel": "each step"
+    },
+    {
+     "label": "Check",
+     "sublabel": "it works"
+    }
+   ]
+  },
+  {
+   "start": 90.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Memory skips steps",
+   "side": "left"
+  },
+  {
+   "start": 93.6,
+   "duration": 8,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Numbered steps",
+   "items": [
+    {
+     "label": "Open"
+    },
+    {
+     "label": "Run"
+    },
+    {
+     "label": "Check"
+    }
+   ],
+   "current_step": 0
+  },
+  {
+   "start": 102.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Exact command, exact menu",
+   "side": "left"
+  },
+  {
+   "start": 105.8,
+   "duration": 5,
+   "type": "side_note",
+   "text": "Show what they should see",
+   "side": "right"
+  },
+  {
+   "start": 111.2,
+   "duration": 3.2,
+   "type": "quote_pull",
+   "text": "Write the error and the fix",
+   "eyebrow": "Best habit"
+  },
+  {
+   "start": 114.6,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Never paste secrets",
+   "side": "right"
+  },
+  {
+   "start": 117,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: Test it",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 120.2,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Sit quietly. Watch.",
+   "side": "right"
+  },
+  {
+   "start": 123.8,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Stuck = missing line",
+   "side": "left"
+  },
+  {
+   "start": 127,
+   "duration": 4.6,
+   "type": "stat_trio",
+   "text": "The test",
+   "items": [
+    {
+     "value": 30,
+     "label": "minutes"
+    },
+    {
+     "value": 1,
+     "label": "teammate"
+    },
+    {
+     "value": 0,
+     "label": "explaining"
+    }
+   ]
+  },
+  {
+   "start": 132.1,
+   "duration": 9.1,
+   "type": "timeline",
+   "side": "right",
+   "text": "Give it a home",
+   "current": 2,
+   "items": [
+    {
+     "label": "Write"
+    },
+    {
+     "label": "Test"
+    },
+    {
+     "label": "Publish"
+    }
+   ]
+  },
+  {
+   "start": 141.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Name and date at the bottom",
+   "side": "left"
+  },
+  {
+   "start": 146,
+   "duration": 3,
+   "type": "side_note",
+   "text": "5 minutes to update",
+   "side": "right"
+  },
+  {
+   "start": 149.2,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "Correct beats perfect.",
+   "eyebrow": "Keep it alive"
+  },
+  {
+   "start": 152.6,
+   "duration": 7.2,
+   "type": "quote_pull",
+   "text": "Ask that person. They wrote the guide.",
+   "eyebrow": "Example"
+  },
+  {
+   "start": 160.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Sum up",
+   "eyebrow": "Recap",
+   "numeral": "",
+   "section": 4
+  },
+  {
+   "start": 163.8,
+   "duration": 6.2,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Reader",
+     "sublabel": "one job"
+    },
+    {
+     "label": "Do it",
+     "sublabel": "write as you go"
+    },
+    {
+     "label": "Test it",
+     "sublabel": "give it a home"
+    }
+   ]
+  },
+  {
+   "start": 170.6,
+   "duration": 6,
+   "type": "quote_pull",
+   "text": "What was hardest to write?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 177.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Like and subscribe",
+   "side": "left"
+  },
+  {
+   "start": 180.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 5.7,
+   "index": 0
+  },
+  {
+   "start": 5.7,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 11.2,
+   "index": 1
+  },
+  {
+   "start": 11.2,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 15.32,
+   "index": 2
+  },
+  {
+   "start": 15.32,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 24.8,
+   "index": 3
+  },
+  {
+   "start": 24.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 MONTHS",
+    "label": "then out of date"
+   },
+   "end": 33,
+   "index": 4
+  },
+  {
+   "start": 33,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 39.44,
+   "index": 5
+  },
+  {
+   "start": 39.44,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 1",
+    "label": "know the reader"
+   },
+   "end": 47,
+   "index": 6
+  },
+  {
+   "start": 47,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 56.3,
+   "index": 7
+  },
+  {
+   "start": 56.3,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 65.75,
+   "index": 8
+  },
+  {
+   "start": 65.75,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 PAGE",
+    "label": "one reader, one job"
+   },
+   "end": 73,
+   "index": 9
+  },
+  {
+   "start": 73,
+   "kind": "broll",
+   "src": "assets/broll/tired.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 79.62,
+   "index": 10
+  },
+  {
+   "start": 79.62,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 2",
+    "label": "do it, then write it"
+   },
+   "end": 85.2,
+   "index": 11
+  },
+  {
+   "start": 85.2,
+   "kind": "broll",
+   "src": "assets/broll/codeblur.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 93.3,
+   "index": 12
+  },
+  {
+   "start": 93.3,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 3,
+   "motion": "pan_left",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 102,
+   "index": 13
+  },
+  {
+   "start": 102,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "FIX",
+    "label": "write the error and the fix"
+   },
+   "end": 110,
+   "index": 14
+  },
+  {
+   "start": 110,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 116.78,
+   "index": 15
+  },
+  {
+   "start": 116.78,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 126,
+   "index": 16
+  },
+  {
+   "start": 126,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "30 MIN",
+    "label": "one test, one rough page → useful"
+   },
+   "end": 131.89,
+   "index": 17
+  },
+  {
+   "start": 131.89,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 142,
+   "index": 18
+  },
+  {
+   "start": 142,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 145.6,
+   "index": 19
+  },
+  {
+   "start": 145.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 MIN",
+    "label": "to update your page"
+   },
+   "end": 152.2,
+   "index": 20
+  },
+  {
+   "start": 152.2,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 160.3,
+   "index": 21
+  },
+  {
+   "start": 160.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RECAP",
+    "label": "reader · do it · test it"
+   },
+   "end": 168.5,
+   "index": 22
+  },
+  {
+   "start": 168.5,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 177,
+   "index": 23
+  },
+  {
+   "start": 177,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "comment · like · subscribe"
+   },
+   "end": 183.17,
+   "index": 24
+  }
+ ],
+ "camera_moves": []
+}
