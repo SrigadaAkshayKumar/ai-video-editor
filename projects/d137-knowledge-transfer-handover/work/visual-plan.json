@@ -1,0 +1,764 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "Senior leaving?",
+   "eyebrow": "Crack IT · Day 137",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 3.6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Take over his work",
+   "side": "right"
+  },
+  {
+   "start": 6.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Inside: scared",
+   "side": "left"
+  },
+  {
+   "start": 9.2,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Every question lands on you",
+   "side": "right"
+  },
+  {
+   "start": 13.9,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "3 steps, 3rd protects you",
+   "side": "left"
+  },
+  {
+   "start": 17.2,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "When it breaks later",
+   "side": "right"
+  },
+  {
+   "start": 20.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why handovers go wrong",
+   "eyebrow": "Context",
+   "numeral": "?",
+   "section": 0
+  },
+  {
+   "start": 24,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "His mind: next company",
+   "side": "right"
+  },
+  {
+   "start": 27.5,
+   "duration": 7.8,
+   "type": "comparison",
+   "side": "right",
+   "text": "Handover reality",
+   "left": {
+    "label": "What the senior says",
+    "text": "You will understand when you see it"
+   },
+   "right": {
+    "label": "What you need",
+    "text": "Steps, access, who to call"
+   }
+  },
+  {
+   "start": 35.7,
+   "duration": 2.5,
+   "type": "side_note",
+   "text": "Trap: nodding, writing nothing",
+   "side": "left"
+  },
+  {
+   "start": 38.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Job fails at night",
+   "side": "right"
+  },
+  {
+   "start": 41.8,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Owner now: you",
+   "side": "left"
+  },
+  {
+   "start": 45,
+   "duration": 4.2,
+   "type": "big_statement",
+   "text": "Not a lecture. Work you do.",
+   "eyebrow": "work"
+  },
+  {
+   "start": 49.5,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Pull it out of him",
+   "side": "right"
+  },
+  {
+   "start": 52.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Ask for a list first",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 56.6,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Day one",
+   "side": "right"
+  },
+  {
+   "start": 59,
+   "duration": 3.6,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "Can we list everything you handle, so I can plan the handover?"
+  },
+  {
+   "start": 62.9,
+   "duration": 8.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Write it together",
+   "items": [
+    {
+     "label": "Regular tasks",
+     "state": "yes"
+    },
+    {
+     "label": "Tools and access",
+     "state": "yes"
+    },
+    {
+     "label": "Reports expected",
+     "state": "yes"
+    },
+    {
+     "label": "People who depend",
+     "state": "yes"
+    },
+    {
+     "label": "Things that break",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 71.5,
+   "duration": 5.7,
+   "type": "timeline",
+   "side": "right",
+   "text": "How often?",
+   "items": [
+    {
+     "label": "Daily"
+    },
+    {
+     "label": "Weekly"
+    },
+    {
+     "label": "Monthly"
+    },
+    {
+     "label": "Yearly",
+     "sublabel": "risky"
+    }
+   ]
+  },
+  {
+   "start": 77.6,
+   "duration": 5,
+   "type": "side_note",
+   "text": "Trap: rare tasks, forgotten until due",
+   "side": "left"
+  },
+  {
+   "start": 83.2,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Share it with your manager",
+   "side": "right"
+  },
+  {
+   "start": 87.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "He hands over everything",
+   "side": "left"
+  },
+  {
+   "start": 91,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Do it yourself",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 94.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Watching is not learning",
+   "side": "right"
+  },
+  {
+   "start": 97.2,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Most freshers stuck",
+   "side": "left"
+  },
+  {
+   "start": 100.2,
+   "duration": 4.8,
+   "type": "flow_diagram",
+   "text": "The loop",
+   "items": [
+    {
+     "label": "He shows"
+    },
+    {
+     "label": "You do"
+    },
+    {
+     "label": "He watches"
+    },
+    {
+     "label": "You write"
+    }
+   ]
+  },
+  {
+   "start": 105.6,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Own words, exact commands",
+   "side": "right"
+  },
+  {
+   "start": 110.1,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Where the logs are",
+   "side": "left"
+  },
+  {
+   "start": 114,
+   "duration": 5.5,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Ask for every task",
+   "items": [
+    {
+     "label": "What can go wrong?"
+    },
+    {
+     "label": "How will I know?"
+    },
+    {
+     "label": "What do I do then?"
+    }
+   ]
+  },
+  {
+   "start": 120,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Finish it without help?",
+   "side": "left"
+  },
+  {
+   "start": 123.6,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Gap found while he is here",
+   "side": "right"
+  },
+  {
+   "start": 127.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Get it in writing",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 130.5,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Most freshers skip",
+   "side": "right"
+  },
+  {
+   "start": 132.6,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "One clean document",
+   "side": "left"
+  },
+  {
+   "start": 136.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Is anything missing?",
+   "side": "right"
+  },
+  {
+   "start": 140.3,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Emergency contact",
+   "side": "left"
+  },
+  {
+   "start": 143.3,
+   "duration": 6.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "Check access",
+   "items": [
+    {
+     "label": "Own login",
+     "state": "yes"
+    },
+    {
+     "label": "Not his password",
+     "state": "yes"
+    },
+    {
+     "label": "Proper access from manager",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 150,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "Trap: using his login",
+   "side": "left"
+  },
+  {
+   "start": 153.3,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Don't over-promise",
+   "side": "right"
+  },
+  {
+   "start": 156.8,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Unclear? Say it early",
+   "side": "left"
+  },
+  {
+   "start": 160.7,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Silence hurts later",
+   "side": "right"
+  },
+  {
+   "start": 165.3,
+   "duration": 6.7,
+   "type": "step_progress",
+   "side": "left",
+   "text": "The three steps",
+   "current_step": 2,
+   "items": [
+    {
+     "label": "Ask for a list"
+    },
+    {
+     "label": "Do it yourself"
+    },
+    {
+     "label": "Get it in writing"
+    }
+   ]
+  },
+  {
+   "start": 172.6,
+   "duration": 4.3,
+   "type": "big_statement",
+   "text": "Hardest part of a handover?",
+   "eyebrow": "comment"
+  },
+  {
+   "start": 177.2,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "One line, below",
+   "side": "right"
+  },
+  {
+   "start": 179.4,
+   "duration": 1.4,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "left"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8,
+   "index": 0
+  },
+  {
+   "start": 8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "HANDOVER",
+    "label": "= your responsibility"
+   },
+   "end": 13.7,
+   "index": 1
+  },
+  {
+   "start": 13.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 STEPS",
+    "label": "step 3 protects you"
+   },
+   "end": 20.32,
+   "index": 2
+  },
+  {
+   "start": 20.32,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 27.34,
+   "index": 3
+  },
+  {
+   "start": 27.34,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SKIPS",
+    "label": "the small things"
+   },
+   "end": 31.21,
+   "index": 4
+  },
+  {
+   "start": 31.21,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 35.56,
+   "index": 5
+  },
+  {
+   "start": 35.56,
+   "kind": "broll",
+   "src": "assets/broll/nightkeys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 38.27,
+   "index": 6
+  },
+  {
+   "start": 38.27,
+   "kind": "broll",
+   "src": "assets/broll/server.mp4",
+   "media_start": 2,
+   "motion": "ken_out",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 44.24,
+   "index": 7
+  },
+  {
+   "start": 44.24,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THE CATCH",
+    "label": "it is work you do"
+   },
+   "end": 52.57,
+   "index": 8
+  },
+  {
+   "start": 52.57,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 58.76,
+   "index": 9
+  },
+  {
+   "start": 58.76,
+   "kind": "broll",
+   "src": "assets/broll/pair.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 62.72,
+   "index": 10
+  },
+  {
+   "start": 62.72,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 BUCKETS",
+    "label": "everything he handles"
+   },
+   "end": 71.29,
+   "index": 11
+  },
+  {
+   "start": 71.29,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "DAILY → YEARLY",
+    "label": "mark each item"
+   },
+   "end": 77.4,
+   "index": 12
+  },
+  {
+   "start": 77.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RARE = RISK",
+    "label": "nobody remembers"
+   },
+   "end": 82.93,
+   "index": 13
+  },
+  {
+   "start": 82.93,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 90.79,
+   "index": 14
+  },
+  {
+   "start": 90.79,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 93.85,
+   "index": 15
+  },
+  {
+   "start": 93.85,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WATCH ≠ LEARN",
+    "label": "so reverse it"
+   },
+   "end": 99.83,
+   "index": 16
+  },
+  {
+   "start": 99.83,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 105.33,
+   "index": 17
+  },
+  {
+   "start": 105.33,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 109.9,
+   "index": 18
+  },
+  {
+   "start": 109.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LOGS",
+    "label": "and what normal looks like"
+   },
+   "end": 113.7,
+   "index": 19
+  },
+  {
+   "start": 113.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 QUESTIONS",
+    "label": "for every task"
+   },
+   "end": 119.76,
+   "index": 20
+  },
+  {
+   "start": 119.76,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ALONE?",
+    "label": "can you finish it yourself"
+   },
+   "end": 126.88,
+   "index": 21
+  },
+  {
+   "start": 126.88,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 132.17,
+   "index": 22
+  },
+  {
+   "start": 132.17,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 136.52,
+   "index": 23
+  },
+  {
+   "start": 136.52,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ANYTHING MISSING?",
+    "label": "senior reads it"
+   },
+   "end": 143.02,
+   "index": 24
+  },
+  {
+   "start": 143.02,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "OWN LOGIN",
+    "label": "not his password"
+   },
+   "end": 149.75,
+   "index": 25
+  },
+  {
+   "start": 149.75,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 152.99,
+   "index": 26
+  },
+  {
+   "start": 152.99,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAY IT EARLY",
+    "label": "don't over-promise"
+   },
+   "end": 160.46,
+   "index": 27
+  },
+  {
+   "start": 160.46,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE MORE SESSION",
+    "label": "is professional"
+   },
+   "end": 165.04,
+   "index": 28
+  },
+  {
+   "start": 165.04,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RECAP",
+    "label": "list · do it · write it"
+   },
+   "end": 172.18,
+   "index": 29
+  },
+  {
+   "start": 172.18,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 177.02,
+   "index": 30
+  },
+  {
+   "start": 177.02,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 180.93,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}

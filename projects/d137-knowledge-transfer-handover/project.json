@@ -1,0 +1,103 @@
+{
+  "name": "d137-knowledge-transfer-handover",
+  "createdAt": "2026-12-04T02:59:59.117Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d137-knowledge-transfer-handover/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d137/d137-voice.wav",
+    "duration": 185.4,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d137-knowledge-transfer-handover/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d137/d137_knowledge_transfer_handover_voiceover.txt",
+    "words": 652,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d137-knowledge-transfer-handover/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Ask",
+    "Write",
+    "Saying"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.1,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T03:01:54.681Z",
+      "words": 651,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T03:02:31.680Z",
+      "segments": 12,
+      "kept": 180.933
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:58:06.760Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:58:06.796Z",
+      "groups": 167
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T03:39:32.818Z",
+      "music": 0,
+      "sfx": 24
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:57:59.625Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d137-knowledge-transfer-handover/work/visuals-16x9.mp4"
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T04:02:47.357Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d137-knowledge-transfer-handover/output/final-16x9.mp4",
+      "duration": 190.954
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.98161,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d137-knowledge-transfer-handover/work/cleancut.wav",
+    "duration": 180.933167,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
