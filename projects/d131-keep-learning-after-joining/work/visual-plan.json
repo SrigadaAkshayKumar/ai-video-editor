@@ -1,0 +1,623 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.35,
+   "type": "title_slide",
+   "text": "Busy is not growing",
+   "eyebrow": "Crack IT · Day 131",
+   "style_hint": "3 steps to keep learning after joining"
+  },
+  {
+   "start": 3.9,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Busy every day, nothing new learned",
+   "side": "right"
+  },
+  {
+   "start": 7.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Stuck in year two",
+   "side": "right"
+  },
+  {
+   "start": 15.9,
+   "duration": 6.1,
+   "type": "step_progress",
+   "side": "left",
+   "text": "Three steps",
+   "current_step": 1,
+   "items": [
+    {
+     "label": "Tasks into lessons"
+    },
+    {
+     "label": "30 minutes a day"
+    },
+    {
+     "label": "Make it visible"
+    }
+   ]
+  },
+  {
+   "start": 22.45,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why learning stops",
+   "eyebrow": "Why",
+   "numeral": "",
+   "section": 1
+  },
+  {
+   "start": 25.6,
+   "duration": 10.3,
+   "type": "comparison",
+   "side": "right",
+   "text": "College vs work",
+   "left": {
+    "label": "College",
+    "text": "Syllabus, timetable, exam"
+   },
+   "right": {
+    "label": "Work",
+    "text": "Only tasks"
+   }
+  },
+  {
+   "start": 37,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Same skills, again and again",
+   "side": "right"
+  },
+  {
+   "start": 43.6,
+   "duration": 4.4,
+   "type": "number_roll",
+   "text": "Same task, repeated",
+   "value": 50,
+   "suffix": "×"
+  },
+  {
+   "start": 48.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "A new push every week",
+   "side": "right"
+  },
+  {
+   "start": 53.6,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "A plan for a tired evening",
+   "side": "left"
+  },
+  {
+   "start": 56.67,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Turn tasks into lessons",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 2
+  },
+  {
+   "start": 62.2,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "What did I not understand?",
+   "side": "right"
+  },
+  {
+   "start": 66.2,
+   "duration": 6.6,
+   "type": "quote_pull",
+   "text": "Why did the build fail only on the server?",
+   "eyebrow": "Example doubt"
+  },
+  {
+   "start": 73.7,
+   "duration": 10.3,
+   "type": "flow_diagram",
+   "text": "One doubt a week",
+   "items": [
+    {
+     "label": "Finish task"
+    },
+    {
+     "label": "Write one doubt"
+    },
+    {
+     "label": "Pick one a week"
+    },
+    {
+     "label": "Understand it"
+    }
+   ]
+  },
+  {
+   "start": 85,
+   "duration": 6.8,
+   "type": "side_note",
+   "text": "Copy, paste, move on = a borrowed fix",
+   "side": "right"
+  },
+  {
+   "start": 92.97,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "30 minutes, same time",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 3
+  },
+  {
+   "start": 96.4,
+   "duration": 5.2,
+   "type": "number_roll",
+   "text": "Every day, same time",
+   "value": 30,
+   "suffix": " min"
+  },
+  {
+   "start": 102.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "A habit needs a fixed slot",
+   "side": "right"
+  },
+  {
+   "start": 106.4,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "One topic, close to your project",
+   "side": "right"
+  },
+  {
+   "start": 110.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Learn your team's database",
+   "side": "left"
+  },
+  {
+   "start": 113.7,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Write a better test",
+   "side": "right"
+  },
+  {
+   "start": 116.8,
+   "duration": 2.2,
+   "type": "side_note",
+   "text": "Skip every new tool",
+   "side": "left"
+  },
+  {
+   "start": 119.7,
+   "duration": 12.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Check company rules",
+   "items": [
+    {
+     "label": "Company portal",
+     "state": "yes"
+    },
+    {
+     "label": "Training hours",
+     "state": "yes"
+    },
+    {
+     "label": "Ask your manager",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 132.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Make learning visible",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 4
+  },
+  {
+   "start": 136.3,
+   "duration": 5.1,
+   "type": "checklist",
+   "side": "right",
+   "text": "Five lines a month",
+   "items": [
+    {
+     "label": "What I learned",
+     "state": "yes"
+    },
+    {
+     "label": "What I used it for",
+     "state": "yes"
+    },
+    {
+     "label": "Learn next",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 143.4,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Proof at appraisal time",
+   "side": "right"
+  },
+  {
+   "start": 147.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Real interview examples",
+   "side": "left"
+  },
+  {
+   "start": 152.4,
+   "duration": 5.2,
+   "type": "side_note",
+   "text": "Share one small thing with your team",
+   "side": "right"
+  },
+  {
+   "start": 158,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Learn and explain",
+   "side": "right"
+  },
+  {
+   "start": 165,
+   "duration": 5.6,
+   "type": "quote_pull",
+   "text": "A small fix with a clear explanation beats a course you never used.",
+   "eyebrow": "Remember"
+  },
+  {
+   "start": 171.65,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "To sum up",
+   "eyebrow": "Recap",
+   "numeral": "",
+   "section": 5
+  },
+  {
+   "start": 174.8,
+   "duration": 3.15,
+   "type": "checklist",
+   "side": "right",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Tasks to lessons",
+     "state": "yes"
+    },
+    {
+     "label": "30 min a day",
+     "state": "yes"
+    },
+    {
+     "label": "Visible monthly",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 178.4,
+   "duration": 5.5,
+   "type": "big_statement",
+   "text": "What do you want to learn this month?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 184.3,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7,
+   "index": 0
+  },
+  {
+   "start": 7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BUSY",
+    "label": "is not growing"
+   },
+   "end": 10.6,
+   "index": 1
+  },
+  {
+   "start": 10.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "keep growing"
+   },
+   "end": 15.77,
+   "index": 2
+  },
+  {
+   "start": 15.77,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 2",
+    "label": "30 min a day"
+   },
+   "end": 22.45,
+   "index": 3
+  },
+  {
+   "start": 22.45,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 26.5,
+   "index": 4
+  },
+  {
+   "start": 26.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COLLEGE",
+    "label": "syllabus + exam"
+   },
+   "end": 31.84,
+   "index": 5
+  },
+  {
+   "start": 31.84,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WORK",
+    "label": "only tasks"
+   },
+   "end": 36.4,
+   "index": 6
+  },
+  {
+   "start": 36.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 42.27,
+   "index": 7
+  },
+  {
+   "start": 42.27,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "50×",
+    "label": "same task"
+   },
+   "end": 48.2,
+   "index": 8
+  },
+  {
+   "start": 48.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 56.67,
+   "index": 9
+  },
+  {
+   "start": 56.67,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 59.5,
+   "index": 10
+  },
+  {
+   "start": 59.5,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 66.2,
+   "index": 11
+  },
+  {
+   "start": 66.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 LINE",
+    "label": "per doubt"
+   },
+   "end": 73.55,
+   "index": 12
+  },
+  {
+   "start": 73.55,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 80,
+   "index": 13
+  },
+  {
+   "start": 80,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 84.5,
+   "index": 14
+  },
+  {
+   "start": 84.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COPY ≠ LEARN",
+    "label": "a borrowed fix"
+   },
+   "end": 92.97,
+   "index": 15
+  },
+  {
+   "start": 92.97,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 96.5,
+   "index": 16
+  },
+  {
+   "start": 96.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "30 MIN",
+    "label": "same time daily"
+   },
+   "end": 102,
+   "index": 17
+  },
+  {
+   "start": 102,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 106,
+   "index": 18
+  },
+  {
+   "start": 106,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 114,
+   "index": 19
+  },
+  {
+   "start": 114,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 TOPIC",
+    "label": "close to your project"
+   },
+   "end": 119.5,
+   "index": 20
+  },
+  {
+   "start": 119.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 125.8,
+   "index": 21
+  },
+  {
+   "start": 125.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 132.3,
+   "index": 22
+  },
+  {
+   "start": 132.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 136.2,
+   "index": 23
+  },
+  {
+   "start": 136.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 LINES",
+    "label": "once a month"
+   },
+   "end": 143,
+   "index": 24
+  },
+  {
+   "start": 143,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 147.6,
+   "index": 25
+  },
+  {
+   "start": 147.6,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 157.9,
+   "index": 26
+  },
+  {
+   "start": 157.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 164.9,
+   "index": 27
+  },
+  {
+   "start": 164.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 171.65,
+   "index": 28
+  },
+  {
+   "start": 171.65,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 178.05,
+   "index": 29
+  },
+  {
+   "start": 178.05,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR TURN",
+    "label": "one line below"
+   },
+   "end": 184.1,
+   "index": 30
+  },
+  {
+   "start": 184.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 186.43,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}

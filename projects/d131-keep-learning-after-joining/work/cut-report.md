@@ -1,0 +1,19 @@
+# Cut report
+
+- source 03:11.48 → clean cut 03:06.43 (2.6% removed)
+- 14 segments · keepPauseMax 0.45s · edgePad 0.08s · 30fps grid
+
+## Boundary audit
+
+- no leaks found
+
+**Fragile words on a cut (check meaning, negations especially):**
+- w651 "and" (49ms) at 03:09.16
+
+## Removed
+
+- w650–w650 [03:08.88] **stutter: and and subscribe** — "and"
+
+## Clean script (what the viewer will hear)
+
+Six months into your first job, you realize something scary. You are busy every day, but you have not learned anything new for weeks, and the freshers who notice this late are the ones who feel stuck in year two. If you are a fresher in your first tech job, or about to join, stay for the next five minutes. I will give you three steps to keep growing even when work is full, and the second step costs you only 30 minutes a day. First, while learning stops after joining in college. Learning was the job. There was a syllabus, a timetable, and an exam. At work, nobody gives you a syllabus. Your manager gives you tasks, and tasks only teach you what the task needs. So, you repeat the same small skills again and again, and it feels like progress because you are busy. Here is the catch. Doing the same task 50 times is one year of experience, repeated 50 times. Growth needs a small push in a new direction every week. The good news is that you do not need hours. You need a plan that fits into a tired evening. Step one, turn your own tasks into lessons. After you finish a task, ask yourself one question. What did I not understand while doing this? Write it down in one line. For example, why did this query run slowly? Or what does this setting really do? Or why did the build fail only on the server? Keep a simple notes file. Each week, pick one line from it and spend 20 minutes understanding it properly. This works because it is connected to real work. So, you remember it and it makes your next task faster. Be careful with one thing. Do not copy a fix from the internet and move on. If you cannot explain why it worked, you have borrowed a fix, not learned it. Step two, fix 30 minutes a day at the same time. Pick a time that survives a busy day. Maybe the first 30 minutes after you reach office or 30 minutes after dinner. Same time every day because a habit that depends on free time never happens. Use that time for one topic only and keep it close to your project. If your team uses a database, learn the basics of that database. If your team writes tests, learn how to write a better test. Do not jump to every new tool you see online. And check company rules first. Some companies give free learning platforms to employees and many have training hours. Look in your company portal or ask your manager. A manager is usually happy to hear. I want to learn this to help the team. Step three, the one most fresher skip. Make your learning visible. Once a month, write five lines. What I learned, what I used it for, one thing I want to learn next. Keep it in a note on your laptop. This is useful in two ways. When appraisal time comes, you will not struggle to remember what you did and you will have real examples ready for your manager and for your next interview. You can also share one small thing with your team. Maybe a two minute explanation in the standup or a short note on what you found about a slow query. It shows you can learn and explain and that is exactly what seniors notice in a fresher. Do not wait for a certificate. A small fix with a clear explanation is worth more than a course you never used. So to sum up, turn your task into lessons, protect 30 minutes a day and make your learning visible once a month. Now tell me in the comments what is the one thing you want to learn this month and what stops you. Write it in one line and subscribe so you don't miss the next update.

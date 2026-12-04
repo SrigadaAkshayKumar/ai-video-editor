@@ -1,0 +1,104 @@
+{
+  "name": "d131-keep-learning-after-joining",
+  "createdAt": "2026-12-04T03:00:59.593Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d131-keep-learning-after-joining/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d131/d131-voice.wav",
+    "duration": 191.480042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d131-keep-learning-after-joining/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d131/d131_keep_learning_after_joining_voiceover.txt",
+    "words": 660,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d131-keep-learning-after-joining/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Turn",
+    "Write",
+    "Keep",
+    "Maybe"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.23,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T03:02:25.017Z",
+      "words": 660,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T03:02:38.546Z",
+      "segments": 14,
+      "kept": 186.433
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:19:02.523Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d131-keep-learning-after-joining/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:19:02.645Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:19:02.675Z",
+      "groups": 166
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T03:19:03.378Z",
+      "music": 0,
+      "sfx": 26
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T03:21:32.561Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d131-keep-learning-after-joining/output/final-16x9.mp4",
+      "duration": 196.462
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.894091,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d131-keep-learning-after-joining/work/cleancut.wav",
+    "duration": 186.433167,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
