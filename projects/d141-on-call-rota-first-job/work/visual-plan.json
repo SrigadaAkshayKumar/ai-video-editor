@@ -1,0 +1,784 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "On-call rota?",
+   "eyebrow": "Crack IT · Day 141",
+   "style_hint": "3 steps for your first week"
+  },
+  {
+   "start": 3.7,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "2 a.m. alert",
+   "side": "right"
+  },
+  {
+   "start": 6.2,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "A live system, and you are new",
+   "side": "right"
+  },
+  {
+   "start": 11.6,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "3 steps",
+   "side": "right"
+  },
+  {
+   "start": 14.4,
+   "duration": 4.15,
+   "type": "timeline",
+   "side": "right",
+   "text": "Three steps",
+   "current": 0,
+   "items": [
+    {
+     "label": "Prepare before your week",
+     "sublabel": ""
+    },
+    {
+     "label": "Five-minute routine",
+     "sublabel": ""
+    },
+    {
+     "label": "Escalate early",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 18.6,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "The silent mistake",
+   "side": "left"
+  },
+  {
+   "start": 22.55,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What on-call means",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 26.3,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "First to look at the alert",
+   "side": "right"
+  },
+  {
+   "start": 31.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Not alone",
+   "side": "left"
+  },
+  {
+   "start": 34.3,
+   "duration": 5.3,
+   "type": "flow_diagram",
+   "text": "Your job",
+   "items": [
+    {
+     "label": "Alert"
+    },
+    {
+     "label": "You look"
+    },
+    {
+     "label": "Fix or escalate"
+    }
+   ]
+  },
+  {
+   "start": 41.4,
+   "duration": 4.6,
+   "type": "quote_pull",
+   "text": "First responder, not hero.",
+   "eyebrow": "On-call"
+  },
+  {
+   "start": 50.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Prepare first",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 53.6,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Ask who was on call before you",
+   "side": "right"
+  },
+  {
+   "start": 56.2,
+   "duration": 13.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "Four things to ask",
+   "items": [
+    {
+     "label": "Where alerts reach me",
+     "state": "yes"
+    },
+    {
+     "label": "Where the runbook is",
+     "state": "yes"
+    },
+    {
+     "label": "Who to call, in order",
+     "state": "yes"
+    },
+    {
+     "label": "What I may and may not touch",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 70.2,
+   "duration": 8,
+   "type": "checklist",
+   "side": "left",
+   "text": "Test it before your week",
+   "items": [
+    {
+     "label": "Laptop",
+     "state": "yes"
+    },
+    {
+     "label": "Login",
+     "state": "yes"
+    },
+    {
+     "label": "Monitoring tools",
+     "state": "yes"
+    },
+    {
+     "label": "Phone rings",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 79.2,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Test on a quiet afternoon",
+   "side": "right"
+  },
+  {
+   "start": 83.95,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Five-minute routine",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 88.5,
+   "duration": 11.9,
+   "type": "timeline",
+   "side": "right",
+   "text": "First five minutes",
+   "current": 3,
+   "items": [
+    {
+     "label": "Acknowledge",
+     "sublabel": ""
+    },
+    {
+     "label": "Read the alert",
+     "sublabel": ""
+    },
+    {
+     "label": "Follow the runbook",
+     "sublabel": ""
+    },
+    {
+     "label": "Write notes with times",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 100.7,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Write it down as you go",
+   "side": "right"
+  },
+  {
+   "start": 104.4,
+   "duration": 8.5,
+   "type": "data_table",
+   "text": "Sample notes (invented)",
+   "columns": [
+    "Time",
+    "Note"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "2:10 AM",
+      "Alert received"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "2:12",
+      "Service is down"
+     ],
+     "at": 3
+    },
+    {
+     "cells": [
+      "2:15",
+      "Restarted per runbook, still down"
+     ],
+     "at": 5.4
+    }
+   ],
+   "footer": "Notes = proof",
+   "footer_at": 7.2
+  },
+  {
+   "start": 117.7,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Notes protect you later",
+   "side": "right"
+  },
+  {
+   "start": 121.85,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Escalate early",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 127.4,
+   "duration": 5.8,
+   "type": "number_roll",
+   "value": 15,
+   "suffix": " min",
+   "text": "Runbook not working? Call your backup"
+  },
+  {
+   "start": 133.4,
+   "duration": 2,
+   "type": "side_note",
+   "text": "Don't wait the full hour",
+   "side": "left"
+  },
+  {
+   "start": 138,
+   "duration": 10.8,
+   "type": "comparison",
+   "side": "right",
+   "text": "Your message",
+   "left": {
+    "label": "Weak",
+    "text": "Something is wrong, please check"
+   },
+   "right": {
+    "label": "Strong",
+    "text": "What broke · since when · what I tried · what I need"
+   }
+  },
+  {
+   "start": 149.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The silent mistake",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 152.6,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Afraid of looking incompetent",
+   "side": "right"
+  },
+  {
+   "start": 157.8,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Wait and hope",
+   "side": "right"
+  },
+  {
+   "start": 162,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Manager hears from the customer",
+   "side": "right"
+  },
+  {
+   "start": 169.85,
+   "duration": 4.45,
+   "type": "comparison",
+   "side": "left",
+   "text": "Same problem",
+   "left": {
+    "label": "Reported early",
+    "text": "A normal day"
+   },
+   "right": {
+    "label": "Hidden",
+    "text": "A serious one"
+   }
+  },
+  {
+   "start": 174.6,
+   "duration": 4.3,
+   "type": "quote_pull",
+   "text": "Unsure? Say so, early, in one clear message.",
+   "eyebrow": "The rule"
+  },
+  {
+   "start": 179.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "This week",
+   "eyebrow": "Section 06",
+   "numeral": "6",
+   "section": 5
+  },
+  {
+   "start": 182.7,
+   "duration": 7.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "Do this week",
+   "items": [
+    {
+     "label": "Find the runbooks",
+     "state": "yes"
+    },
+    {
+     "label": "Ask the four questions",
+     "state": "yes"
+    },
+    {
+     "label": "Test the phone alert",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 190.6,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Prepare"
+    },
+    {
+     "label": "5-min routine"
+    },
+    {
+     "label": "Escalate early"
+    },
+    {
+     "label": "Never silent"
+    }
+   ]
+  },
+  {
+   "start": 198.5,
+   "duration": 5.5,
+   "type": "quote_pull",
+   "text": "Been on call yet? What scares you most?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 205,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 5.4,
+   "index": 0
+  },
+  {
+   "start": 5.4,
+   "kind": "broll",
+   "src": "assets/broll/night.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 11.36,
+   "index": 1
+  },
+  {
+   "start": 11.36,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 STEPS",
+    "label": "for your first on-call week"
+   },
+   "end": 17.55,
+   "index": 2
+  },
+  {
+   "start": 17.55,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 MISTAKE",
+    "label": "small alert, big problem"
+   },
+   "end": 22.43,
+   "index": 3
+  },
+  {
+   "start": 22.43,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 29.06,
+   "index": 4
+  },
+  {
+   "start": 29.06,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "FIRST",
+    "label": "person, not the only person"
+   },
+   "end": 34.23,
+   "index": 5
+  },
+  {
+   "start": 34.23,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 41.3,
+   "index": 6
+  },
+  {
+   "start": 41.3,
+   "kind": "broll",
+   "src": "assets/broll/helping.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 50.26,
+   "index": 7
+  },
+  {
+   "start": 50.26,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 56.05,
+   "index": 8
+  },
+  {
+   "start": 56.05,
+   "kind": "broll",
+   "src": "assets/broll/whiteboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 62,
+   "index": 9
+  },
+  {
+   "start": 62,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 70,
+   "index": 10
+  },
+  {
+   "start": 70,
+   "kind": "broll",
+   "src": "assets/broll/screen.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 78.58,
+   "index": 11
+  },
+  {
+   "start": 78.58,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "QUIET AFTERNOON",
+    "label": "not 2 a.m."
+   },
+   "end": 83.89,
+   "index": 12
+  },
+  {
+   "start": 83.89,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 88.3,
+   "index": 13
+  },
+  {
+   "start": 88.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 MIN",
+    "label": "first-alert routine"
+   },
+   "end": 94.3,
+   "index": 14
+  },
+  {
+   "start": 94.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "4 STEPS",
+    "label": "acknowledge · read · runbook · notes"
+   },
+   "end": 100.5,
+   "index": 15
+  },
+  {
+   "start": 100.5,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 107.5,
+   "index": 16
+  },
+  {
+   "start": 107.5,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 113,
+   "index": 17
+  },
+  {
+   "start": 113,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "30 SEC",
+    "label": "for a senior to catch up"
+   },
+   "end": 117.5,
+   "index": 18
+  },
+  {
+   "start": 117.5,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 121.77,
+   "index": 19
+  },
+  {
+   "start": 121.77,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 127,
+   "index": 20
+  },
+  {
+   "start": 127,
+   "kind": "broll",
+   "src": "assets/broll/campus.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 135.5,
+   "index": 21
+  },
+  {
+   "start": 135.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "4 PARTS",
+    "label": "broken · since when · tried · need"
+   },
+   "end": 142.67,
+   "index": 22
+  },
+  {
+   "start": 142.67,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2:10",
+    "label": "sample message, invented example"
+   },
+   "end": 148.96,
+   "index": 23
+  },
+  {
+   "start": 148.96,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 154.85,
+   "index": 24
+  },
+  {
+   "start": 154.85,
+   "kind": "broll",
+   "src": "assets/broll/night.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 161.69,
+   "index": 25
+  },
+  {
+   "start": 161.69,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 166.36,
+   "index": 26
+  },
+  {
+   "start": 166.36,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NOBODY KNEW",
+    "label": "that is the real problem"
+   },
+   "end": 172.29,
+   "index": 27
+  },
+  {
+   "start": 172.29,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "EARLY = NORMAL",
+    "label": "hidden = serious"
+   },
+   "end": 179.35,
+   "index": 28
+  },
+  {
+   "start": 179.35,
+   "kind": "broll",
+   "src": "assets/broll/helping.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 185.14,
+   "index": 29
+  },
+  {
+   "start": 185.14,
+   "kind": "broll",
+   "src": "assets/broll/whiteboard.mp4",
+   "media_start": 7,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 190.43,
+   "index": 30
+  },
+  {
+   "start": 190.43,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 198.2,
+   "index": 31
+  },
+  {
+   "start": 198.2,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 204.3,
+   "index": 32
+  },
+  {
+   "start": 204.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 209.37,
+   "index": 33
+  }
+ ],
+ "camera_moves": []
+}
