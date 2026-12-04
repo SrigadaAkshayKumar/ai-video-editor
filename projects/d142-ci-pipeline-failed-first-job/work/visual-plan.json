@@ -1,0 +1,667 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.35,
+   "type": "title_slide",
+   "text": "Build failed?",
+   "eyebrow": "Crack IT · Day 142",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 4.3,
+   "duration": 3.5,
+   "type": "data_table",
+   "text": "Your first pull request",
+   "columns": [
+    "Pull request",
+    "Check"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Add login page",
+      "✗ Build failed"
+     ],
+     "at": 0.8,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "start": 8.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Everyone can see it?",
+   "side": "right"
+  },
+  {
+   "start": 11.5,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "First tech job",
+   "side": "right"
+  },
+  {
+   "start": 15.2,
+   "duration": 6.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "Three steps",
+   "current": 0,
+   "items": [
+    {
+     "label": "Read the first error",
+     "sublabel": ""
+    },
+    {
+     "label": "Run it locally",
+     "sublabel": ""
+    },
+    {
+     "label": "Fix small, never skip",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 22.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What a pipeline is",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 29.3,
+   "duration": 11.5,
+   "type": "flow_diagram",
+   "text": "Every push",
+   "items": [
+    {
+     "label": "Push code"
+    },
+    {
+     "label": "Build"
+    },
+    {
+     "label": "Tests"
+    },
+    {
+     "label": "Style check"
+    },
+    {
+     "label": "Green or red"
+    }
+   ]
+  },
+  {
+   "start": 41.5,
+   "duration": 4.5,
+   "type": "big_statement",
+   "text": "Not a punishment.",
+   "eyebrow": "The red cross"
+  },
+  {
+   "start": 46.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Early warning",
+   "side": "right"
+  },
+  {
+   "start": 50.4,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "Everyone gets them",
+   "side": "left"
+  },
+  {
+   "start": 56.2,
+   "duration": 3.8,
+   "type": "quote_pull",
+   "text": "The system is working.",
+   "eyebrow": "Not a verdict"
+  },
+  {
+   "start": 60.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read the first error",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 67,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Hundreds of lines",
+   "side": "right"
+  },
+  {
+   "start": 70.8,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Don't scroll randomly",
+   "side": "left"
+  },
+  {
+   "start": 75,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "First error first",
+   "side": "right"
+  },
+  {
+   "start": 79,
+   "duration": 10.2,
+   "type": "checklist",
+   "side": "right",
+   "text": "Read the line slowly",
+   "items": [
+    {
+     "label": "Which step failed",
+     "state": "yes"
+    },
+    {
+     "label": "Which file and line",
+     "state": "yes"
+    },
+    {
+     "label": "What the message says",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 90,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Test failed + file name",
+   "side": "right"
+  },
+  {
+   "start": 94,
+   "duration": 5.5,
+   "type": "side_note",
+   "text": "Missing import · old value · a space",
+   "side": "left"
+  },
+  {
+   "start": 100.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Run it locally",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 106,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Readme or pipeline file",
+   "side": "right"
+  },
+  {
+   "start": 113.8,
+   "duration": 10,
+   "type": "data_table",
+   "text": "On your laptop",
+   "columns": [
+    "Result",
+    "Next move"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Fails there too",
+      "Fix it, retest fast"
+     ],
+     "at": 0.2,
+     "color": "green"
+    },
+    {
+     "cells": [
+      "Passes, fails in pipeline",
+      "Check versions, files"
+     ],
+     "at": 5.6,
+     "color": "amber"
+    }
+   ]
+  },
+  {
+   "start": 124.5,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Language version",
+   "side": "right"
+  },
+  {
+   "start": 128,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "File not committed",
+   "side": "left"
+  },
+  {
+   "start": 131.8,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "Tell your senior this",
+   "side": "right"
+  },
+  {
+   "start": 136.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Fix small, never skip",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 141.8,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Smallest possible fix",
+   "side": "right"
+  },
+  {
+   "start": 145.3,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "One change at a time",
+   "side": "left"
+  },
+  {
+   "start": 150.8,
+   "duration": 8,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Never do this",
+   "items": [
+    {
+     "label": "Delete the failing test"
+    },
+    {
+     "label": "Skip the check"
+    },
+    {
+     "label": "Approve it anyway"
+    }
+   ]
+  },
+  {
+   "start": 162,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Your name is on the commit",
+   "side": "right"
+  },
+  {
+   "start": 168.6,
+   "duration": 4.15,
+   "type": "checklist",
+   "side": "right",
+   "text": "Ask like this",
+   "items": [
+    {
+     "label": "Link to the failed run",
+     "state": "yes"
+    },
+    {
+     "label": "What you tried",
+     "state": "yes"
+    },
+    {
+     "label": "Your guess",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 172.8,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Answered in 2 minutes",
+   "side": "left"
+  },
+  {
+   "start": 178.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Quick recap",
+   "eyebrow": "Section 04",
+   "numeral": "",
+   "section": 4
+  },
+  {
+   "start": 182,
+   "duration": 5.2,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Read first error"
+    },
+    {
+     "label": "Run locally"
+    },
+    {
+     "label": "Fix small"
+    }
+   ]
+  },
+  {
+   "start": 188.2,
+   "duration": 6.6,
+   "type": "quote_pull",
+   "text": "Your strangest error message?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 195.7,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 4,
+   "index": 0
+  },
+  {
+   "start": 4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "BUILD FAILED",
+    "label": "the red cross"
+   },
+   "end": 8,
+   "index": 1
+  },
+  {
+   "start": 8,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 14.9,
+   "index": 2
+  },
+  {
+   "start": 14.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 STEPS",
+    "label": "stay calm, fix it"
+   },
+   "end": 21.93,
+   "index": 3
+  },
+  {
+   "start": 21.93,
+   "kind": "broll",
+   "src": "assets/broll/woman.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 28.95,
+   "index": 4
+  },
+  {
+   "start": 28.95,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 36.09,
+   "index": 5
+  },
+  {
+   "start": 36.09,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "GREEN OR RED",
+    "label": "every push gets one"
+   },
+   "end": 41.08,
+   "index": 6
+  },
+  {
+   "start": 41.08,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 49.83,
+   "index": 7
+  },
+  {
+   "start": 49.83,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RED CROSSES",
+    "label": "many times a week, even the best"
+   },
+   "end": 55.81,
+   "index": 8
+  },
+  {
+   "start": 55.81,
+   "kind": "broll",
+   "src": "assets/broll/calm.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 60.42,
+   "index": 9
+  },
+  {
+   "start": 60.42,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 66.45,
+   "index": 10
+  },
+  {
+   "start": 66.45,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 78.42,
+   "index": 11
+  },
+  {
+   "start": 78.42,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 QUESTIONS",
+    "label": "step, file, message"
+   },
+   "end": 89.49,
+   "index": 12
+  },
+  {
+   "start": 89.49,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 100.35,
+   "index": 13
+  },
+  {
+   "start": 100.35,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 105.65,
+   "index": 14
+  },
+  {
+   "start": 105.65,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 113.6,
+   "index": 15
+  },
+  {
+   "start": 113.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SAME COMMAND",
+    "label": "same result"
+   },
+   "end": 124.09,
+   "index": 16
+  },
+  {
+   "start": 124.09,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 131.5,
+   "index": 17
+  },
+  {
+   "start": 131.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TELL YOUR SENIOR",
+    "label": "it shows where to look"
+   },
+   "end": 136.56,
+   "index": 18
+  },
+  {
+   "start": 136.56,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 141.3,
+   "index": 19
+  },
+  {
+   "start": 141.3,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 150.2,
+   "index": 20
+  },
+  {
+   "start": 150.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "THE TRAP",
+    "label": "never switch it off"
+   },
+   "end": 159.8,
+   "index": 21
+  },
+  {
+   "start": 159.8,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 165.37,
+   "index": 22
+  },
+  {
+   "start": 165.37,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "30 MIN",
+    "label": "stuck? ask"
+   },
+   "end": 172.6,
+   "index": 23
+  },
+  {
+   "start": 172.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2 MIN",
+    "label": "to get an answer"
+   },
+   "end": 178.28,
+   "index": 24
+  },
+  {
+   "start": 178.28,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 187.47,
+   "index": 25
+  },
+  {
+   "start": 187.47,
+   "kind": "broll",
+   "src": "assets/broll/calm.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 195.23,
+   "index": 26
+  },
+  {
+   "start": 195.23,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 199.27,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}

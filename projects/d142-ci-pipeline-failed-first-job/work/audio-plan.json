@@ -1,0 +1,50 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title hit"
+  },
+  {
+   "time": 14.4,
+   "sfx": "riser",
+   "gain": 1,
+   "reason": "timeline builds"
+  },
+  {
+   "time": 21.9,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: What a pipeline is"
+  },
+  {
+   "time": 56.3,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  },
+  {
+   "time": 100.2,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Run it locally"
+  },
+  {
+   "time": 136.4,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "chapter: Fix small, never skip"
+  },
+  {
+   "time": 178.1,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Quick recap"
+  }
+ ]
+}

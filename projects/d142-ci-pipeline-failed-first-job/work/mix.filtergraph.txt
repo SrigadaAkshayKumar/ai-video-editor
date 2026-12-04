@@ -1,0 +1,15 @@
+[0:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,asplit=2[vo][key];
+[key]anullsink;
+[1:a]asplit=2[sx1_0][sx1_1];
+[sx1_0]volume=0.0200,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=50|50[sfx0];
+[sx1_1]volume=0.0200,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=56300|56300[sfx1];
+[2:a]anull[sx2_0];
+[sx2_0]volume=0.0200,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=14400|14400[sfx2];
+[3:a]asplit=3[sx3_0][sx3_1][sx3_2];
+[sx3_0]volume=0.0200,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=21900|21900[sfx3];
+[sx3_1]volume=0.0200,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=100200|100200[sfx4];
+[sx3_2]volume=0.0200,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=178100|178100[sfx5];
+[4:a]anull[sx4_0];
+[sx4_0]volume=0.0437,aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo,adelay=136400|136400[sfx6];
+[vo][sfx0][sfx1][sfx2][sfx3][sfx4][sfx5][sfx6]amix=inputs=8:duration=first:dropout_transition=0:normalize=0[pre];
+[pre]alimiter=limit=0.97:level=disabled[aout]
