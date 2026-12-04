@@ -1,0 +1,755 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Skill you barely know?",
+   "eyebrow": "Crack IT · Day 147",
+   "style_hint": "3 steps to answer honestly"
+  },
+  {
+   "start": 3.6,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Python · Java · SQL · React",
+   "side": "right"
+  },
+  {
+   "start": 6,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Mind goes blank",
+   "side": "left"
+  },
+  {
+   "start": 9.8,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Half-known skills",
+   "side": "right"
+  },
+  {
+   "start": 12.1,
+   "duration": 3.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "Three steps",
+   "current": 0,
+   "items": [
+    {
+     "label": "Sort skills",
+     "sublabel": ""
+    },
+    {
+     "label": "Honest bridge",
+     "sublabel": ""
+    },
+    {
+     "label": "Steer back",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 16.5,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Step 3 is your edge",
+   "side": "left"
+  },
+  {
+   "start": 20.49,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they dig",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 24,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "They pick a line",
+   "side": "right"
+  },
+  {
+   "start": 26.4,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Not a trap, a depth test",
+   "side": "left"
+  },
+  {
+   "start": 29.9,
+   "duration": 1.3,
+   "type": "keyword_chip",
+   "text": "The catch",
+   "side": "right"
+  },
+  {
+   "start": 33.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Long list = more questions",
+   "side": "right"
+  },
+  {
+   "start": 37.5,
+   "duration": 5.3,
+   "type": "comparison",
+   "side": "right",
+   "text": "Shallow vs defended",
+   "left": {
+    "label": "Ten skills",
+    "text": "shallow"
+   },
+   "right": {
+    "label": "Four skills",
+    "text": "defended"
+   }
+  },
+  {
+   "start": 43.4,
+   "duration": 7.6,
+   "type": "quote_pull",
+   "text": "How deep can I go, and how honestly?",
+   "eyebrow": "The real question"
+  },
+  {
+   "start": 51.66,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step one: sort",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 55.5,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Three boxes",
+   "side": "right"
+  },
+  {
+   "start": 59,
+   "duration": 9.5,
+   "type": "checklist",
+   "side": "right",
+   "text": "Your skills",
+   "items": [
+    {
+     "label": "Box 1: strong, built it",
+     "state": "yes"
+    },
+    {
+     "label": "Box 2: basic, small exercises",
+     "state": "yes"
+    },
+    {
+     "label": "Box 3: only heard of it",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 69.3,
+   "duration": 5.1,
+   "type": "side_note",
+   "text": "Box 3 comes off today",
+   "side": "left"
+  },
+  {
+   "start": 77,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Only box 1 on top",
+   "side": "right"
+  },
+  {
+   "start": 81,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "One project per strong skill",
+   "side": "left"
+  },
+  {
+   "start": 86,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "What · why · one problem",
+   "side": "right"
+  },
+  {
+   "start": 89.31,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step two: bridge",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 92.6,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Do not bluff",
+   "side": "right"
+  },
+  {
+   "start": 96,
+   "duration": 5.2,
+   "type": "side_note",
+   "text": "A caught bluff costs trust",
+   "side": "left"
+  },
+  {
+   "start": 102,
+   "duration": 13,
+   "type": "flow_diagram",
+   "text": "The bridge",
+   "items": [
+    {
+     "label": "Honest level"
+    },
+    {
+     "label": "What I know"
+    },
+    {
+     "label": "How I'd find out"
+    }
+   ]
+  },
+  {
+   "start": 115.9,
+   "duration": 5.4,
+   "type": "quote_pull",
+   "text": "I have not used decorators in a real project, but I know they wrap a function.",
+   "eyebrow": "Sample answer"
+  },
+  {
+   "start": 122,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Docs, then a small example",
+   "side": "right"
+  },
+  {
+   "start": 125.76,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step three: steer back",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 129,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "The one I promised",
+   "side": "right"
+  },
+  {
+   "start": 132.4,
+   "duration": 5.6,
+   "type": "quote_pull",
+   "text": "That part I am still learning. In my final year project, I used the same idea.",
+   "eyebrow": "Sample answer"
+  },
+  {
+   "start": 138.6,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Two or three sentences",
+   "side": "left"
+  },
+  {
+   "start": 142.2,
+   "duration": 6.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "What it shows",
+   "items": [
+    {
+     "label": "You are honest",
+     "state": "yes"
+    },
+    {
+     "label": "You can learn",
+     "state": "yes"
+    },
+    {
+     "label": "Real work behind you",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 149.6,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "They follow you to your strength",
+   "side": "right"
+  },
+  {
+   "start": 155,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Do this once, calmly",
+   "side": "left"
+  },
+  {
+   "start": 160.2,
+   "duration": 2.9,
+   "type": "big_statement",
+   "text": "One bridge is enough.",
+   "eyebrow": "One"
+  },
+  {
+   "start": 163.29,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "This week",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 167.7,
+   "duration": 1.7,
+   "type": "keyword_chip",
+   "text": "Finish the 3-box sort",
+   "side": "right"
+  },
+  {
+   "start": 170,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "2 minutes each",
+   "side": "left"
+  },
+  {
+   "start": 175,
+   "duration": 2.5,
+   "type": "side_note",
+   "text": "Record it on your phone",
+   "side": "right"
+  },
+  {
+   "start": 178,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Pick your box 2 skill",
+   "side": "right"
+  },
+  {
+   "start": 180.6,
+   "duration": 5.3,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " min / day",
+   "text": "For one week",
+   "prefix": "",
+   "decimals": 0
+  },
+  {
+   "start": 186.4,
+   "duration": 8.9,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Sort skills"
+    },
+    {
+     "label": "Honest bridge"
+    },
+    {
+     "label": "Steer back"
+    }
+   ]
+  },
+  {
+   "start": 197.1,
+   "duration": 4.3,
+   "type": "quote_pull",
+   "text": "Which resume skill scares you most?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 202.5,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/nervous-hands.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 5.64,
+   "index": 0
+  },
+  {
+   "start": 5.64,
+   "kind": "broll",
+   "src": "assets/broll/blank-man.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 11.78,
+   "index": 1
+  },
+  {
+   "start": 11.78,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "answer honestly, keep the interview"
+   },
+   "end": 15.77,
+   "index": 2
+  },
+  {
+   "start": 15.77,
+   "kind": "broll",
+   "src": "assets/broll/woman-think.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 20.49,
+   "index": 3
+  },
+  {
+   "start": 20.49,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 26.11,
+   "index": 4
+  },
+  {
+   "start": 26.11,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 31.29,
+   "index": 5
+  },
+  {
+   "start": 31.29,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "OPEN INVITATION",
+    "label": "every skill can be asked"
+   },
+   "end": 37.37,
+   "index": 6
+  },
+  {
+   "start": 37.37,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 43.16,
+   "index": 7
+  },
+  {
+   "start": 43.16,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 51.66,
+   "index": 8
+  },
+  {
+   "start": 51.66,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 55.36,
+   "index": 9
+  },
+  {
+   "start": 55.36,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 BOXES",
+    "label": "strong, basic, heard of"
+   },
+   "end": 65.83,
+   "index": 10
+  },
+  {
+   "start": 65.83,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BOX 3",
+    "label": "off the resume today"
+   },
+   "end": 68.8,
+   "index": 11
+  },
+  {
+   "start": 68.8,
+   "kind": "broll",
+   "src": "assets/broll/desk-write.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 74.53,
+   "index": 12
+  },
+  {
+   "start": 74.53,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BE HONEST",
+    "label": "basic Java, familiar with SQL"
+   },
+   "end": 80.19,
+   "index": 13
+  },
+  {
+   "start": 80.19,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 85.4,
+   "index": 14
+  },
+  {
+   "start": 85.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 ANSWERS",
+    "label": "what, why, one problem"
+   },
+   "end": 89.31,
+   "index": 15
+  },
+  {
+   "start": 89.31,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 95.52,
+   "index": 16
+  },
+  {
+   "start": 95.52,
+   "kind": "broll",
+   "src": "assets/broll/woman-worry.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 101.34,
+   "index": 17
+  },
+  {
+   "start": 101.34,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 106.91,
+   "index": 18
+  },
+  {
+   "start": 106.91,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WHAT I KNOW",
+    "label": "used it in a small project"
+   },
+   "end": 110.22,
+   "index": 19
+  },
+  {
+   "start": 110.22,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THE BRIDGE",
+    "label": "how I would find the answer"
+   },
+   "end": 115.55,
+   "index": 20
+  },
+  {
+   "start": 115.55,
+   "kind": "broll",
+   "src": "assets/broll/write-laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 121.46,
+   "index": 21
+  },
+  {
+   "start": 121.46,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TRY IT SMALL",
+    "label": "read the docs first"
+   },
+   "end": 125.76,
+   "index": 22
+  },
+  {
+   "start": 125.76,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 132,
+   "index": 23
+  },
+  {
+   "start": 132,
+   "kind": "broll",
+   "src": "assets/broll/notes-write.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 140.47,
+   "index": 24
+  },
+  {
+   "start": 140.47,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 148.95,
+   "index": 25
+  },
+  {
+   "start": 148.95,
+   "kind": "broll",
+   "src": "assets/broll/planning-desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 154.31,
+   "index": 26
+  },
+  {
+   "start": 154.31,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONCE",
+    "label": "one bridge, not every question"
+   },
+   "end": 160.07,
+   "index": 27
+  },
+  {
+   "start": 160.07,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 163.29,
+   "index": 28
+  },
+  {
+   "start": 163.29,
+   "kind": "broll",
+   "src": "assets/broll/clock.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 169.45,
+   "index": 29
+  },
+  {
+   "start": 169.45,
+   "kind": "broll",
+   "src": "assets/broll/student-home.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 174.64,
+   "index": 30
+  },
+  {
+   "start": 174.64,
+   "kind": "broll",
+   "src": "assets/broll/phone-hands.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 177.65,
+   "index": 31
+  },
+  {
+   "start": 177.65,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 186.02,
+   "index": 32
+  },
+  {
+   "start": 186.02,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 195.62,
+   "index": 33
+  },
+  {
+   "start": 195.62,
+   "kind": "broll",
+   "src": "assets/broll/laptop-top.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 201.57,
+   "index": 34
+  },
+  {
+   "start": 201.57,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe and share"
+   },
+   "end": 209.82,
+   "index": 35
+  }
+ ],
+ "camera_moves": []
+}
