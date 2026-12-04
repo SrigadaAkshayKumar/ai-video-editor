@@ -1,0 +1,105 @@
+{
+  "name": "d138-unclear-task-requirements",
+  "createdAt": "2026-12-04T03:34:06.354Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d138-unclear-task-requirements/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d138/d138-voice.wav",
+    "duration": 204.62,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d138-unclear-task-requirements/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d138/d138_unclear_task_requirements_voiceover.txt",
+    "words": 696,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d138-unclear-task-requirements/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Take Ravi",
+    "Ravi",
+    "Ask",
+    "Say",
+    "Write"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 19.08,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T03:35:46.961Z",
+      "words": 696,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T03:35:50.482Z",
+      "segments": 13,
+      "kept": 201.9
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T04:10:52.642Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d138-unclear-task-requirements/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T04:46:16.101Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T04:46:16.140Z",
+      "groups": 189
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T04:46:25.264Z",
+      "music": 0,
+      "sfx": 16
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T04:50:07.543Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d138-unclear-task-requirements/output/final-16x9.mp4",
+      "duration": 211.924
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.979226,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d138-unclear-task-requirements/work/cleancut.wav",
+    "duration": 201.886708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
