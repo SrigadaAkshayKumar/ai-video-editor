@@ -1,0 +1,748 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Remote manager?",
+   "eyebrow": "Crack IT · Day 139",
+   "style_hint": "3 habits that build trust"
+  },
+  {
+   "start": 3.7,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Out of sight, out of mind",
+   "side": "right"
+  },
+  {
+   "start": 13,
+   "duration": 5.9,
+   "type": "checklist",
+   "text": "Three habits",
+   "items": [
+    {
+     "label": "Habit 1",
+     "state": "yes"
+    },
+    {
+     "label": "Habit 2",
+     "state": "yes"
+    },
+    {
+     "label": "Habit 3",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 19.4,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Mistake #4: locked",
+   "side": "left"
+  },
+  {
+   "start": 23.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why it is harder",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 27.2,
+   "duration": 8.2,
+   "type": "comparison",
+   "side": "left",
+   "text": "Who sees what",
+   "left": {
+    "label": "Office manager",
+    "text": "Desk, screen, effort"
+   },
+   "right": {
+    "label": "Remote manager",
+    "text": "Messages, updates, results"
+   }
+  },
+  {
+   "start": 35.6,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "They simply do not know",
+   "side": "right"
+  },
+  {
+   "start": 41.4,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Most freshers get this wrong",
+   "side": "left"
+  },
+  {
+   "start": 44.9,
+   "duration": 4.1,
+   "type": "quote_pull",
+   "text": "Good work nobody can see is almost the same as no work.",
+   "eyebrow": "Remote rule"
+  },
+  {
+   "start": 49.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Habit one",
+   "eyebrow": "Section 02",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 53.2,
+   "duration": 7.3,
+   "type": "flow_diagram",
+   "text": "Daily update",
+   "items": [
+    {
+     "label": "Done",
+     "sublabel": "Login form validation"
+    },
+    {
+     "label": "Next",
+     "sublabel": "Error messages"
+    },
+    {
+     "label": "Stuck?",
+     "sublabel": "Need test database"
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "duration": 6.8,
+   "type": "quote_pull",
+   "text": "Finished login validation. Next: error messages. Stuck: test database access.",
+   "eyebrow": "Sample update"
+  },
+  {
+   "start": 69.2,
+   "duration": 5.2,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " sec",
+   "text": "of writing, once a day"
+  },
+  {
+   "start": 76.9,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Name the blocker early",
+   "side": "left"
+  },
+  {
+   "start": 80.4,
+   "duration": 1.7,
+   "type": "keyword_chip",
+   "text": "Not weakness",
+   "side": "right"
+  },
+  {
+   "start": 82.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Habit two",
+   "eyebrow": "Section 03",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 86.2,
+   "duration": 6.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "Two messages",
+   "left": {
+    "label": "Weak",
+    "text": "Hi, are you free?"
+   },
+   "right": {
+    "label": "Strong",
+    "text": "Context, tried, my choice"
+   }
+  },
+  {
+   "start": 92.9,
+   "duration": 2.6,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": " min",
+   "text": "lost to a vague hello"
+  },
+  {
+   "start": 96,
+   "duration": 9,
+   "type": "checklist",
+   "text": "One complete message",
+   "items": [
+    {
+     "label": "What I want",
+     "state": "yes"
+    },
+    {
+     "label": "What I tried",
+     "state": "yes"
+    },
+    {
+     "label": "My plan",
+     "state": "yes"
+    },
+    {
+     "label": "Yes or no?",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 105.6,
+   "duration": 8.8,
+   "type": "quote_pull",
+   "text": "I tried A and B. A is faster but changes the database. I plan to go with B unless you object. Is that fine?",
+   "eyebrow": "Strong message"
+  },
+  {
+   "start": 116,
+   "duration": 3.8,
+   "type": "number_roll",
+   "value": 5,
+   "suffix": " sec",
+   "text": "to answer, and they see you think"
+  },
+  {
+   "start": 120.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Be visible",
+   "eyebrow": "Section 04",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 124,
+   "duration": 7.4,
+   "type": "timeline",
+   "side": "right",
+   "text": "Small moments",
+   "current": 0,
+   "items": [
+    {
+     "label": "Start of day",
+     "sublabel": "Good morning"
+    },
+    {
+     "label": "Standup",
+     "sublabel": "Early, camera on"
+    },
+    {
+     "label": "Task done",
+     "sublabel": "Say where to find it"
+    },
+    {
+     "label": "Sign off",
+     "sublabel": "Short note"
+    }
+   ]
+  },
+  {
+   "start": 132,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "Say it is done, and where",
+   "side": "left"
+  },
+  {
+   "start": 137.6,
+   "duration": 4.3,
+   "type": "big_statement",
+   "text": "Before the deadline, not after.",
+   "eyebrow": "Before"
+  },
+  {
+   "start": 142.4,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Known delay: fine",
+   "side": "left"
+  },
+  {
+   "start": 144.8,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Surprise: not fine",
+   "side": "right"
+  },
+  {
+   "start": 147,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The mistake",
+   "eyebrow": "Section 05",
+   "numeral": "4",
+   "section": 4
+  },
+  {
+   "start": 151.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Break a build",
+   "side": "right"
+  },
+  {
+   "start": 155.8,
+   "duration": 5.3,
+   "type": "comparison",
+   "side": "left",
+   "text": "When it goes wrong",
+   "left": {
+    "label": "Office",
+    "text": "Walk over, say it"
+   },
+   "right": {
+    "label": "Remote",
+    "text": "Hide it, fix quietly"
+   }
+  },
+  {
+   "start": 161.5,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Heard from someone else",
+   "side": "right"
+  },
+  {
+   "start": 165.5,
+   "duration": 5.7,
+   "type": "big_statement",
+   "text": "Trust is all you have.",
+   "eyebrow": "Trust"
+  },
+  {
+   "start": 171.7,
+   "duration": 4.6,
+   "type": "quote_pull",
+   "text": "I broke the build at four p.m. Fixing now, green by six.",
+   "eyebrow": "Bad news, early"
+  },
+  {
+   "start": 176.7,
+   "duration": 10.1,
+   "type": "checklist",
+   "text": "This week",
+   "items": [
+    {
+     "label": "Send a 3-line update",
+     "state": "yes"
+    },
+    {
+     "label": "Rewrite your next question",
+     "state": "yes"
+    },
+    {
+     "label": "Report any problem today",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 187.4,
+   "duration": 6,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Update"
+    },
+    {
+     "label": "Easy question"
+    },
+    {
+     "label": "Visible"
+    },
+    {
+     "label": "Bad news early"
+    }
+   ]
+  },
+  {
+   "start": 193.8,
+   "duration": 5.2,
+   "type": "quote_pull",
+   "text": "Remote, hybrid, or same office?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 199.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/remote.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.5,
+   "index": 0
+  },
+  {
+   "start": 8.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "6 MONTHS",
+    "label": "orders via a video call"
+   },
+   "end": 13,
+   "index": 1
+  },
+  {
+   "start": 13,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 HABITS",
+    "label": "plus one mistake"
+   },
+   "end": 18.9,
+   "index": 2
+  },
+  {
+   "start": 18.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 MISTAKE",
+    "label": "quietly kills trust"
+   },
+   "end": 23.53,
+   "index": 3
+  },
+  {
+   "start": 23.53,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 31.73,
+   "index": 4
+  },
+  {
+   "start": 31.73,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO VIEW",
+    "label": "of desk, screen, effort"
+   },
+   "end": 38.83,
+   "index": 5
+  },
+  {
+   "start": 38.83,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "UNKNOWN",
+    "label": "silence is not 'working quietly'"
+   },
+   "end": 41.17,
+   "index": 6
+  },
+  {
+   "start": 41.17,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 49.22,
+   "index": 7
+  },
+  {
+   "start": 49.22,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 52.9,
+   "index": 8
+  },
+  {
+   "start": 52.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 LINES",
+    "label": "once a day, same time"
+   },
+   "end": 60.8,
+   "index": 9
+  },
+  {
+   "start": 60.8,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 68.9,
+   "index": 10
+  },
+  {
+   "start": 68.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "30 SEC",
+    "label": "to write it"
+   },
+   "end": 76.5,
+   "index": 11
+  },
+  {
+   "start": 76.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BLOCKER",
+    "label": "name it early"
+   },
+   "end": 82.24,
+   "index": 12
+  },
+  {
+   "start": 82.24,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 86,
+   "index": 13
+  },
+  {
+   "start": 86,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 95.8,
+   "index": 14
+  },
+  {
+   "start": 95.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "4 PARTS",
+    "label": "one complete message"
+   },
+   "end": 100.5,
+   "index": 15
+  },
+  {
+   "start": 100.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YES / NO",
+    "label": "ideally a yes or no choice"
+   },
+   "end": 105.5,
+   "index": 16
+  },
+  {
+   "start": 105.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "A vs B",
+    "label": "pick one, explain why"
+   },
+   "end": 115.66,
+   "index": 17
+  },
+  {
+   "start": 115.66,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 SEC",
+    "label": "to answer"
+   },
+   "end": 120.33,
+   "index": 18
+  },
+  {
+   "start": 120.33,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 123.9,
+   "index": 19
+  },
+  {
+   "start": 123.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "4 SIGNALS",
+    "label": "start, standup, done, sign-off"
+   },
+   "end": 131.7,
+   "index": 20
+  },
+  {
+   "start": 131.7,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 12,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 137.5,
+   "index": 21
+  },
+  {
+   "start": 137.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BEFORE",
+    "label": "not after the deadline"
+   },
+   "end": 142.3,
+   "index": 22
+  },
+  {
+   "start": 142.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "KNOWN DELAY",
+    "label": "fine. a surprise is not"
+   },
+   "end": 146.67,
+   "index": 23
+  },
+  {
+   "start": 146.67,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 151.6,
+   "index": 24
+  },
+  {
+   "start": 151.6,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 9,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 155.7,
+   "index": 25
+  },
+  {
+   "start": 155.7,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "HIDE",
+    "label": "and fix it quietly"
+   },
+   "end": 161.3,
+   "index": 26
+  },
+  {
+   "start": 161.3,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "SOMEONE ELSE",
+    "label": "tells your manager"
+   },
+   "end": 165.4,
+   "index": 27
+  },
+  {
+   "start": 165.4,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 171.6,
+   "index": 28
+  },
+  {
+   "start": 171.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BAD NEWS",
+    "label": "early, one clear message"
+   },
+   "end": 176.6,
+   "index": 29
+  },
+  {
+   "start": 176.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THIS WEEK",
+    "label": "three small actions"
+   },
+   "end": 187.2,
+   "index": 30
+  },
+  {
+   "start": 187.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RECAP",
+    "label": "four habits"
+   },
+   "end": 193.6,
+   "index": 31
+  },
+  {
+   "start": 193.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "remote, hybrid or office?"
+   },
+   "end": 199.2,
+   "index": 32
+  },
+  {
+   "start": 199.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 204.46,
+   "index": 33
+  }
+ ],
+ "camera_moves": []
+}
