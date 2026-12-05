@@ -1,6 +1,6 @@
 {
   "name": "d157-phone-screening-call",
-  "createdAt": "2026-12-04T12:26:49.885Z",
+  "createdAt": "2026-12-05T05:21:59.744Z",
   "source": {
     "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/source/raw.wav",
     "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d157/d157-voice.wav",
@@ -30,13 +30,13 @@
     "Thank"
   ],
   "mode": "faceless",
-  "style": "glass",
+  "style": "cleantech",
   "sourceAspect": null,
   "formats": [
     "16:9"
   ],
   "fps": 30,
-  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
   "brand": "crack-it",
   "noCaptions": true,
   "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
@@ -45,39 +45,39 @@
   "stages": {
     "transcribe": {
       "done": true,
-      "at": "2026-12-04T12:28:29.649Z",
+      "at": "2026-12-05T05:23:05.045Z",
       "words": 705,
       "engine": "whisper.cpp small.en"
     },
     "cut": {
       "done": true,
-      "at": "2026-12-04T12:28:35.007Z",
+      "at": "2026-12-05T05:23:05.908Z",
       "segments": 16,
       "kept": 203.2
     },
     "visuals@16x9": {
       "done": true,
-      "at": "2026-12-04T12:50:09.606Z",
+      "at": "2026-12-05T05:42:59.882Z",
       "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/work/visuals-16x9.mp4"
     },
     "scaffold@16x9": {
       "done": true,
-      "at": "2026-12-04T12:50:09.710Z"
+      "at": "2026-12-05T05:43:03.137Z"
     },
     "captions@16x9": {
       "done": true,
-      "at": "2026-12-04T12:50:09.740Z",
+      "at": "2026-12-05T05:43:03.165Z",
       "groups": 187
     },
     "mix": {
       "done": true,
-      "at": "2026-12-04T12:53:31.520Z",
+      "at": "2026-12-05T05:43:08.116Z",
       "music": 0,
-      "sfx": 17
+      "sfx": 15
     },
     "finalize@16x9": {
       "done": true,
-      "at": "2026-12-04T12:56:08.893Z",
+      "at": "2026-12-05T05:45:39.397Z",
       "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d157-phone-screening-call/output/final-16x9.mp4",
       "duration": 213.205
     }

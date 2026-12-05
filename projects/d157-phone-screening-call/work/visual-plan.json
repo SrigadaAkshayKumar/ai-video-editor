@@ -1,5 +1,5 @@
 {
- "style": "glass",
+ "style": "cleantech",
  "rail": true,
  "overlays": [
   {
@@ -19,14 +19,7 @@
   },
   {
    "start": 9,
-   "duration": 3.4,
-   "type": "keyword_chip",
-   "text": "Before any interview",
-   "side": "left"
-  },
-  {
-   "start": 12.9,
-   "duration": 2.75,
+   "duration": 6.65,
    "type": "timeline",
    "side": "right",
    "text": "Three steps",
@@ -101,11 +94,19 @@
    ]
   },
   {
-   "start": 33.7,
-   "duration": 4.6,
-   "type": "quote_pull",
-   "text": "It is a filter, not the interview.",
-   "eyebrow": "Phone screen"
+   "start": 34,
+   "duration": 6.2,
+   "type": "comparison",
+   "side": "left",
+   "text": "After the call",
+   "left": {
+    "label": "You pass",
+    "text": "Interview link"
+   },
+   "right": {
+    "label": "You don't",
+    "text": "Resume goes quiet"
+   }
   },
   {
    "start": 43.22,
@@ -115,13 +116,6 @@
    "eyebrow": "Section 02",
    "numeral": "2",
    "section": 1
-  },
-  {
-   "start": 46.7,
-   "duration": 2.7,
-   "type": "keyword_chip",
-   "text": "Any call, any time",
-   "side": "right"
   },
   {
    "start": 49.8,
@@ -149,32 +143,26 @@
    ]
   },
   {
-   "start": 61.6,
-   "duration": 6.2,
+   "start": 62,
+   "duration": 5.8,
    "type": "side_note",
    "text": "Say something different? They notice",
    "side": "left"
   },
   {
-   "start": 68.7,
-   "duration": 2.7,
-   "type": "keyword_chip",
+   "start": 71,
+   "duration": 8.5,
+   "type": "comparison",
+   "side": "right",
    "text": "Sample story, not a real person",
-   "side": "left"
-  },
-  {
-   "start": 71.8,
-   "duration": 5.8,
-   "type": "quote_pull",
-   "text": "Percentage? Around seventy something.",
-   "eyebrow": "Sample story · Ravi"
-  },
-  {
-   "start": 78.6,
-   "duration": 1.8,
-   "type": "big_statement",
-   "text": "Know your numbers.",
-   "eyebrow": "Do not be Ravi"
+   "left": {
+    "label": "Ravi",
+    "text": "Around seventy something"
+   },
+   "right": {
+    "label": "Prepared",
+    "text": "Exact percentage, no pause"
+   }
   },
   {
    "start": 80.45,
@@ -193,36 +181,39 @@
    "eyebrow": "Sample line"
   },
   {
-   "start": 92.3,
-   "duration": 3.9,
+   "start": 93,
+   "duration": 5,
    "type": "side_note",
    "text": "A noisy call hurts more",
    "side": "right"
   },
   {
-   "start": 96.5,
-   "duration": 7.8,
-   "type": "bullet_list",
+   "start": 99,
+   "duration": 5.3,
+   "type": "bar_chart",
    "side": "left",
-   "text": "Each answer",
+   "text": "Answer length (illustrative)",
    "items": [
     {
-     "label": "20 to 30 seconds"
+     "label": "Too short",
+     "value": 8
     },
     {
-     "label": "Answer first"
+     "label": "Aim: 20-30 s",
+     "value": 25
     },
     {
-     "label": "Then one example"
+     "label": "Too long",
+     "value": 60
     }
    ]
   },
   {
-   "start": 107.8,
-   "duration": 5.6,
-   "type": "quote_pull",
-   "text": "Thank you, Priya, for calling.",
-   "eyebrow": "Sample line"
+   "start": 108,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Use their name",
+   "side": "right"
   },
   {
    "start": 113.8,
@@ -250,9 +241,17 @@
   {
    "start": 126,
    "duration": 5.8,
-   "type": "side_note",
-   "text": "Pay talk comes later",
-   "side": "left"
+   "type": "comparison",
+   "side": "left",
+   "text": "Order of questions",
+   "left": {
+    "label": "Minute one",
+    "text": "Salary, work from home"
+   },
+   "right": {
+    "label": "Later",
+    "text": "After they ask your expectations"
+   }
   },
   {
    "start": 132.5,
@@ -262,15 +261,15 @@
    "eyebrow": "Sample line"
   },
   {
-   "start": 140.8,
-   "duration": 3.8,
+   "start": 141,
+   "duration": 4,
    "type": "keyword_chip",
    "text": "Be honest and calm",
    "side": "left"
   },
   {
-   "start": 145,
-   "duration": 6.6,
+   "start": 147.2,
+   "duration": 4.6,
    "type": "quote_pull",
    "text": "I am in discussion with a few companies, but this role is my priority.",
    "eyebrow": "Sample line"
@@ -286,7 +285,7 @@
   },
   {
    "start": 156,
-   "duration": 10.5,
+   "duration": 10,
    "type": "checklist",
    "side": "right",
    "text": "Same day",
@@ -310,8 +309,8 @@
    ]
   },
   {
-   "start": 166.9,
-   "duration": 7.9,
+   "start": 167,
+   "duration": 7.8,
    "type": "timeline",
    "side": "left",
    "text": "Follow-up",
@@ -332,11 +331,11 @@
    ]
   },
   {
-   "start": 175.4,
-   "duration": 4.8,
-   "type": "big_statement",
-   "text": "Most people just wait.",
-   "eyebrow": "Do not"
+   "start": 176,
+   "duration": 4,
+   "type": "side_note",
+   "text": "Most people just wait",
+   "side": "right"
   },
   {
    "start": 180.46,
@@ -389,7 +388,7 @@
    "src": "assets/broll/phone-hands.mp4",
    "media_start": 0,
    "motion": "ken_in",
-   "grade": "cool",
+   "grade": "neutral",
    "transition": "cut",
    "end": 8.26,
    "index": 0
@@ -400,7 +399,7 @@
    "src": "assets/broll/phone-woman.mp4",
    "media_start": 0,
    "motion": "ken_out",
-   "grade": "cool",
+   "grade": "neutral",
    "transition": "cut",
    "end": 15.69,
    "index": 1
@@ -408,7 +407,7 @@
   {
    "start": 15.69,
    "kind": "graphic",
-   "grade": "cool",
+   "grade": "neutral",
    "card": {
     "value": "?",
     "label": "one trap ends the call"
@@ -419,16 +418,16 @@
   {
    "start": 18.02,
    "kind": "broll",
-   "src": "assets/broll/headset.mp4",
+   "src": "assets/broll/office-meet.mp4",
    "media_start": 0,
    "motion": "ken_in",
    "grade": "neutral",
    "transition": "cut",
-   "end": 24.99,
+   "end": 26.3,
    "index": 3
   },
   {
-   "start": 24.99,
+   "start": 26.3,
    "kind": "broll",
    "src": "assets/broll/laptop-form.mp4",
    "media_start": 0,
@@ -441,9 +440,9 @@
   {
    "start": 33.51,
    "kind": "broll",
-   "src": "assets/broll/study.mp4",
+   "src": "assets/broll/headset.mp4",
    "media_start": 0,
-   "motion": "ken_in",
+   "motion": "ken_out",
    "grade": "neutral",
    "transition": "cut",
    "end": 40.33,
@@ -452,7 +451,7 @@
   {
    "start": 40.33,
    "kind": "graphic",
-   "grade": "warm",
+   "grade": "neutral",
    "card": {
     "value": "NEXT ROUND",
     "label": "not the job, yet"
@@ -463,28 +462,28 @@
   {
    "start": 43.22,
    "kind": "graphic",
-   "grade": "warm",
+   "grade": "neutral",
    "end": 46.4,
    "index": 7
   },
   {
    "start": 46.4,
    "kind": "broll",
-   "src": "assets/broll/notes.mp4",
+   "src": "assets/broll/desk-white.mp4",
    "media_start": 0,
    "motion": "ken_in",
-   "grade": "warm",
+   "grade": "neutral",
    "transition": "cut",
-   "end": 56.6,
+   "end": 56,
    "index": 8
   },
   {
-   "start": 56.6,
+   "start": 56,
    "kind": "broll",
    "src": "assets/broll/writing.mp4",
    "media_start": 0,
-   "motion": "ken_out",
-   "grade": "warm",
+   "motion": "pan_left",
+   "grade": "neutral",
    "transition": "cut",
    "end": 61.33,
    "index": 9
@@ -494,7 +493,7 @@
    "kind": "broll",
    "src": "assets/broll/laptop-w.mp4",
    "media_start": 0,
-   "motion": "ken_in",
+   "motion": "ken_out",
    "grade": "neutral",
    "transition": "cut",
    "end": 68.52,
@@ -503,250 +502,195 @@
   {
    "start": 68.52,
    "kind": "graphic",
-   "grade": "cool",
+   "grade": "neutral",
    "card": {
     "value": "RAVI",
     "label": "sample story, not a real person"
    },
-   "end": 72.3,
-   "index": 11
-  },
-  {
-   "start": 72.3,
-   "kind": "broll",
-   "src": "assets/broll/call-man.mp4",
-   "media_start": 0,
-   "motion": "ken_in",
-   "grade": "cool",
-   "transition": "cut",
    "end": 80.45,
-   "index": 12
+   "index": 11
   },
   {
    "start": 80.45,
    "kind": "graphic",
    "grade": "neutral",
    "end": 84.67,
-   "index": 13
+   "index": 12
   },
   {
    "start": 84.67,
    "kind": "broll",
-   "src": "assets/broll/street.mp4",
-   "media_start": 0,
-   "motion": "ken_in",
-   "grade": "cool",
-   "transition": "cut",
-   "end": 92,
-   "index": 14
-  },
-  {
-   "start": 92,
-   "kind": "broll",
-   "src": "assets/broll/phone-woman.mp4",
+   "src": "assets/broll/call-man.mp4",
    "media_start": 0,
    "motion": "ken_in",
    "grade": "neutral",
    "transition": "cut",
-   "end": 96.27,
-   "index": 15
+   "end": 95,
+   "index": 13
   },
   {
-   "start": 96.27,
-   "kind": "broll",
-   "src": "assets/broll/watch.mp4",
-   "media_start": 0,
-   "motion": "ken_out",
-   "grade": "neutral",
-   "transition": "cut",
-   "end": 104.5,
-   "index": 16
-  },
-  {
-   "start": 104.5,
-   "kind": "graphic",
-   "grade": "warm",
-   "card": {
-    "value": "ANSWER FIRST",
-    "label": "then one example"
-   },
-   "end": 107.44,
-   "index": 17
-  },
-  {
-   "start": 107.44,
+   "start": 95,
    "kind": "broll",
    "src": "assets/broll/call-seated.mp4",
    "media_start": 0,
    "motion": "ken_in",
-   "grade": "warm",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 104.5,
+   "index": 14
+  },
+  {
+   "start": 104.5,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 5,
+   "motion": "ken_out",
+   "grade": "neutral",
    "transition": "cut",
    "end": 116,
-   "index": 18
+   "index": 15
   },
   {
    "start": 116,
    "kind": "graphic",
-   "grade": "warm",
+   "grade": "neutral",
    "card": {
     "value": "ASK AGAIN",
     "label": "don't guess"
    },
    "end": 118.52,
-   "index": 19
+   "index": 16
   },
   {
    "start": 118.52,
    "kind": "graphic",
-   "grade": "cool",
+   "grade": "neutral",
    "end": 121.7,
-   "index": 20
+   "index": 17
   },
   {
    "start": 121.7,
    "kind": "broll",
-   "src": "assets/broll/notebook-w.mp4",
+   "src": "assets/broll/campus.mp4",
    "media_start": 0,
-   "motion": "ken_out",
-   "grade": "cool",
+   "motion": "ken_in",
+   "grade": "neutral",
    "transition": "cut",
    "end": 132.18,
-   "index": 21
+   "index": 18
   },
   {
    "start": 132.18,
+   "kind": "broll",
+   "src": "assets/broll/phone-hands.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 139.8,
+   "index": 19
+  },
+  {
+   "start": 139.8,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 146.9,
+   "index": 20
+  },
+  {
+   "start": 146.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "HONEST",
+    "label": "calm, not defensive"
+   },
+   "end": 152.5,
+   "index": 21
+  },
+  {
+   "start": 152.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 155.6,
+   "index": 22
+  },
+  {
+   "start": 155.6,
    "kind": "broll",
    "src": "assets/broll/typing.mp4",
    "media_start": 0,
    "motion": "ken_in",
    "grade": "neutral",
    "transition": "cut",
-   "end": 140.51,
-   "index": 22
-  },
-  {
-   "start": 140.51,
-   "kind": "broll",
-   "src": "assets/broll/phone-hands.mp4",
-   "media_start": 8,
-   "motion": "ken_out",
-   "grade": "warm",
-   "transition": "cut",
-   "end": 146.9,
+   "end": 166.5,
    "index": 23
   },
   {
-   "start": 146.9,
-   "kind": "graphic",
-   "grade": "warm",
-   "card": {
-    "value": "HONEST",
-    "label": "calm, not defensive"
-   },
-   "end": 152.5,
-   "index": 24
-  },
-  {
-   "start": 152.5,
-   "kind": "graphic",
-   "grade": "warm",
-   "end": 155.6,
-   "index": 25
-  },
-  {
-   "start": 155.6,
+   "start": 166.5,
    "kind": "broll",
    "src": "assets/broll/notes.mp4",
    "media_start": 20,
-   "motion": "ken_in",
-   "grade": "warm",
-   "transition": "cut",
-   "end": 163,
-   "index": 26
-  },
-  {
-   "start": 163,
-   "kind": "broll",
-   "src": "assets/broll/write2.mp4",
-   "media_start": 0,
    "motion": "ken_out",
-   "grade": "warm",
+   "grade": "neutral",
    "transition": "cut",
-   "end": 170.28,
-   "index": 27
-  },
-  {
-   "start": 170.28,
-   "kind": "graphic",
-   "grade": "cool",
-   "card": {
-    "value": "1 REMINDER",
-    "label": "not five"
-   },
    "end": 175.25,
-   "index": 28
+   "index": 24
   },
   {
    "start": 175.25,
    "kind": "broll",
-   "src": "assets/broll/study.mp4",
-   "media_start": 20,
+   "src": "assets/broll/sticky.mp4",
+   "media_start": 0,
    "motion": "ken_in",
-   "grade": "warm",
+   "grade": "neutral",
    "transition": "cut",
    "end": 180.46,
-   "index": 29
+   "index": 25
   },
   {
    "start": 180.46,
    "kind": "graphic",
    "grade": "neutral",
    "end": 183.6,
-   "index": 30
+   "index": 26
   },
   {
    "start": 183.6,
    "kind": "graphic",
-   "grade": "warm",
+   "grade": "neutral",
    "card": {
     "value": "RECAP",
     "label": "3 steps and 1 trap"
    },
-   "end": 186,
-   "index": 31
-  },
-  {
-   "start": 186,
-   "kind": "broll",
-   "src": "assets/broll/sticky.mp4",
-   "media_start": 0,
-   "motion": "ken_in",
-   "grade": "warm",
-   "transition": "cut",
    "end": 191.01,
-   "index": 32
+   "index": 27
   },
   {
    "start": 191.01,
    "kind": "graphic",
-   "grade": "warm",
+   "grade": "neutral",
    "card": {
     "value": "COMMENT",
     "label": "hardest recruiter question"
    },
    "end": 198.49,
-   "index": 33
+   "index": 28
   },
   {
    "start": 198.49,
    "kind": "graphic",
-   "grade": "warm",
+   "grade": "neutral",
    "card": {
     "value": "CRACK IT",
     "label": "subscribe"
    },
    "end": 203.2,
-   "index": 34
+   "index": 29
   }
  ],
  "camera_moves": []

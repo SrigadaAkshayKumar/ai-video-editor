@@ -12,19 +12,26 @@
       "band": "sub",
       "seconds": 0.37
     },
-    "riser": {
-      "gain": 0.02,
-      "limitedBy": "rms",
-      "trimDb": -8,
-      "band": "sub",
-      "seconds": 1.71
-    },
     "sub_drop": {
       "gain": 0.02,
       "limitedBy": "transient-floor",
       "trimDb": -5.2,
       "band": "sub",
       "seconds": 0.4
+    },
+    "reveal": {
+      "gain": 0.04466835921509633,
+      "limitedBy": "rms",
+      "trimDb": 0,
+      "band": "mixed",
+      "seconds": 0.17
+    },
+    "riser": {
+      "gain": 0.02,
+      "limitedBy": "rms",
+      "trimDb": -8,
+      "band": "sub",
+      "seconds": 1.71
     }
   }
 }
