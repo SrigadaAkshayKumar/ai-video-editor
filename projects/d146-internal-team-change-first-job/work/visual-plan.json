@@ -1,0 +1,675 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Wrong team?",
+   "eyebrow": "Crack IT · Day 146",
+   "style_hint": "3 steps to change teams safely"
+  },
+  {
+   "start": 4,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Only testing? Only old tickets?",
+   "side": "right"
+  },
+  {
+   "start": 7.4,
+   "duration": 2.4,
+   "type": "big_statement",
+   "text": "Resign and restart?",
+   "eyebrow": "The first thought"
+  },
+  {
+   "start": 10.2,
+   "duration": 3.2,
+   "type": "big_statement",
+   "text": "Not yet.",
+   "eyebrow": "Wait"
+  },
+  {
+   "start": 14,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "First tech job freshers",
+   "side": "left"
+  },
+  {
+   "start": 17.1,
+   "duration": 3.2,
+   "type": "number_roll",
+   "value": 3,
+   "suffix": " steps",
+   "text": "to ask for a team change"
+  },
+  {
+   "start": 20.6,
+   "duration": 3.4,
+   "type": "flow_diagram",
+   "text": "The decision",
+   "items": [
+    {
+     "label": "Current team"
+    },
+    {
+     "label": "Manager"
+    },
+    {
+     "label": "Wanted team"
+    }
+   ]
+  },
+  {
+   "start": 24.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why move?",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 28.4,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "A seat, not your interest",
+   "side": "right"
+  },
+  {
+   "start": 31.3,
+   "duration": 7.2,
+   "type": "comparison",
+   "side": "left",
+   "text": "Offer vs seat",
+   "left": {
+    "label": "You wanted",
+    "text": "Development, cloud"
+   },
+   "right": {
+    "label": "You got",
+    "text": "Support, manual work"
+   }
+  },
+  {
+   "start": 39,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Wanting to move is normal",
+   "side": "right"
+  },
+  {
+   "start": 42.6,
+   "duration": 6.3,
+   "type": "flow_diagram",
+   "text": "Internal job posting",
+   "items": [
+    {
+     "label": "Posting on company portal"
+    },
+    {
+     "label": "Apply"
+    },
+    {
+     "label": "Move"
+    }
+   ]
+  },
+  {
+   "start": 50.6,
+   "duration": 4,
+   "type": "big_statement",
+   "text": "Nobody tells freshers.",
+   "eyebrow": "The catch"
+  },
+  {
+   "start": 55.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: the rules",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 58.4,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Policy portal or HR",
+   "side": "right"
+  },
+  {
+   "start": 62.2,
+   "duration": 8.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "Look for",
+   "items": [
+    {
+     "label": "Internal transfer rule",
+     "state": "yes"
+    },
+    {
+     "label": "Minimum time in team",
+     "state": "yes"
+    },
+    {
+     "label": "Rating condition",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 70.9,
+   "duration": 5.9,
+   "type": "side_note",
+   "text": "Read your own policy",
+   "side": "left"
+  },
+  {
+   "start": 77.3,
+   "duration": 6.2,
+   "type": "term_card",
+   "side": "right",
+   "text": "Probation",
+   "items": [
+    {
+     "label": "A transfer may need extra approval"
+    }
+   ]
+  },
+  {
+   "start": 83.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: your case",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 87.2,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Say what you want, not 'I am bored'",
+   "side": "right"
+  },
+  {
+   "start": 90.8,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "Three proofs",
+   "items": [
+    {
+     "label": "Delivered work"
+    },
+    {
+     "label": "Skill learned"
+    },
+    {
+     "label": "Contribution plan"
+    }
+   ]
+  },
+  {
+   "start": 98.2,
+   "duration": 9.2,
+   "type": "quote_pull",
+   "text": "I would like to move to the automation team, where I can use it every day.",
+   "eyebrow": "Sample line"
+  },
+  {
+   "start": 107.9,
+   "duration": 5.1,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Talk to that team",
+   "items": [
+    {
+     "label": "Polite chat"
+    },
+    {
+     "label": "Any opening?"
+    },
+    {
+     "label": "What they look for"
+    }
+   ]
+  },
+  {
+   "start": 113.5,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "A team that wants you helps",
+   "side": "right"
+  },
+  {
+   "start": 118.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: manager",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 121.9,
+   "duration": 4.3,
+   "type": "big_statement",
+   "text": "Before HR. Before the other manager.",
+   "eyebrow": "Tell first"
+  },
+  {
+   "start": 126.7,
+   "duration": 4.6,
+   "type": "keyword_chip",
+   "text": "Behind the back = disloyalty",
+   "side": "right"
+  },
+  {
+   "start": 131.8,
+   "duration": 5.5,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Right order",
+   "items": [
+    {
+     "label": "Your manager"
+    },
+    {
+     "label": "New team"
+    },
+    {
+     "label": "HR or portal"
+    }
+   ],
+   "current_step": 1
+  },
+  {
+   "start": 137.8,
+   "duration": 8.7,
+   "type": "quote_pull",
+   "text": "I want to grow in automation. Can I have your support to apply?",
+   "eyebrow": "Sample line"
+  },
+  {
+   "start": 147.5,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Growth, not escape",
+   "side": "left"
+  },
+  {
+   "start": 150.5,
+   "duration": 6.5,
+   "type": "quote_pull",
+   "text": "What should I show you, and by when?",
+   "eyebrow": "If the answer is not now"
+  },
+  {
+   "start": 157.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "While you wait",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 161,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Deliver first, move next",
+   "side": "right"
+  },
+  {
+   "start": 165,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "No complaining in chats",
+   "side": "left"
+  },
+  {
+   "start": 169.5,
+   "duration": 7,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Not possible this year?",
+   "items": [
+    {
+     "label": "Ask for a small part"
+    },
+    {
+     "label": "One automation task"
+    },
+    {
+     "label": "Keep learning"
+    }
+   ]
+  },
+  {
+   "start": 177.9,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "One automation task",
+   "side": "left"
+  },
+  {
+   "start": 181.5,
+   "duration": 2.5,
+   "type": "big_statement",
+   "text": "People notice.",
+   "eyebrow": "Freshers who keep moving"
+  },
+  {
+   "start": 184.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Quick recap",
+   "eyebrow": "Section 06",
+   "numeral": "",
+   "section": 5
+  },
+  {
+   "start": 187.5,
+   "duration": 3.5,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Check the rule"
+    },
+    {
+     "label": "Build the case"
+    },
+    {
+     "label": "Manager first"
+    }
+   ]
+  },
+  {
+   "start": 191.3,
+   "duration": 7.2,
+   "type": "quote_pull",
+   "text": "The one team you want to move to, and what stops you?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 199,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/woman-laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 9.88,
+   "index": 0
+  },
+  {
+   "start": 9.88,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "DON'T RESIGN",
+    "label": "move teams instead"
+   },
+   "end": 17.04,
+   "index": 1
+  },
+  {
+   "start": 17.04,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 24.47,
+   "index": 2
+  },
+  {
+   "start": 24.47,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "WHY?",
+    "label": "wrong seat, not wrong career"
+   },
+   "end": 30.99,
+   "index": 3
+  },
+  {
+   "start": 30.99,
+   "kind": "broll",
+   "src": "assets/broll/team-talk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 38.67,
+   "index": 4
+  },
+  {
+   "start": 38.67,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "INTERNAL TRANSFER",
+    "label": "the process exists"
+   },
+   "end": 46,
+   "index": 5
+  },
+  {
+   "start": 46,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 55.06,
+   "index": 6
+  },
+  {
+   "start": 55.06,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 62,
+   "index": 7
+  },
+  {
+   "start": 62,
+   "kind": "broll",
+   "src": "assets/broll/hands-notes.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 70.68,
+   "index": 8
+  },
+  {
+   "start": 70.68,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR POLICY",
+    "label": "not a friend's number"
+   },
+   "end": 77.06,
+   "index": 9
+  },
+  {
+   "start": 77.06,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 83.78,
+   "index": 10
+  },
+  {
+   "start": 83.78,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 90.62,
+   "index": 11
+  },
+  {
+   "start": 90.62,
+   "kind": "broll",
+   "src": "assets/broll/hands-notes.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 98,
+   "index": 12
+  },
+  {
+   "start": 98,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAMPLE",
+    "label": "an example pitch"
+   },
+   "end": 107.57,
+   "index": 13
+  },
+  {
+   "start": 107.57,
+   "kind": "broll",
+   "src": "assets/broll/team-talk.mp4",
+   "media_start": 5,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 118.04,
+   "index": 14
+  },
+  {
+   "start": 118.04,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 126.39,
+   "index": 15
+  },
+  {
+   "start": 126.39,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MANAGER FIRST",
+    "label": "before you apply"
+   },
+   "end": 131.5,
+   "index": 16
+  },
+  {
+   "start": 131.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 137.41,
+   "index": 17
+  },
+  {
+   "start": 137.41,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 147.41,
+   "index": 18
+  },
+  {
+   "start": 147.41,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "GROWTH",
+    "label": "not escape"
+   },
+   "end": 150.2,
+   "index": 19
+  },
+  {
+   "start": 150.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 157.32,
+   "index": 20
+  },
+  {
+   "start": 157.32,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 164.37,
+   "index": 21
+  },
+  {
+   "start": 164.37,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "DELIVER FIRST",
+    "label": "clean work travels"
+   },
+   "end": 169.12,
+   "index": 22
+  },
+  {
+   "start": 169.12,
+   "kind": "broll",
+   "src": "assets/broll/code-laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 180.9,
+   "index": 23
+  },
+  {
+   "start": 180.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 184.2,
+   "index": 24
+  },
+  {
+   "start": 184.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RECAP",
+    "label": "3 steps"
+   },
+   "end": 191.01,
+   "index": 25
+  },
+  {
+   "start": 191.01,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "your target team"
+   },
+   "end": 198.7,
+   "index": 26
+  },
+  {
+   "start": 198.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 202.97,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}

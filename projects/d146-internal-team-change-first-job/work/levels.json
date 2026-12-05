@@ -1,0 +1,58 @@
+{
+  "narration": {
+    "mean": -24.7,
+    "peak": -6.4
+  },
+  "music": {},
+  "sfx": {
+    "reveal": {
+      "gain": 0.04518559443749222,
+      "limitedBy": "rms",
+      "trimDb": 0,
+      "band": "mixed",
+      "seconds": 0.17
+    },
+    "pop": {
+      "gain": 0.6025595860743579,
+      "limitedBy": "transient-floor",
+      "trimDb": 0,
+      "band": "vocal",
+      "seconds": 0.14
+    },
+    "click": {
+      "gain": 0.7161434102129021,
+      "limitedBy": "transient-floor",
+      "trimDb": 0,
+      "band": "vocal",
+      "seconds": 0.06
+    },
+    "ding": {
+      "gain": 0.32734069487883816,
+      "limitedBy": "transient-floor",
+      "trimDb": -8,
+      "band": "vocal",
+      "seconds": 0.7
+    },
+    "typing": {
+      "gain": 0.6826258672722569,
+      "limitedBy": "rms",
+      "trimDb": -3.3,
+      "band": "vocal",
+      "seconds": 0.3
+    },
+    "clock_tick": {
+      "gain": 0.5579773406243389,
+      "limitedBy": "rms",
+      "trimDb": -6.4,
+      "band": "vocal",
+      "seconds": 0.48
+    },
+    "glitch": {
+      "gain": 0.1428893958511102,
+      "limitedBy": "rms",
+      "trimDb": -8,
+      "band": "vocal",
+      "seconds": 0.83
+    }
+  }
+}

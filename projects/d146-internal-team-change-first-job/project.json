@@ -1,0 +1,101 @@
+{
+  "name": "d146-internal-team-change-first-job",
+  "createdAt": "2026-12-04T22:43:29.552Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d146-internal-team-change-first-job/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d146/d146-voice.wav",
+    "duration": 205.700042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d146-internal-team-change-first-job/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d146/d146_internal_team_change_first_job_voiceover.txt",
+    "words": 725,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d146-internal-team-change-first-job/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Ask"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 24.25,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-04T22:46:29.808Z",
+      "words": 722,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-04T22:46:34.354Z",
+      "segments": 10,
+      "kept": 202.967
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:49:50.373Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d146-internal-team-change-first-job/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:49:53.935Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:49:53.972Z",
+      "groups": 184
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-04T23:49:54.992Z",
+      "music": 0,
+      "sfx": 41
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-04T23:53:38.183Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d146-internal-team-change-first-job/output/final-16x9.mp4",
+      "duration": 213.008
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.962658,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d146-internal-team-change-first-job/work/cleancut.wav",
+    "duration": 202.966583,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
