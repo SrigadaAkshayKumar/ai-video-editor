@@ -1,0 +1,685 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.35,
+   "type": "title_slide",
+   "text": "New field?",
+   "eyebrow": "Crack IT · Day 148",
+   "style_hint": "Learn the domain fast in 3 steps"
+  },
+  {
+   "start": 3.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Project in a new field?",
+   "side": "right"
+  },
+  {
+   "start": 7,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Banking · Insurance · Healthcare",
+   "side": "left"
+  },
+  {
+   "start": 10.5,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Retail too",
+   "side": "right"
+  },
+  {
+   "start": 13.4,
+   "duration": 5.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "3 steps",
+   "current": 2,
+   "items": [
+    {
+     "label": "Learn the words",
+     "sublabel": ""
+    },
+    {
+     "label": "Follow one case",
+     "sublabel": ""
+    },
+    {
+     "label": "Ask why",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 19.38,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why it matters",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 23.4,
+   "duration": 1.3,
+   "type": "keyword_chip",
+   "text": "Clients pay for solutions",
+   "side": "right"
+  },
+  {
+   "start": 25,
+   "duration": 6.6,
+   "type": "comparison",
+   "side": "right",
+   "text": "Sample, not real data",
+   "left": {
+    "label": "Code works",
+    "text": "Passes the tests"
+   },
+   "right": {
+    "label": "Business works",
+    "text": "What the client needs"
+   }
+  },
+  {
+   "start": 32,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Meera · sample story",
+   "side": "left"
+  },
+  {
+   "start": 35.4,
+   "duration": 4.4,
+   "type": "side_note",
+   "text": "A bug fixed in two hours",
+   "side": "right"
+  },
+  {
+   "start": 40.4,
+   "duration": 6.1,
+   "type": "side_note",
+   "text": "Customer could claim twice",
+   "side": "right"
+  },
+  {
+   "start": 47,
+   "duration": 3.9,
+   "type": "big_statement",
+   "text": "Nobody has time to explain it all.",
+   "eyebrow": "Here is the catch"
+  },
+  {
+   "start": 51.2,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Build your own map",
+   "side": "left"
+  },
+  {
+   "start": 54.03,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Learn the words",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 58,
+   "duration": 2,
+   "type": "number_roll",
+   "value": 20,
+   "suffix": " words",
+   "text": "that appear every day"
+  },
+  {
+   "start": 60.3,
+   "duration": 3.2,
+   "type": "checklist",
+   "side": "right",
+   "text": "Where to look",
+   "items": [
+    {
+     "label": "Project documents",
+     "state": "yes"
+    },
+    {
+     "label": "Tickets",
+     "state": "yes"
+    },
+    {
+     "label": "Chat history",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 63.6,
+   "duration": 4.7,
+   "type": "keyword_chip",
+   "text": "policy · premium · claim · settlement · ledger",
+   "side": "left"
+  },
+  {
+   "start": 68.6,
+   "duration": 6.4,
+   "type": "checklist",
+   "side": "right",
+   "text": "Your notes file",
+   "items": [
+    {
+     "label": "Write each new word",
+     "state": "yes"
+    },
+    {
+     "label": "Top 5 most common",
+     "state": "yes"
+    },
+    {
+     "label": "One line, your own words",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 75.4,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Search each one",
+   "side": "left"
+  },
+  {
+   "start": 79,
+   "duration": 4,
+   "type": "side_note",
+   "text": "Meetings are just vocabulary",
+   "side": "right"
+  },
+  {
+   "start": 83.3,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "You can follow the discussion",
+   "side": "left"
+  },
+  {
+   "start": 86.68,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Follow one case",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 90.8,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Do not learn it all",
+   "side": "right"
+  },
+  {
+   "start": 93.7,
+   "duration": 5.6,
+   "type": "flow_diagram",
+   "text": "One loan, start to end",
+   "items": [
+    {
+     "label": "Apply"
+    },
+    {
+     "label": "Documents"
+    },
+    {
+     "label": "Check"
+    },
+    {
+     "label": "Approve"
+    },
+    {
+     "label": "Money paid"
+    }
+   ]
+  },
+  {
+   "start": 99.8,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Ask a senior to walk you through",
+   "side": "left"
+  },
+  {
+   "start": 103.8,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Draw it on paper",
+   "side": "right"
+  },
+  {
+   "start": 107.6,
+   "duration": 5.7,
+   "type": "flow_diagram",
+   "text": "Where your code fits",
+   "items": [
+    {
+     "label": "Apply"
+    },
+    {
+     "label": "Documents"
+    },
+    {
+     "label": "Check · YOUR CODE"
+    },
+    {
+     "label": "Approve"
+    },
+    {
+     "label": "Money paid"
+    }
+   ]
+  },
+  {
+   "start": 113.8,
+   "duration": 4,
+   "type": "side_note",
+   "text": "A dot for every ticket",
+   "side": "right"
+  },
+  {
+   "start": 118.1,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Know part, empty part",
+   "side": "left"
+  },
+  {
+   "start": 121.8,
+   "duration": 4,
+   "type": "big_statement",
+   "text": "Now you know what to ask next.",
+   "eyebrow": "After a month"
+  },
+  {
+   "start": 125.97,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Ask about the business",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 130,
+   "duration": 5,
+   "type": "comparison",
+   "side": "right",
+   "text": "Two kinds of question",
+   "left": {
+    "label": "How do I fix this?",
+    "text": "Weak"
+   },
+   "right": {
+    "label": "Why does the customer need this?",
+    "text": "Seniors trust it"
+   }
+  },
+  {
+   "start": 135.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Empty field in real life?",
+   "side": "left"
+  },
+  {
+   "start": 139,
+   "duration": 11.4,
+   "type": "quote_pull",
+   "text": "I understood the task like this. Is that how the business works?",
+   "eyebrow": "Use this sentence · sample line"
+  },
+  {
+   "start": 150.8,
+   "duration": 2.7,
+   "type": "side_note",
+   "text": "Say it in two lines",
+   "side": "right"
+  },
+  {
+   "start": 154,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Ask for one real test case, names removed",
+   "side": "left"
+  },
+  {
+   "start": 158.03,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The warning",
+   "eyebrow": "Section 05",
+   "numeral": "",
+   "section": 4
+  },
+  {
+   "start": 162,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Never paste real customer data",
+   "side": "right"
+  },
+  {
+   "start": 165.4,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "Ask for approved test data",
+   "side": "right"
+  },
+  {
+   "start": 168.49,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Quick recap",
+   "eyebrow": "Section 06",
+   "numeral": "",
+   "section": 5
+  },
+  {
+   "start": 172.3,
+   "duration": 5.2,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Collect words"
+    },
+    {
+     "label": "Follow one case"
+    },
+    {
+     "label": "Ask why"
+    },
+    {
+     "label": "Four weeks"
+    }
+   ]
+  },
+  {
+   "start": 177.8,
+   "duration": 10.2,
+   "type": "poll_prompt",
+   "text": "Which domain is your project in?",
+   "eyebrow": "Tell me in the comments",
+   "items": [
+    {
+     "label": "Banking",
+     "value": 30
+    },
+    {
+     "label": "Insurance",
+     "value": 25
+    },
+    {
+     "label": "Healthcare",
+     "value": 25
+    },
+    {
+     "label": "Retail",
+     "value": 20
+    }
+   ]
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/phone-tap.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.5,
+   "index": 0
+  },
+  {
+   "start": 6.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "?",
+    "label": "loan approval flow"
+   },
+   "end": 13.12,
+   "index": 1
+  },
+  {
+   "start": 13.12,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "to learn a new field"
+   },
+   "end": 19.38,
+   "index": 2
+  },
+  {
+   "start": 19.38,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 24.78,
+   "index": 3
+  },
+  {
+   "start": 24.78,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "CODE ≠ BUSINESS",
+    "label": "clients pay for the business"
+   },
+   "end": 31.82,
+   "index": 4
+  },
+  {
+   "start": 31.82,
+   "kind": "broll",
+   "src": "assets/broll/desk-docs.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 40.14,
+   "index": 5
+  },
+  {
+   "start": 40.14,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "2 HOURS",
+    "label": "fix · sample story"
+   },
+   "end": 46.96,
+   "index": 6
+  },
+  {
+   "start": 46.96,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 54.03,
+   "index": 7
+  },
+  {
+   "start": 54.03,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 1",
+    "label": "learn the words"
+   },
+   "end": 60.2,
+   "index": 8
+  },
+  {
+   "start": 60.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 68.45,
+   "index": 9
+  },
+  {
+   "start": 68.45,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "20 WORDS",
+    "label": "then the top 5"
+   },
+   "end": 78.69,
+   "index": 10
+  },
+  {
+   "start": 78.69,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 86.68,
+   "index": 11
+  },
+  {
+   "start": 86.68,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 2",
+    "label": "follow one case"
+   },
+   "end": 93.5,
+   "index": 12
+  },
+  {
+   "start": 93.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 99.5,
+   "index": 13
+  },
+  {
+   "start": 99.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "5–6 BOXES",
+    "label": "drawn on paper"
+   },
+   "end": 107.5,
+   "index": 14
+  },
+  {
+   "start": 107.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 113.5,
+   "index": 15
+  },
+  {
+   "start": 113.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 MONTH",
+    "label": "your map fills in"
+   },
+   "end": 120.2,
+   "index": 16
+  },
+  {
+   "start": 120.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NEXT",
+    "label": "what to ask next"
+   },
+   "end": 125.97,
+   "index": 17
+  },
+  {
+   "start": 125.97,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 3",
+    "label": "ask about the business"
+   },
+   "end": 135,
+   "index": 18
+  },
+  {
+   "start": 135,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 141.8,
+   "index": 19
+  },
+  {
+   "start": 141.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WHY?",
+    "label": "not just how"
+   },
+   "end": 150.5,
+   "index": 20
+  },
+  {
+   "start": 150.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 158.03,
+   "index": 21
+  },
+  {
+   "start": 158.03,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WARNING",
+    "label": "real customer data"
+   },
+   "end": 168.49,
+   "index": 22
+  },
+  {
+   "start": 168.49,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 176.5,
+   "index": 23
+  },
+  {
+   "start": 176.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "which domain are you in?"
+   },
+   "end": 183,
+   "index": 24
+  },
+  {
+   "start": 183,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 189.43,
+   "index": 25
+  }
+ ],
+ "camera_moves": []
+}
