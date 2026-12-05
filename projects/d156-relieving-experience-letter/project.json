@@ -1,0 +1,102 @@
+{
+  "name": "d156-relieving-experience-letter",
+  "createdAt": "2026-12-05T04:36:07.000Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d156-relieving-experience-letter/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d156/d156-voice.wav",
+    "duration": 242.360083,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d156-relieving-experience-letter/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d156/d156_relieving_experience_letter_voiceover.txt",
+    "words": 778,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d156-relieving-experience-letter/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Ask",
+    "Keep"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 23.45,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-05T04:37:44.081Z",
+      "words": 777,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-05T04:37:51.724Z",
+      "segments": 2,
+      "kept": 241.933
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:30:59.477Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d156-relieving-experience-letter/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:30:59.595Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:30:59.627Z",
+      "groups": 203
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-05T05:31:00.542Z",
+      "music": 0,
+      "sfx": 27
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:34:18.669Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d156-relieving-experience-letter/output/final-16x9.mp4",
+      "duration": 251.963
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.994132,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d156-relieving-experience-letter/work/cleancut.wav",
+    "duration": 241.933417,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
