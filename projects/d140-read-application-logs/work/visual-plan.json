@@ -1,0 +1,668 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Check the logs?",
+   "eyebrow": "Crack IT · Day 140",
+   "style_hint": "3 steps to read any log file"
+  },
+  {
+   "start": 4.2,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "10,000 lines. Where?",
+   "side": "right"
+  },
+  {
+   "start": 15.6,
+   "duration": 5.4,
+   "type": "checklist",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Step 1",
+     "state": "yes"
+    },
+    {
+     "label": "Step 2",
+     "state": "yes"
+    },
+    {
+     "label": "Step 3",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 22.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What a log is",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 26.2,
+   "duration": 8.8,
+   "type": "flow_diagram",
+   "text": "A log, simply",
+   "items": [
+    {
+     "label": "Program",
+     "sublabel": "writes a line"
+    },
+    {
+     "label": "Log file",
+     "sublabel": "the only witness"
+    },
+    {
+     "label": "You",
+     "sublabel": "read it"
+    }
+   ]
+  },
+  {
+   "start": 40,
+   "duration": 5.8,
+   "type": "quote_pull",
+   "text": "The log is the only witness.",
+   "eyebrow": "Remember"
+  },
+  {
+   "start": 46.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Not from the top",
+   "side": "left"
+  },
+  {
+   "start": 49.2,
+   "duration": 2,
+   "type": "side_note",
+   "text": "Slowest way",
+   "side": "right"
+  },
+  {
+   "start": 51.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Learn the levels",
+   "eyebrow": "Section 02",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 55,
+   "duration": 13.8,
+   "type": "checklist",
+   "text": "Log levels",
+   "items": [
+    {
+     "label": "INFO: all fine",
+     "state": "yes"
+    },
+    {
+     "label": "WARNING: looks odd",
+     "state": "yes"
+    },
+    {
+     "label": "ERROR: failed",
+     "state": "no"
+    },
+    {
+     "label": "DEBUG: extra detail",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 71.5,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Search: error",
+   "side": "right"
+  },
+  {
+   "start": 75.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Then warnings nearby",
+   "side": "left"
+  },
+  {
+   "start": 81.6,
+   "duration": 5.6,
+   "type": "timeline",
+   "side": "right",
+   "text": "Errors over time",
+   "current": 0,
+   "items": [
+    {
+     "label": "First error",
+     "sublabel": "Likely cause"
+    },
+    {
+     "label": "Second error",
+     "sublabel": "Damage spreading"
+    },
+    {
+     "label": "Third error",
+     "sublabel": "Damage spreading"
+    }
+   ]
+  },
+  {
+   "start": 87.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Search, don't scroll",
+   "eyebrow": "Section 03",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 99,
+   "duration": 7.5,
+   "type": "quote_pull",
+   "text": "grep ORDER-1042 app.log",
+   "eyebrow": "Linux · sample order number"
+  },
+  {
+   "start": 107,
+   "duration": 5.6,
+   "type": "number_roll",
+   "value": 5,
+   "suffix": " lines",
+   "text": "left to read, out of 10,000"
+  },
+  {
+   "start": 113.5,
+   "duration": 5.5,
+   "type": "quote_pull",
+   "text": "tail -f app.log",
+   "eyebrow": "Watch a log live"
+  },
+  {
+   "start": 120,
+   "duration": 4.5,
+   "type": "side_note",
+   "text": "Windows? Use the search box",
+   "side": "left"
+  },
+  {
+   "start": 127.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read around it",
+   "eyebrow": "Section 04",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 134.6,
+   "duration": 9.2,
+   "type": "timeline",
+   "side": "left",
+   "text": "Read around the error",
+   "current": 1,
+   "items": [
+    {
+     "label": "10 lines before",
+     "sublabel": "What it was doing"
+    },
+    {
+     "label": "The error line",
+     "sublabel": "Could not connect"
+    },
+    {
+     "label": "10 lines after",
+     "sublabel": "What it did next"
+    }
+   ]
+  },
+  {
+   "start": 145,
+   "duration": 4.5,
+   "type": "quote_pull",
+   "text": "Database password expired.",
+   "eyebrow": "The real cause"
+  },
+  {
+   "start": 150,
+   "duration": 7.8,
+   "type": "comparison",
+   "side": "right",
+   "text": "A stack trace",
+   "left": {
+    "label": "First line",
+    "text": "What failed"
+   },
+   "right": {
+    "label": "Lines below",
+    "text": "Which file, which line"
+   }
+  },
+  {
+   "start": 158.5,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Start with your own file",
+   "side": "left"
+  },
+  {
+   "start": 166,
+   "duration": 3.6,
+   "type": "quote_pull",
+   "text": "Copy the whole block.",
+   "eyebrow": "When you ask for help"
+  },
+  {
+   "start": 170,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Section 05",
+   "numeral": "4",
+   "section": 4
+  },
+  {
+   "start": 174,
+   "duration": 10,
+   "type": "checklist",
+   "text": "Never",
+   "items": [
+    {
+     "label": "Public paste sites",
+     "state": "no"
+    },
+    {
+     "label": "Unapproved chat or AI tools",
+     "state": "no"
+    },
+    {
+     "label": "Editing live logs",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 184.6,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Ask what is allowed",
+   "side": "left"
+  },
+  {
+   "start": 189,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Logs are evidence",
+   "side": "right"
+  },
+  {
+   "start": 195.4,
+   "duration": 8.4,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Learn levels"
+    },
+    {
+     "label": "Search"
+    },
+    {
+     "label": "Read around"
+    }
+   ]
+  },
+  {
+   "start": 205,
+   "duration": 5.4,
+   "type": "quote_pull",
+   "text": "Strangest error you have seen?",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 211,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "No logs yet? Type: logs",
+   "side": "right"
+  },
+  {
+   "start": 215.6,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.5,
+   "index": 0
+  },
+  {
+   "start": 8.5,
+   "kind": "broll",
+   "src": "assets/broll/tunnel.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 15.5,
+   "index": 1
+  },
+  {
+   "start": 15.5,
+   "kind": "broll",
+   "src": "assets/broll/rack.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 22.57,
+   "index": 2
+  },
+  {
+   "start": 22.57,
+   "kind": "broll",
+   "src": "assets/broll/codefail.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 29.65,
+   "index": 3
+  },
+  {
+   "start": 29.65,
+   "kind": "broll",
+   "src": "assets/broll/cables.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 36.27,
+   "index": 4
+  },
+  {
+   "start": 36.27,
+   "kind": "broll",
+   "src": "assets/broll/rack.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 45.93,
+   "index": 5
+  },
+  {
+   "start": 45.93,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THE TOP",
+    "label": "the slowest place to start"
+   },
+   "end": 51.45,
+   "index": 6
+  },
+  {
+   "start": 51.45,
+   "kind": "broll",
+   "src": "assets/broll/codefail.mp4",
+   "media_start": 7,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 59,
+   "index": 7
+  },
+  {
+   "start": 59,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 40,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 69.03,
+   "index": 8
+  },
+  {
+   "start": 69.03,
+   "kind": "broll",
+   "src": "assets/broll/cables.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 78.5,
+   "index": 9
+  },
+  {
+   "start": 78.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WHEN?",
+    "label": "did the problem start"
+   },
+   "end": 87.51,
+   "index": 10
+  },
+  {
+   "start": 87.51,
+   "kind": "broll",
+   "src": "assets/broll/rack.mp4",
+   "media_start": 22,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 98.54,
+   "index": 11
+  },
+  {
+   "start": 98.54,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 106.76,
+   "index": 12
+  },
+  {
+   "start": 106.76,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10,000 → 5",
+    "label": "lines that mention the order"
+   },
+   "end": 113,
+   "index": 13
+  },
+  {
+   "start": 113,
+   "kind": "broll",
+   "src": "assets/broll/tunnel.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 119.33,
+   "index": 14
+  },
+  {
+   "start": 119.33,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SEARCH BOX",
+    "label": "Windows or a web tool"
+   },
+   "end": 127.52,
+   "index": 15
+  },
+  {
+   "start": 127.52,
+   "kind": "broll",
+   "src": "assets/broll/codefail.mp4",
+   "media_start": 16,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 137.2,
+   "index": 16
+  },
+  {
+   "start": 137.2,
+   "kind": "broll",
+   "src": "assets/broll/rack.mp4",
+   "media_start": 32,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 144.2,
+   "index": 17
+  },
+  {
+   "start": 144.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "REAL CAUSE",
+    "label": "two lines earlier"
+   },
+   "end": 149.76,
+   "index": 18
+  },
+  {
+   "start": 149.76,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 10,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 158,
+   "index": 19
+  },
+  {
+   "start": 158,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "YOUR FILE",
+    "label": "first one from your project"
+   },
+   "end": 165.81,
+   "index": 20
+  },
+  {
+   "start": 165.81,
+   "kind": "broll",
+   "src": "assets/broll/codefail.mp4",
+   "media_start": 28,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 169.93,
+   "index": 21
+  },
+  {
+   "start": 169.93,
+   "kind": "broll",
+   "src": "assets/broll/padlock.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 180,
+   "index": 22
+  },
+  {
+   "start": 180,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 188.32,
+   "index": 23
+  },
+  {
+   "start": 188.32,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "DON'T EDIT",
+    "label": "a live log is evidence"
+   },
+   "end": 194.9,
+   "index": 24
+  },
+  {
+   "start": 194.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RECAP",
+    "label": "levels, search, read around"
+   },
+   "end": 204.34,
+   "index": 25
+  },
+  {
+   "start": 204.34,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR TURN",
+    "label": "strangest error you have seen"
+   },
+   "end": 210.74,
+   "index": 26
+  },
+  {
+   "start": 210.74,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "LOGS",
+    "label": "type it if you're learning"
+   },
+   "end": 215.28,
+   "index": 27
+  },
+  {
+   "start": 215.28,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 217.8,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}

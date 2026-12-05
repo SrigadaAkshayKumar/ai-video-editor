@@ -1,0 +1,105 @@
+{
+  "name": "d140-read-application-logs",
+  "createdAt": "2026-12-05T04:40:54.475Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d140-read-application-logs/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d140/d140-voice.wav",
+    "duration": 221.5,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d140-read-application-logs/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d140/d140_read_application_logs_voiceover.txt",
+    "words": 743,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d140-read-application-logs/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Learn",
+    "Search",
+    "Ask",
+    "On Linux",
+    "Read"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21.27,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-05T04:42:49.820Z",
+      "words": 740,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-05T04:42:52.876Z",
+      "segments": 15,
+      "kept": 217.8
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:29:23.398Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d140-read-application-logs/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:06:42.340Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:06:42.370Z",
+      "groups": 195
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-05T05:29:24.017Z",
+      "music": 0,
+      "sfx": 12
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:32:03.392Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d140-read-application-logs/output/final-16x9.mp4",
+      "duration": 227.848
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.991013,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d140-read-application-logs/work/cleancut.wav",
+    "duration": 217.8,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
