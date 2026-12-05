@@ -1,0 +1,104 @@
+{
+  "name": "d154-work-log-for-appraisal",
+  "createdAt": "2026-12-05T04:36:46.529Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d154-work-log-for-appraisal/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d154/d154-voice.wav",
+    "duration": 195.06,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d154-work-log-for-appraisal/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d154/d154_work_log_for_appraisal_voiceover.txt",
+    "words": 661,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d154-work-log-for-appraisal/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "By December",
+    "Keep",
+    "Write",
+    "Every Friday"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21.23,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-05T04:38:09.974Z",
+      "words": 657,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-05T04:38:13.582Z",
+      "segments": 17,
+      "kept": 192.067
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:00:55.730Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d154-work-log-for-appraisal/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:00:58.777Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:00:58.807Z",
+      "groups": 173
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-05T05:01:06.067Z",
+      "music": 0,
+      "sfx": 13
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:02:57.774Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d154-work-log-for-appraisal/output/final-16x9.mp4",
+      "duration": 202.094
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.936014,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d154-work-log-for-appraisal/work/cleancut.wav",
+    "duration": 192.066708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

@@ -1,0 +1,768 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.55,
+   "type": "title_slide",
+   "text": "Work log for appraisal",
+   "eyebrow": "Crack IT · Day 154",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 4.1,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "What did you do this year?",
+   "side": "right"
+  },
+  {
+   "start": 6.7,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Your first tech job",
+   "side": "left"
+  },
+  {
+   "start": 9.7,
+   "duration": 7.3,
+   "type": "flow_diagram",
+   "text": "A 5-minute-a-day habit",
+   "items": [
+    {
+     "label": "Log daily"
+    },
+    {
+     "label": "Add proof"
+    },
+    {
+     "label": "Friday review"
+    }
+   ]
+  },
+  {
+   "start": 17.2,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Step 3 decides your rating",
+   "side": "right"
+  },
+  {
+   "start": 21.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Why you forget",
+   "eyebrow": "Section 01",
+   "numeral": "",
+   "section": 0
+  },
+  {
+   "start": 25.9,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Tasks finished?",
+   "side": "right"
+  },
+  {
+   "start": 28.9,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Bugs fixed? Who you helped?",
+   "side": "left"
+  },
+  {
+   "start": 31.75,
+   "duration": 4.35,
+   "type": "timeline",
+   "side": "right",
+   "text": "Your six months",
+   "items": [
+    {
+     "label": "Jul",
+     "sublabel": "forgotten"
+    },
+    {
+     "label": "Aug",
+     "sublabel": "forgotten"
+    },
+    {
+     "label": "Sep",
+     "sublabel": "forgotten"
+    },
+    {
+     "label": "Oct",
+     "sublabel": "forgotten"
+    },
+    {
+     "label": "Nov",
+     "sublabel": "forgotten"
+    },
+    {
+     "label": "Dec",
+     "sublabel": "last 2 weeks"
+    }
+   ]
+  },
+  {
+   "start": 36.3,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Example: Ravi (made up)",
+   "side": "right"
+  },
+  {
+   "start": 38,
+   "duration": 7.1,
+   "type": "comparison",
+   "side": "right",
+   "text": "Ravi at appraisal",
+   "left": {
+    "label": "What he did",
+    "text": "11 small issues fixed"
+   },
+   "right": {
+    "label": "What was remembered",
+    "text": "This week's task"
+   }
+  },
+  {
+   "start": 45.3,
+   "duration": 4.7,
+   "type": "keyword_chip",
+   "text": "Rating: a quiet fresher",
+   "side": "left"
+  },
+  {
+   "start": 50.1,
+   "duration": 1.75,
+   "type": "number_roll",
+   "value": 11,
+   "label": "small issues fixed"
+  },
+  {
+   "start": 52,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "Manager remembers less than you think",
+   "side": "right"
+  },
+  {
+   "start": 57.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Write it daily",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 62.1,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Text file · notes app · sheet",
+   "side": "right"
+  },
+  {
+   "start": 65.6,
+   "duration": 2.7,
+   "type": "side_note",
+   "text": "Not fancy. 5 minutes.",
+   "side": "left"
+  },
+  {
+   "start": 68.6,
+   "duration": 6.2,
+   "type": "checklist",
+   "side": "right",
+   "text": "Write three things",
+   "items": [
+    {
+     "label": "Finished today",
+     "state": "yes"
+    },
+    {
+     "label": "Learned today",
+     "state": "yes"
+    },
+    {
+     "label": "Helped / was helped",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 75,
+   "duration": 7.3,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "One line each",
+   "items": [
+    {
+     "label": "Fixed the login page bug"
+    },
+    {
+     "label": "Learned to read the build log"
+    },
+    {
+     "label": "Helped set up the test database"
+    }
+   ]
+  },
+  {
+   "start": 82.5,
+   "duration": 8.5,
+   "type": "comparison",
+   "side": "right",
+   "text": "Busy or changed?",
+   "left": {
+    "label": "Busy",
+    "text": "Not a fact"
+   },
+   "right": {
+    "label": "Changed",
+    "text": "A finished task is a fact"
+   }
+  },
+  {
+   "start": 91.3,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "Could someone check this line later?",
+   "side": "left"
+  },
+  {
+   "start": 94.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Add proof",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 97.5,
+   "duration": 3.5,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Proof means",
+   "items": [
+    {
+     "label": "A link"
+    },
+    {
+     "label": "A ticket number"
+    },
+    {
+     "label": "Pull request, screenshot"
+    }
+   ]
+  },
+  {
+   "start": 101.1,
+   "duration": 7.2,
+   "type": "quote_pull",
+   "text": "Here is the ticket, and here is the change.",
+   "eyebrow": "Not: I think I fixed that"
+  },
+  {
+   "start": 109,
+   "duration": 5,
+   "type": "keyword_chip",
+   "text": "Praise message: copy it, add the date",
+   "side": "right"
+  },
+  {
+   "start": 114.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Kind words from a senior",
+   "side": "left"
+  },
+  {
+   "start": 118.1,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "No client data in personal notes",
+   "side": "right"
+  },
+  {
+   "start": 123.6,
+   "duration": 4.6,
+   "type": "comparison",
+   "side": "right",
+   "text": "In your personal log",
+   "left": {
+    "label": "Write",
+    "text": "Ticket no. + short note"
+   },
+   "right": {
+    "label": "Keep in company",
+    "text": "Client data, passwords"
+   }
+  },
+  {
+   "start": 128.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Weekly review",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 131.65,
+   "duration": 2.55,
+   "type": "number_roll",
+   "value": 10,
+   "label": "minutes every Friday"
+  },
+  {
+   "start": 134.9,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Read your 5 days of notes",
+   "side": "right"
+  },
+  {
+   "start": 138.5,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Pick the best two",
+   "side": "left"
+  },
+  {
+   "start": 141.5,
+   "duration": 6.5,
+   "type": "quote_pull",
+   "text": "I fixed the login bug, and users can now sign in without the error.",
+   "eyebrow": "One sentence, with a result"
+  },
+  {
+   "start": 148.3,
+   "duration": 4.9,
+   "type": "keyword_chip",
+   "text": "Once a month: update your manager",
+   "side": "right"
+  },
+  {
+   "start": 153.5,
+   "duration": 3.6,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Three lines",
+   "items": [
+    {
+     "label": "Completed"
+    },
+    {
+     "label": "Learning"
+    },
+    {
+     "label": "Need help"
+    }
+   ]
+  },
+  {
+   "start": 158.5,
+   "duration": 8.5,
+   "type": "flow_diagram",
+   "text": "How it adds up",
+   "items": [
+    {
+     "label": "Daily notes"
+    },
+    {
+     "label": "Friday summary"
+    },
+    {
+     "label": "Monthly update"
+    },
+    {
+     "label": "Appraisal"
+    }
+   ]
+  },
+  {
+   "start": 167.4,
+   "duration": 7.5,
+   "type": "checklist",
+   "side": "right",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Write 3 lines daily",
+     "state": "yes"
+    },
+    {
+     "label": "Add proof",
+     "state": "yes"
+    },
+    {
+     "label": "Friday: 2 sentences with results",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 175.2,
+   "duration": 9.5,
+   "type": "quote_pull",
+   "text": "Do you keep a work log today?",
+   "eyebrow": "Comment yes or no, and your tool"
+  },
+  {
+   "start": 184.9,
+   "duration": 4.4,
+   "type": "quote_pull",
+   "text": "Subscribe to Crack IT",
+   "eyebrow": "Like · Subscribe"
+  },
+  {
+   "start": 189.5,
+   "duration": 2.5,
+   "type": "big_statement",
+   "text": "Start your log today.",
+   "eyebrow": "not at appraisal time"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/desk-notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 6.47,
+   "index": 0
+  },
+  {
+   "start": 6.47,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "FIRST TECH JOB",
+    "label": "this video is for you"
+   },
+   "end": 13.06,
+   "index": 1
+  },
+  {
+   "start": 13.06,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 MIN / DAY",
+    "label": "a three-step habit"
+   },
+   "end": 17.09,
+   "index": 2
+  },
+  {
+   "start": 17.09,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "decides your rating"
+   },
+   "end": 21.46,
+   "index": 3
+  },
+  {
+   "start": 21.46,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 25.65,
+   "index": 4
+  },
+  {
+   "start": 25.65,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 31.66,
+   "index": 5
+  },
+  {
+   "start": 31.66,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LAST 2 WEEKS",
+    "label": "is all you remember"
+   },
+   "end": 36.22,
+   "index": 6
+  },
+  {
+   "start": 36.22,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "RAVI",
+    "label": "July to December"
+   },
+   "end": 43.27,
+   "index": 7
+  },
+  {
+   "start": 43.27,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "A QUIET FRESHER",
+    "label": "the rating he got"
+   },
+   "end": 51.91,
+   "index": 8
+  },
+  {
+   "start": 51.91,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "THE TRAP",
+    "label": "only you see all your work"
+   },
+   "end": 57.43,
+   "index": 9
+  },
+  {
+   "start": 57.43,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 60.6,
+   "index": 10
+  },
+  {
+   "start": 60.6,
+   "kind": "broll",
+   "src": "assets/broll/keyboard.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 68.5,
+   "index": 11
+  },
+  {
+   "start": 68.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 THINGS",
+    "label": "finished · learned · helped"
+   },
+   "end": 74.92,
+   "index": 12
+  },
+  {
+   "start": 74.92,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE LINE EACH",
+    "label": "a few words"
+   },
+   "end": 82.43,
+   "index": 13
+  },
+  {
+   "start": 82.43,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CHANGED",
+    "label": "not busy"
+   },
+   "end": 91.2,
+   "index": 14
+  },
+  {
+   "start": 91.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CHECKABLE?",
+    "label": "if yes, keep it"
+   },
+   "end": 94.34,
+   "index": 15
+  },
+  {
+   "start": 94.34,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 97.5,
+   "index": 16
+  },
+  {
+   "start": 97.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "PROOF",
+    "label": "link · ticket · PR · screenshot"
+   },
+   "end": 108.62,
+   "index": 17
+  },
+  {
+   "start": 108.62,
+   "kind": "broll",
+   "src": "assets/broll/writing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 117.94,
+   "index": 18
+  },
+  {
+   "start": 117.94,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO CLIENT DATA",
+    "label": "in a personal log"
+   },
+   "end": 123.5,
+   "index": 19
+  },
+  {
+   "start": 123.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "TICKET NO.",
+    "label": "plus a short note"
+   },
+   "end": 128.39,
+   "index": 20
+  },
+  {
+   "start": 128.39,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 131.6,
+   "index": 21
+  },
+  {
+   "start": 131.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 MIN",
+    "label": "every Friday"
+   },
+   "end": 134.34,
+   "index": 22
+  },
+  {
+   "start": 134.34,
+   "kind": "broll",
+   "src": "assets/broll/typing-white.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 141.36,
+   "index": 23
+  },
+  {
+   "start": 141.36,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE SENTENCE",
+    "label": "with a result"
+   },
+   "end": 148.1,
+   "index": 24
+  },
+  {
+   "start": 148.1,
+   "kind": "broll",
+   "src": "assets/broll/desk-notes.mp4",
+   "media_start": 15,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 153.4,
+   "index": 25
+  },
+  {
+   "start": 153.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 LINES",
+    "label": "monthly update"
+   },
+   "end": 157.25,
+   "index": 26
+  },
+  {
+   "start": 157.25,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "TWO BENEFITS",
+    "label": "for appraisal time"
+   },
+   "end": 160.97,
+   "index": 27
+  },
+  {
+   "start": 160.97,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "JUST COPY",
+    "label": "from a list you wrote"
+   },
+   "end": 167.23,
+   "index": 28
+  },
+  {
+   "start": 167.23,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "DAILY · PROOF · FRIDAY",
+    "label": "to sum up"
+   },
+   "end": 175.1,
+   "index": 29
+  },
+  {
+   "start": 175.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "YES OR NO?",
+    "label": "and which tool"
+   },
+   "end": 184.82,
+   "index": 30
+  },
+  {
+   "start": 184.82,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 192.07,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}
