@@ -1,0 +1,664 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "No reply?",
+   "eyebrow": "Crack IT · Day 145",
+   "style_hint": "3 steps to follow up politely"
+  },
+  {
+   "start": 3.6,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Sent Monday. Still no reply.",
+   "side": "right"
+  },
+  {
+   "start": 9,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Your work is stuck",
+   "side": "left"
+  },
+  {
+   "start": 16.4,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "One move can hurt you",
+   "side": "right"
+  },
+  {
+   "start": 19.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why people go quiet",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 23.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Silence is rarely personal",
+   "side": "right"
+  },
+  {
+   "start": 26.7,
+   "duration": 8.8,
+   "type": "checklist",
+   "side": "right",
+   "text": "Why seniors go quiet",
+   "items": [
+    {
+     "label": "Back-to-back meetings",
+     "state": "yes"
+    },
+    {
+     "label": "Leave or time zone",
+     "state": "yes"
+    },
+    {
+     "label": "Production problem",
+     "state": "yes"
+    },
+    {
+     "label": "Message buried under 30",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 36.4,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "No clear question = postponed",
+   "side": "left"
+  },
+  {
+   "start": 39.8,
+   "duration": 3.9,
+   "type": "quote_pull",
+   "text": "I will answer this when I have time to think.",
+   "eyebrow": "The postponed message"
+  },
+  {
+   "start": 44.3,
+   "duration": 2.7,
+   "type": "side_note",
+   "text": "Do not wait forever either",
+   "side": "right"
+  },
+  {
+   "start": 49,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: fix the message",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 52.9,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Question in the first line",
+   "side": "left"
+  },
+  {
+   "start": 55.5,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Context · what you tried · by when",
+   "side": "right"
+  },
+  {
+   "start": 60.4,
+   "duration": 5.6,
+   "type": "quote_pull",
+   "text": "Should the error message come from the server or the screen?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 66.4,
+   "duration": 7.2,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "Then add",
+   "items": [
+    {
+     "label": "Checked the design file"
+    },
+    {
+     "label": "Checked the older code"
+    },
+    {
+     "label": "Need it by tomorrow afternoon"
+    }
+   ]
+  },
+  {
+   "start": 75.6,
+   "duration": 3.6,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": " sec",
+   "text": "to answer, without opening anything"
+  },
+  {
+   "start": 79.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: wait, then nudge",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 83.4,
+   "duration": 7.4,
+   "type": "timeline",
+   "side": "right",
+   "text": "A fair wait",
+   "items": [
+    {
+     "label": "Send",
+     "sublabel": "Clear question"
+    },
+    {
+     "label": "Next day, midday",
+     "sublabel": "One short nudge"
+    },
+    {
+     "label": "Half a day if urgent",
+     "sublabel": "When you are blocked"
+    }
+   ]
+  },
+  {
+   "start": 91.5,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "No lone 'hello'",
+   "side": "left"
+  },
+  {
+   "start": 94.5,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Not 10 in an hour",
+   "side": "right"
+  },
+  {
+   "start": 97.2,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Reply on the same thread",
+   "side": "right"
+  },
+  {
+   "start": 101.3,
+   "duration": 5.3,
+   "type": "quote_pull",
+   "text": "Just checking if you had a chance to look at this. Thank you.",
+   "eyebrow": "A one-line nudge"
+  },
+  {
+   "start": 107.6,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Polite · short · a reason",
+   "side": "right"
+  },
+  {
+   "start": 110.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: change the channel",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 114,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Call or walk to their desk",
+   "side": "left"
+  },
+  {
+   "start": 116.8,
+   "duration": 3.5,
+   "type": "quote_pull",
+   "text": "Does anyone know who can answer this?",
+   "eyebrow": "In the team channel"
+  },
+  {
+   "start": 121,
+   "duration": 7.9,
+   "type": "flow_diagram",
+   "text": "The ladder",
+   "items": [
+    {
+     "label": "Message"
+    },
+    {
+     "label": "One nudge"
+    },
+    {
+     "label": "Call or team channel"
+    },
+    {
+     "label": "Tell your manager"
+    }
+   ]
+  },
+  {
+   "start": 129.4,
+   "duration": 6.2,
+   "type": "quote_pull",
+   "text": "I am waiting on an answer from this person. Is there someone else I should ask?",
+   "eyebrow": "Tell your manager calmly"
+  },
+  {
+   "start": 137,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "An update, not a complaint",
+   "side": "left"
+  },
+  {
+   "start": 141.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 144.8,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Do not copy your manager to pressure someone",
+   "side": "right"
+  },
+  {
+   "start": 151.5,
+   "duration": 5.7,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Right order",
+   "items": [
+    {
+     "label": "The person"
+    },
+    {
+     "label": "The team"
+    },
+    {
+     "label": "Your manager"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 157.9,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Pick up another task",
+   "side": "left"
+  },
+  {
+   "start": 160.4,
+   "duration": 2,
+   "type": "side_note",
+   "text": "People notice",
+   "side": "right"
+  },
+  {
+   "start": 162.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Quick recap",
+   "eyebrow": "Section 06",
+   "numeral": "",
+   "section": 5
+  },
+  {
+   "start": 165.9,
+   "duration": 5.6,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Easy message"
+    },
+    {
+     "label": "One nudge"
+    },
+    {
+     "label": "Change channel"
+    }
+   ]
+  },
+  {
+   "start": 173.8,
+   "duration": 5.5,
+   "type": "quote_pull",
+   "text": "Your longest wait for a reply, and how you finally got it answered.",
+   "eyebrow": "Tell me in the comments"
+  },
+  {
+   "start": 182.3,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/phone-text.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.2,
+   "index": 0
+  },
+  {
+   "start": 8.2,
+   "kind": "broll",
+   "src": "assets/broll/worried.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 15.4,
+   "index": 1
+  },
+  {
+   "start": 15.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "follow up without annoying anyone"
+   },
+   "end": 19.24,
+   "index": 2
+  },
+  {
+   "start": 19.24,
+   "kind": "broll",
+   "src": "assets/broll/office-busy.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 26.4,
+   "index": 3
+  },
+  {
+   "start": 26.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "NOT PERSONAL",
+    "label": "they are busy, not ignoring you"
+   },
+   "end": 35.92,
+   "index": 4
+  },
+  {
+   "start": 35.92,
+   "kind": "broll",
+   "src": "assets/broll/hallway.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 43.99,
+   "index": 5
+  },
+  {
+   "start": 43.99,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RULE 1",
+    "label": "not personal, not forever"
+   },
+   "end": 48.71,
+   "index": 6
+  },
+  {
+   "start": 48.71,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 1",
+    "label": "make it easy to answer"
+   },
+   "end": 54.71,
+   "index": 7
+  },
+  {
+   "start": 54.71,
+   "kind": "broll",
+   "src": "assets/broll/woman-phone.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 60.27,
+   "index": 8
+  },
+  {
+   "start": 60.27,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAMPLE",
+    "label": "an easy message"
+   },
+   "end": 66.16,
+   "index": 9
+  },
+  {
+   "start": 66.16,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CONTEXT",
+    "label": "what you tried, and by when"
+   },
+   "end": 74.14,
+   "index": 10
+  },
+  {
+   "start": 74.14,
+   "kind": "broll",
+   "src": "assets/broll/office-busy.mp4",
+   "media_start": 5,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 79.44,
+   "index": 11
+  },
+  {
+   "start": 79.44,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 2",
+    "label": "wait, then nudge"
+   },
+   "end": 91.15,
+   "index": 12
+  },
+  {
+   "start": 91.15,
+   "kind": "broll",
+   "src": "assets/broll/phone-text.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 96.55,
+   "index": 13
+  },
+  {
+   "start": 96.55,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAME THREAD",
+    "label": "keep the old context"
+   },
+   "end": 101.09,
+   "index": 14
+  },
+  {
+   "start": 101.09,
+   "kind": "broll",
+   "src": "assets/broll/window-wait.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 107.14,
+   "index": 15
+  },
+  {
+   "start": 107.14,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SHORT + POLITE",
+    "label": "say why it matters"
+   },
+   "end": 110.05,
+   "index": 16
+  },
+  {
+   "start": 110.05,
+   "kind": "broll",
+   "src": "assets/broll/walking-talk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 120.45,
+   "index": 17
+  },
+  {
+   "start": 120.45,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "change the channel"
+   },
+   "end": 129.11,
+   "index": 18
+  },
+  {
+   "start": 129.11,
+   "kind": "broll",
+   "src": "assets/broll/colleagues-talk.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 136,
+   "index": 19
+  },
+  {
+   "start": 136,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NOT IDLE",
+    "label": "not blaming anyone"
+   },
+   "end": 141.29,
+   "index": 20
+  },
+  {
+   "start": 141.29,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "THE TRAP",
+    "label": "never go over their head"
+   },
+   "end": 149.25,
+   "index": 21
+  },
+  {
+   "start": 149.25,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "TRUST",
+    "label": "hard to rebuild in year one"
+   },
+   "end": 157.47,
+   "index": 22
+  },
+  {
+   "start": 157.47,
+   "kind": "broll",
+   "src": "assets/broll/office-busy.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 162.44,
+   "index": 23
+  },
+  {
+   "start": 162.44,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RECAP",
+    "label": "3 steps"
+   },
+   "end": 171.83,
+   "index": 24
+  },
+  {
+   "start": 171.83,
+   "kind": "broll",
+   "src": "assets/broll/meeting-room.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 179.83,
+   "index": 25
+  },
+  {
+   "start": 179.83,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 186.27,
+   "index": 26
+  }
+ ],
+ "camera_moves": []
+}

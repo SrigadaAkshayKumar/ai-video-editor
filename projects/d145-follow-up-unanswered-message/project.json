@@ -1,0 +1,102 @@
+{
+  "name": "d145-follow-up-unanswered-message",
+  "createdAt": "2026-12-05T04:44:36.526Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d145-follow-up-unanswered-message/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d145/d145-voice.wav",
+    "duration": 188.76,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d145-follow-up-unanswered-message/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d145/d145_follow_up_unanswered_message_voiceover.txt",
+    "words": 682,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d145-follow-up-unanswered-message/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Silence",
+    "People"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 19.2,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-05T04:47:19.336Z",
+      "words": 678,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-05T04:47:24.794Z",
+      "segments": 12,
+      "kept": 186.267
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:05:29.835Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d145-follow-up-unanswered-message/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:05:44.542Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:05:44.568Z",
+      "groups": 182
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-05T05:05:51.327Z",
+      "music": 0,
+      "sfx": 17
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-05T05:08:17.896Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d145-follow-up-unanswered-message/output/final-16x9.mp4",
+      "duration": 196.288
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.955248,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d145-follow-up-unanswered-message/work/cleancut.wav",
+    "duration": 186.266583,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

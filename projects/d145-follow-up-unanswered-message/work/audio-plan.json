@@ -1,0 +1,110 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "title"
+  },
+  {
+   "time": 19.5,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Why people go quiet"
+  },
+  {
+   "time": 39.9,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  },
+  {
+   "time": 49,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Step 1: fix the message"
+  },
+  {
+   "time": 60.5,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  },
+  {
+   "time": 75.2,
+   "sfx": "riser",
+   "gain": 0.9,
+   "reason": "number_roll structure"
+  },
+  {
+   "time": 79.7,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Step 2: wait, then nudge"
+  },
+  {
+   "time": 83,
+   "sfx": "riser",
+   "gain": 0.9,
+   "reason": "timeline structure"
+  },
+  {
+   "time": 101.4,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  },
+  {
+   "time": 110.3,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Step 3: change the channel"
+  },
+  {
+   "time": 116.9,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  },
+  {
+   "time": 120.6,
+   "sfx": "riser",
+   "gain": 0.9,
+   "reason": "flow_diagram structure"
+  },
+  {
+   "time": 129.5,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  },
+  {
+   "time": 141.5,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: The trap"
+  },
+  {
+   "time": 162.6,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter: Quick recap"
+  },
+  {
+   "time": 165.5,
+   "sfx": "riser",
+   "gain": 0.9,
+   "reason": "flow_diagram structure"
+  },
+  {
+   "time": 173.9,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "quote lands"
+  }
+ ]
+}
