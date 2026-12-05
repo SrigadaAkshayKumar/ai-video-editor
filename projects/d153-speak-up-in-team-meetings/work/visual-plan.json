@@ -1,0 +1,627 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.25,
+   "type": "title_slide",
+   "text": "Speak up!",
+   "eyebrow": "Crack IT · Day 153",
+   "style_hint": "3 steps for team meetings"
+  },
+  {
+   "start": 5,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Silent 3 weeks = \"quiet\"",
+   "side": "right"
+  },
+  {
+   "start": 10,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Freshers in team meetings",
+   "side": "left"
+  },
+  {
+   "start": 13.2,
+   "duration": 3.2,
+   "type": "timeline",
+   "side": "right",
+   "text": "Three steps",
+   "current": 0,
+   "items": [
+    {
+     "label": "Prepare",
+     "sublabel": ""
+    },
+    {
+     "label": "Speak early",
+     "sublabel": ""
+    },
+    {
+     "label": "Repeat back",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 16.6,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "One trap: ?",
+   "side": "right"
+  },
+  {
+   "start": 20.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Why silence costs you",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 26,
+   "duration": 9,
+   "type": "comparison",
+   "side": "right",
+   "text": "What the team knows",
+   "left": {
+    "label": "Never speaks",
+    "text": "Nothing about you"
+   },
+   "right": {
+    "label": "One line per meeting",
+    "text": "You follow the work"
+   }
+  },
+  {
+   "start": 37,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Not big ideas. Just following.",
+   "side": "left"
+  },
+  {
+   "start": 43.5,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Short, sensible line = enough",
+   "side": "left"
+  },
+  {
+   "start": 47.3,
+   "duration": 3.1,
+   "type": "big_statement",
+   "text": "One useful thing. Every meeting.",
+   "eyebrow": "The goal"
+  },
+  {
+   "start": 51.3,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step one: prepare one line",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 54.6,
+   "duration": 5.5,
+   "type": "checklist",
+   "side": "right",
+   "text": "Before you join",
+   "items": [
+    {
+     "label": "Read invite or agenda",
+     "state": "yes"
+    },
+    {
+     "label": "Check last project message",
+     "state": "yes"
+    },
+    {
+     "label": "Write one line in notes",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "duration": 5,
+   "type": "quote_pull",
+   "text": "Is this change only for the login page, or for all pages?",
+   "eyebrow": "Sample question, not a real quote"
+  },
+  {
+   "start": 66.4,
+   "duration": 2.9,
+   "type": "quote_pull",
+   "text": "First part done. Second in progress.",
+   "eyebrow": "Sample status line"
+  },
+  {
+   "start": 70.3,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "Written beats improvised",
+   "side": "left"
+  },
+  {
+   "start": 74.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Sample story, not a real person",
+   "side": "left"
+  },
+  {
+   "start": 80,
+   "duration": 5.2,
+   "type": "keyword_chip",
+   "text": "Week 3: asked first",
+   "side": "right"
+  },
+  {
+   "start": 86.2,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step two: speak early",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 91.4,
+   "duration": 9.9,
+   "type": "timeline",
+   "side": "right",
+   "text": "Your meeting",
+   "current": 0,
+   "items": [
+    {
+     "label": "First 10 min",
+     "sublabel": "Speak here"
+    },
+    {
+     "label": "Middle",
+     "sublabel": ""
+    },
+    {
+     "label": "Last minutes",
+     "sublabel": "Feels like a risk"
+    }
+   ]
+  },
+  {
+   "start": 103.4,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "\"Quick question on this point.\"",
+   "side": "left"
+  },
+  {
+   "start": 106.8,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "\"Let me check my understanding.\"",
+   "side": "right"
+  },
+  {
+   "start": 111.2,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "On a video call",
+   "items": [
+    {
+     "label": "Unmute"
+    },
+    {
+     "label": "Opening phrase"
+    },
+    {
+     "label": "Your one line"
+    },
+    {
+     "label": "Mute"
+    }
+   ]
+  },
+  {
+   "start": 119.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step three: repeat back",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 125.6,
+   "duration": 4.3,
+   "type": "quote_pull",
+   "text": "I will fix the date format by Thursday. Is that right?",
+   "eyebrow": "Sample line"
+  },
+  {
+   "start": 130.1,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Ten seconds. Days saved.",
+   "side": "right"
+  },
+  {
+   "start": 133.7,
+   "duration": 9,
+   "type": "checklist",
+   "side": "right",
+   "text": "After the meeting",
+   "items": [
+    {
+     "label": "Say the task back",
+     "state": "yes"
+    },
+    {
+     "label": "Add a date",
+     "state": "yes"
+    },
+    {
+     "label": "Post it in chat",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 144.4,
+   "duration": 3.9,
+   "type": "quote_pull",
+   "text": "I had one doubt about the point on testing. Can I ask it here?",
+   "eyebrow": "Sample message"
+  },
+  {
+   "start": 148.6,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Late question > no question",
+   "side": "left"
+  },
+  {
+   "start": 151.2,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 154.8,
+   "duration": 6.7,
+   "type": "keyword_chip",
+   "text": "Speaking just to be seen",
+   "side": "right"
+  },
+  {
+   "start": 163.9,
+   "duration": 7.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Before you speak",
+   "left": {
+    "label": "New point or shared doubt",
+    "text": "Say it"
+   },
+   "right": {
+    "label": "Already answered",
+    "text": "Wait, ask privately"
+   }
+  },
+  {
+   "start": 175.2,
+   "duration": 5,
+   "type": "quote_pull",
+   "text": "Can I check one thing with you after the meeting?",
+   "eyebrow": "Sample line"
+  },
+  {
+   "start": 180.6,
+   "duration": 7.7,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Prepare one line"
+    },
+    {
+     "label": "Speak early"
+    },
+    {
+     "label": "Repeat back"
+    },
+    {
+     "label": "Skip the trap"
+    }
+   ]
+  },
+  {
+   "start": 189,
+   "duration": 9.8,
+   "type": "quote_pull",
+   "text": "What stops you from speaking up?",
+   "eyebrow": "Fear · English · Strict senior"
+  },
+  {
+   "start": 199.4,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/meetroom.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 9.21,
+   "index": 0
+  },
+  {
+   "start": 9.21,
+   "kind": "broll",
+   "src": "assets/broll/colleagues.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 20.4,
+   "index": 1
+  },
+  {
+   "start": 20.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 25.85,
+   "index": 2
+  },
+  {
+   "start": 25.85,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NOTHING",
+    "label": "is what they know about you"
+   },
+   "end": 35.6,
+   "index": 3
+  },
+  {
+   "start": 35.6,
+   "kind": "broll",
+   "src": "assets/broll/present.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 42.98,
+   "index": 4
+  },
+  {
+   "start": 42.98,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 LINE",
+    "label": "every meeting"
+   },
+   "end": 51.25,
+   "index": 5
+  },
+  {
+   "start": 51.25,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 54.05,
+   "index": 6
+  },
+  {
+   "start": 54.05,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WRITE IT",
+    "label": "before you join"
+   },
+   "end": 60.22,
+   "index": 7
+  },
+  {
+   "start": 60.22,
+   "kind": "broll",
+   "src": "assets/broll/flatnotes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 69.91,
+   "index": 8
+  },
+  {
+   "start": 69.91,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 74.5,
+   "index": 9
+  },
+  {
+   "start": 74.5,
+   "kind": "broll",
+   "src": "assets/broll/desks.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 86.16,
+   "index": 10
+  },
+  {
+   "start": 86.16,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 91.03,
+   "index": 11
+  },
+  {
+   "start": 91.03,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 MIN",
+    "label": "first half of the meeting"
+   },
+   "end": 102.16,
+   "index": 12
+  },
+  {
+   "start": 102.16,
+   "kind": "broll",
+   "src": "assets/broll/sofa.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 110.85,
+   "index": 13
+  },
+  {
+   "start": 110.85,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "UNMUTE",
+    "label": "then speak"
+   },
+   "end": 119.41,
+   "index": 14
+  },
+  {
+   "start": 119.41,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 122.53,
+   "index": 15
+  },
+  {
+   "start": 122.53,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SAY IT BACK",
+    "label": "one sentence and a date"
+   },
+   "end": 133.35,
+   "index": 16
+  },
+  {
+   "start": 133.35,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "IN WRITING",
+    "label": "proof of what was agreed"
+   },
+   "end": 143.36,
+   "index": 17
+  },
+  {
+   "start": 143.36,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 151.17,
+   "index": 18
+  },
+  {
+   "start": 151.17,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 154.4,
+   "index": 19
+  },
+  {
+   "start": 154.4,
+   "kind": "broll",
+   "src": "assets/broll/coders.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 161.67,
+   "index": 20
+  },
+  {
+   "start": 161.67,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NEW POINT?",
+    "label": "or a shared doubt"
+   },
+   "end": 172.56,
+   "index": 21
+  },
+  {
+   "start": 172.56,
+   "kind": "broll",
+   "src": "assets/broll/hallway.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 180.33,
+   "index": 22
+  },
+  {
+   "start": 180.33,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 188.68,
+   "index": 23
+  },
+  {
+   "start": 188.68,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMMENT",
+    "label": "what stops you?"
+   },
+   "end": 199.01,
+   "index": 24
+  },
+  {
+   "start": 199.01,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe"
+   },
+   "end": 203.33,
+   "index": 25
+  }
+ ],
+ "camera_moves": []
+}
