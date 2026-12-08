@@ -1,0 +1,101 @@
+{
+  "name": "d174-project-setup-first-week",
+  "createdAt": "2026-12-08T18:06:07.219Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d174-project-setup-first-week/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d174/d174-voice.wav",
+    "duration": 228.14,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d174-project-setup-first-week/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d174/d174_project_setup_first_week_voiceover.txt",
+    "words": 777,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d174-project-setup-first-week/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Follow"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 27.1,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-08T18:07:18.757Z",
+      "words": 777,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-08T18:07:21.618Z",
+      "segments": 15,
+      "kept": 222.9
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:26:32.738Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d174-project-setup-first-week/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:26:46.154Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:26:46.186Z",
+      "groups": 209
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-08T18:26:46.807Z",
+      "music": 0,
+      "sfx": 34
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:29:09.360Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d174-project-setup-first-week/output/final-16x9.mp4",
+      "duration": 232.917
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.984479,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d174-project-setup-first-week/work/cleancut.wav",
+    "duration": 222.9,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
