@@ -1,0 +1,827 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.65,
+   "type": "title_slide",
+   "text": "200 solved, still froze",
+   "eyebrow": "Crack IT · Day 168",
+   "style_hint": "A 3 step practice routine"
+  },
+  {
+   "start": 3.9,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Solved 200. Still froze.",
+   "side": "right"
+  },
+  {
+   "start": 6.7,
+   "duration": 4.7,
+   "type": "side_note",
+   "text": "Coding rounds · online tests · interviews",
+   "side": "left"
+  },
+  {
+   "start": 11.8,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "More problems is not more skill",
+   "side": "right"
+  },
+  {
+   "start": 15.4,
+   "duration": 5.4,
+   "type": "flow_diagram",
+   "text": "In this video",
+   "items": [
+    {
+     "label": "Why random fails"
+    },
+    {
+     "label": "3 step routine"
+    },
+    {
+     "label": "The costly habit"
+    }
+   ]
+  },
+  {
+   "start": 21.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Why random fails",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 24.7,
+   "duration": 5.7,
+   "type": "flow_diagram",
+   "text": "Random practice loop",
+   "items": [
+    {
+     "label": "Open problem"
+    },
+    {
+     "label": "Stuck: read solution"
+    },
+    {
+     "label": "Next problem"
+    }
+   ]
+  },
+  {
+   "start": 30.9,
+   "duration": 4.4,
+   "type": "big_statement",
+   "text": "That is only recognising",
+   "eyebrow": "recognise"
+  },
+  {
+   "start": 35.6,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "No solution in the interview",
+   "side": "left"
+  },
+  {
+   "start": 39.6,
+   "duration": 6.1,
+   "type": "comparison",
+   "side": "right",
+   "text": "Two different skills",
+   "left": {
+    "label": "Reading solutions",
+    "text": "Recognising"
+   },
+   "right": {
+    "label": "Solving alone",
+    "text": "Creating"
+   }
+  },
+  {
+   "start": 46.1,
+   "duration": 4.9,
+   "type": "big_statement",
+   "text": "Goal: solve a new problem alone",
+   "eyebrow": "goal"
+  },
+  {
+   "start": 51.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 1: Pattern",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 54.7,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Pattern, not number",
+   "side": "right"
+  },
+  {
+   "start": 58,
+   "duration": 9.2,
+   "type": "matrix_grid",
+   "text": "Common patterns",
+   "items": [
+    {
+     "label": "Arrays and strings"
+    },
+    {
+     "label": "Two pointers"
+    },
+    {
+     "label": "Hash maps"
+    },
+    {
+     "label": "Sorting and searching"
+    },
+    {
+     "label": "Stacks and queues"
+    },
+    {
+     "label": "Recursion"
+    },
+    {
+     "label": "Trees and graphs"
+    }
+   ]
+  },
+  {
+   "start": 67.5,
+   "duration": 7.5,
+   "type": "timeline",
+   "side": "right",
+   "text": "One pattern per week",
+   "items": [
+    {
+     "label": "Week 1",
+     "sublabel": "pattern A"
+    },
+    {
+     "label": "Week 2",
+     "sublabel": "pattern B"
+    },
+    {
+     "label": "Week 3",
+     "sublabel": "pattern C"
+    }
+   ]
+  },
+  {
+   "start": 75.4,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "Same idea, new costume",
+   "side": "left"
+  },
+  {
+   "start": 78.5,
+   "duration": 8.7,
+   "type": "quote_pull",
+   "text": "This looks like a hash map question.",
+   "eyebrow": "Sample story, not a real person"
+  },
+  {
+   "start": 89.1,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 2: Timer",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 92.5,
+   "duration": 4.9,
+   "type": "number_roll",
+   "value": 25,
+   "suffix": " min",
+   "text": "No hints"
+  },
+  {
+   "start": 97.7,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Slow answer first",
+   "side": "right"
+  },
+  {
+   "start": 100.5,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Slow but working beats nothing",
+   "side": "left"
+  },
+  {
+   "start": 104.3,
+   "duration": 5.6,
+   "type": "timeline",
+   "side": "left",
+   "text": "Stuck after 25 min?",
+   "items": [
+    {
+     "label": "Read hint",
+     "sublabel": "now allowed"
+    },
+    {
+     "label": "Close the page",
+     "sublabel": ""
+    },
+    {
+     "label": "Rewrite from memory",
+     "sublabel": ""
+    }
+   ]
+  },
+  {
+   "start": 110.1,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Notebook, one line",
+   "side": "right"
+  },
+  {
+   "start": 115,
+   "duration": 4.9,
+   "type": "checklist",
+   "text": "Notebook line",
+   "items": [
+    {
+     "label": "Which pattern was this",
+     "state": "yes"
+    },
+    {
+     "label": "What did I miss",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 120.1,
+   "duration": 6.3,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " lines",
+   "text": "After 30 problems: your weak spots"
+  },
+  {
+   "start": 126.6,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "The costly habit",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 129.8,
+   "duration": 4,
+   "type": "big_statement",
+   "text": "Never repeating a problem",
+   "eyebrow": "habit"
+  },
+  {
+   "start": 134,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "2 weeks later: gone",
+   "side": "right"
+  },
+  {
+   "start": 136.1,
+   "duration": 8.9,
+   "type": "checklist",
+   "text": "Sunday revision",
+   "items": [
+    {
+     "label": "Redo 3 old problems",
+     "state": "yes"
+    },
+    {
+     "label": "No notes",
+     "state": "yes"
+    },
+    {
+     "label": "Half the time",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 145.6,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Practise explaining",
+   "side": "left"
+  },
+  {
+   "start": 150,
+   "duration": 4.4,
+   "type": "big_statement",
+   "text": "Explain first, then code",
+   "eyebrow": "aloud"
+  },
+  {
+   "start": 154.7,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "The skill they check",
+   "side": "right"
+  },
+  {
+   "start": 159,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 3: Plan",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 162.1,
+   "duration": 2.5,
+   "type": "number_roll",
+   "value": 1,
+   "suffix": " hour",
+   "text": "a day beats 6 on Sunday"
+  },
+  {
+   "start": 164.8,
+   "duration": 10.4,
+   "type": "timeline",
+   "side": "right",
+   "text": "A simple week",
+   "items": [
+    {
+     "label": "Mon to Fri",
+     "sublabel": "1 problem, 25 min"
+    },
+    {
+     "label": "Saturday",
+     "sublabel": "redo the misses"
+    },
+    {
+     "label": "Sunday",
+     "sublabel": "3 old, no notes"
+    }
+   ]
+  },
+  {
+   "start": 175.4,
+   "duration": 3.6,
+   "type": "number_roll",
+   "value": 8,
+   "suffix": " weeks",
+   "text": "most common patterns"
+  },
+  {
+   "start": 179.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Plain editor or paper",
+   "side": "right"
+  },
+  {
+   "start": 183,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Many tests: no autocomplete",
+   "side": "left"
+  },
+  {
+   "start": 187.5,
+   "duration": 6.1,
+   "type": "comparison",
+   "side": "left",
+   "text": "Count is not skill",
+   "left": {
+    "label": "300 solved",
+    "text": "No pattern"
+   },
+   "right": {
+    "label": "60 solved",
+    "text": "With a notebook"
+   }
+  },
+  {
+   "start": 194.1,
+   "duration": 9.8,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "One pattern a week"
+    },
+    {
+     "label": "Timer + notebook line"
+    },
+    {
+     "label": "Redo old on Sunday"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 204.2,
+   "duration": 3.4,
+   "type": "big_statement",
+   "text": "My pattern this week",
+   "eyebrow": "comment"
+  },
+  {
+   "start": 207.9,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Not sure? Comment branch",
+   "side": "left"
+  },
+  {
+   "start": 210.4,
+   "duration": 4.3,
+   "type": "lower_third",
+   "text": "Subscribe to Crack IT",
+   "eyebrow": "Like · Subscribe"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.5,
+   "index": 0
+  },
+  {
+   "start": 6.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "FRESHERS",
+    "label": "coding rounds and tests"
+   },
+   "end": 11.7,
+   "index": 1
+  },
+  {
+   "start": 11.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "plus 1 costly habit"
+   },
+   "end": 21.13,
+   "index": 2
+  },
+  {
+   "start": 21.13,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 25,
+   "index": 3
+  },
+  {
+   "start": 25,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RANDOM",
+    "label": "practice, same loop"
+   },
+   "end": 30.8,
+   "index": 4
+  },
+  {
+   "start": 30.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 35.5,
+   "index": 5
+  },
+  {
+   "start": 35.5,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NO SOLUTION",
+    "label": "in the interview"
+   },
+   "end": 39.5,
+   "index": 6
+  },
+  {
+   "start": 39.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2 SKILLS",
+    "label": "recognise vs create"
+   },
+   "end": 46,
+   "index": 7
+  },
+  {
+   "start": 46,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SOLVE ALONE",
+    "label": "a new problem"
+   },
+   "end": 51.3,
+   "index": 8
+  },
+  {
+   "start": 51.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 54.6,
+   "index": 9
+  },
+  {
+   "start": 54.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 1",
+    "label": "pattern, not number"
+   },
+   "end": 58,
+   "index": 10
+  },
+  {
+   "start": 58,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "7 PATTERNS",
+    "label": "cover most questions"
+   },
+   "end": 67.4,
+   "index": 11
+  },
+  {
+   "start": 67.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 WEEK",
+    "label": "equals 1 pattern"
+   },
+   "end": 75.3,
+   "index": 12
+  },
+  {
+   "start": 75.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAME IDEA",
+    "label": "new costume"
+   },
+   "end": 78.4,
+   "index": 13
+  },
+  {
+   "start": 78.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 89,
+   "index": 14
+  },
+  {
+   "start": 89,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 92.4,
+   "index": 15
+  },
+  {
+   "start": 92.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO HINTS",
+    "label": "for 25 minutes"
+   },
+   "end": 97.6,
+   "index": 16
+  },
+  {
+   "start": 97.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SLOW",
+    "label": "beats nothing"
+   },
+   "end": 104.2,
+   "index": 17
+  },
+  {
+   "start": 104.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "HINT",
+    "label": "only after the timer"
+   },
+   "end": 110,
+   "index": 18
+  },
+  {
+   "start": 110,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 120.1,
+   "index": 19
+  },
+  {
+   "start": 120.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WEAK SPOTS",
+    "label": "show in your notes"
+   },
+   "end": 126.5,
+   "index": 20
+  },
+  {
+   "start": 126.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 129.7,
+   "index": 21
+  },
+  {
+   "start": 129.7,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NEVER",
+    "label": "repeating a problem"
+   },
+   "end": 134,
+   "index": 22
+  },
+  {
+   "start": 134,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "2 WEEKS",
+    "label": "later: forgotten"
+   },
+   "end": 136,
+   "index": 23
+  },
+  {
+   "start": 136,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SUNDAY",
+    "label": "redo 3, no notes"
+   },
+   "end": 145.5,
+   "index": 24
+  },
+  {
+   "start": 145.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "EXPLAIN",
+    "label": "out loud, like teaching"
+   },
+   "end": 154.6,
+   "index": 25
+  },
+  {
+   "start": 154.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "YOUR IDEA",
+    "label": "is what they check"
+   },
+   "end": 159,
+   "index": 26
+  },
+  {
+   "start": 159,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 161.7,
+   "index": 27
+  },
+  {
+   "start": 161.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 HOUR",
+    "label": "beats 6 on Sunday"
+   },
+   "end": 164.7,
+   "index": 28
+  },
+  {
+   "start": 164.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "A WEEK",
+    "label": "you can keep"
+   },
+   "end": 175.3,
+   "index": 29
+  },
+  {
+   "start": 175.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "8 WEEKS",
+    "label": "most common patterns"
+   },
+   "end": 179.3,
+   "index": 30
+  },
+  {
+   "start": 179.3,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "PLAIN",
+    "label": "editor or paper"
+   },
+   "end": 187.4,
+   "index": 31
+  },
+  {
+   "start": 187.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "60 vs 300",
+    "label": "notebook beats count"
+   },
+   "end": 194,
+   "index": 32
+  },
+  {
+   "start": 194,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RECAP",
+    "label": "3 steps, 1 habit"
+   },
+   "end": 204.2,
+   "index": 33
+  },
+  {
+   "start": 204.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMMENT",
+    "label": "your pattern"
+   },
+   "end": 210.2,
+   "index": 34
+  },
+  {
+   "start": 210.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 214.9,
+   "index": 35
+  }
+ ],
+ "camera_moves": []
+}
