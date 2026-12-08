@@ -1,0 +1,697 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.15,
+   "type": "title_slide",
+   "text": "Take-home assignment?",
+   "eyebrow": "Crack IT · Day 160",
+   "style_hint": "3 steps to finish it well"
+  },
+  {
+   "start": 4.4,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Two days. Where do I start?",
+   "side": "right"
+  },
+  {
+   "start": 6.9,
+   "duration": 6.4,
+   "type": "big_statement",
+   "text": "All this work, still rejected?",
+   "eyebrow": "the fear"
+  },
+  {
+   "start": 13.8,
+   "duration": 4.8,
+   "type": "stat_trio",
+   "text": "In this video",
+   "items": [
+    {
+     "label": "Steps",
+     "value": 3
+    },
+    {
+     "label": "Thing that matters most",
+     "value": 1
+    }
+   ]
+  },
+  {
+   "start": 19.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they give it",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 22.6,
+   "duration": 5.8,
+   "type": "checklist",
+   "text": "What they check",
+   "items": [
+    {
+     "label": "Do you read the question",
+     "state": "yes"
+    },
+    {
+     "label": "Is your work organised",
+     "state": "yes"
+    },
+    {
+     "label": "Can you explain it",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 28.7,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Not a huge project",
+   "side": "right"
+  },
+  {
+   "start": 31.5,
+   "duration": 2.7,
+   "type": "big_statement",
+   "text": "A few hours, not days",
+   "eyebrow": "size"
+  },
+  {
+   "start": 34.4,
+   "duration": 4.5,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "SAMPLE LINE, NOT REAL\nHow much time do you\nexpect this to take?"
+  },
+  {
+   "start": 39,
+   "duration": 5.1,
+   "type": "big_statement",
+   "text": "Show clear thinking",
+   "eyebrow": "goal"
+  },
+  {
+   "start": 44.25,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: Understand first",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 47.6,
+   "duration": 10.3,
+   "type": "checklist",
+   "text": "Write it down",
+   "items": [
+    {
+     "label": "What must it do",
+     "state": "yes"
+    },
+    {
+     "label": "Rules and tools",
+     "state": "yes"
+    },
+    {
+     "label": "Deadline and how to submit",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 58.4,
+   "duration": 4.1,
+   "type": "sample_answer",
+   "side": "right",
+   "text": "SAMPLE LINE, NOT REAL\nTwo questions about the\ntask, before I begin."
+  },
+  {
+   "start": 62.9,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "One email, not five",
+   "side": "left"
+  },
+  {
+   "start": 66.9,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "A good question shows you think",
+   "side": "right"
+  },
+  {
+   "start": 70.4,
+   "duration": 6.4,
+   "type": "side_note",
+   "text": "Ravi: illustrative example, not a real person",
+   "side": "left"
+  },
+  {
+   "start": 77,
+   "duration": 1.5,
+   "type": "keyword_chip",
+   "text": "README line skipped",
+   "side": "right"
+  },
+  {
+   "start": 78.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: Simple, planned",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 82,
+   "duration": 7.3,
+   "type": "flow_diagram",
+   "text": "Plan your time",
+   "items": [
+    {
+     "label": "Basic version works"
+    },
+    {
+     "label": "Test"
+    },
+    {
+     "label": "Improve"
+    },
+    {
+     "label": "Submit"
+    }
+   ]
+  },
+  {
+   "start": 89.5,
+   "duration": 3.2,
+   "type": "big_statement",
+   "text": "Simple that runs wins",
+   "eyebrow": "simple"
+  },
+  {
+   "start": 93,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Test like a stranger",
+   "side": "right"
+  },
+  {
+   "start": 98,
+   "duration": 5.3,
+   "type": "side_note",
+   "text": "Git: small steps, clear commits",
+   "side": "left"
+  },
+  {
+   "start": 103.6,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Write your own code",
+   "side": "right"
+  },
+  {
+   "start": 108.2,
+   "duration": 7.6,
+   "type": "quote_pull",
+   "text": "If you can't explain it, don't submit it.",
+   "eyebrow": "Remember"
+  },
+  {
+   "start": 116.05,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: Explain, submit",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 119.4,
+   "duration": 4.2,
+   "type": "word_swap",
+   "from": "?",
+   "to": "The explanation",
+   "text": "The thing I promised"
+  },
+  {
+   "start": 123.8,
+   "duration": 8,
+   "type": "checklist",
+   "text": "README: 4 or 5 lines",
+   "items": [
+    {
+     "label": "What it does",
+     "state": "yes"
+    },
+    {
+     "label": "How to run it",
+     "state": "yes"
+    },
+    {
+     "label": "Choices you made",
+     "state": "yes"
+    },
+    {
+     "label": "What you would improve",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 132,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "Not just a zip file",
+   "eyebrow": "note"
+  },
+  {
+   "start": 135.2,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Reviewer has to guess",
+   "side": "left"
+  },
+  {
+   "start": 139.9,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "A clear note shows how you think",
+   "side": "right"
+  },
+  {
+   "start": 144.3,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Submit hours early",
+   "side": "left"
+  },
+  {
+   "start": 147.7,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Polite email, thank you",
+   "side": "right"
+  },
+  {
+   "start": 150.95,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "This week",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 154.2,
+   "duration": 9.3,
+   "type": "checklist",
+   "text": "Do this week",
+   "items": [
+    {
+     "label": "One small task, 2 hours",
+     "state": "yes"
+    },
+    {
+     "label": "Write its README",
+     "state": "yes"
+    },
+    {
+     "label": "Keep a template in notes",
+     "state": "yes"
+    },
+    {
+     "label": "Ask if the task is too large",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 163.8,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "Template: fill details",
+   "side": "right"
+  },
+  {
+   "start": 165.9,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Test, not free work",
+   "side": "left"
+  },
+  {
+   "start": 170.7,
+   "duration": 3.9,
+   "type": "big_statement",
+   "text": "Too large? Ask first",
+   "eyebrow": "ask"
+  },
+  {
+   "start": 174.8,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Real product work: say no",
+   "side": "right"
+  },
+  {
+   "start": 179.3,
+   "duration": 6.7,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Understand the task first"
+    },
+    {
+     "label": "Simple and your own"
+    },
+    {
+     "label": "Explain, submit early"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 186.2,
+   "duration": 5.7,
+   "type": "big_statement",
+   "text": "Your take-home story?",
+   "eyebrow": "comment"
+  },
+  {
+   "start": 192.1,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Best answers pinned",
+   "side": "left"
+  },
+  {
+   "start": 196.1,
+   "duration": 4.8,
+   "type": "lower_third",
+   "text": "Subscribe to Crack IT",
+   "eyebrow": "Like · Subscribe"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.7,
+   "index": 0
+  },
+  {
+   "start": 6.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2 DAYS",
+    "label": "and just a task"
+   },
+   "end": 13.72,
+   "index": 1
+  },
+  {
+   "start": 13.72,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "to finish it well"
+   },
+   "end": 19.12,
+   "index": 2
+  },
+  {
+   "start": 19.12,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 28.57,
+   "index": 3
+  },
+  {
+   "start": 28.57,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "FEW HOURS",
+    "label": "not a few days"
+   },
+   "end": 38.93,
+   "index": 4
+  },
+  {
+   "start": 38.93,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CLEAR",
+    "label": "thinking beats size"
+   },
+   "end": 44.22,
+   "index": 5
+  },
+  {
+   "start": 44.22,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 51.1,
+   "index": 6
+  },
+  {
+   "start": 51.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 THINGS",
+    "label": "to write down"
+   },
+   "end": 58.38,
+   "index": 7
+  },
+  {
+   "start": 58.38,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 EMAIL",
+    "label": "all questions together"
+   },
+   "end": 70.22,
+   "index": 8
+  },
+  {
+   "start": 70.22,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "RAVI",
+    "label": "illustrative example"
+   },
+   "end": 78.65,
+   "index": 9
+  },
+  {
+   "start": 78.65,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 82,
+   "index": 10
+  },
+  {
+   "start": 82,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SIMPLE",
+    "label": "works first, then better"
+   },
+   "end": 92.83,
+   "index": 11
+  },
+  {
+   "start": 92.83,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 103.4,
+   "index": 12
+  },
+  {
+   "start": 103.4,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "YOUR OWN",
+    "label": "explain every line"
+   },
+   "end": 108,
+   "index": 13
+  },
+  {
+   "start": 108,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO COPY",
+    "label": "full solutions are risky"
+   },
+   "end": 116.02,
+   "index": 14
+  },
+  {
+   "start": 116.02,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 123.72,
+   "index": 15
+  },
+  {
+   "start": 123.72,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "README",
+    "label": "4 or 5 lines"
+   },
+   "end": 131.91,
+   "index": 16
+  },
+  {
+   "start": 131.91,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NOT A ZIP",
+    "label": "send a note with it"
+   },
+   "end": 137.85,
+   "index": 17
+  },
+  {
+   "start": 137.85,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CLEAR NOTE",
+    "label": "easy to check"
+   },
+   "end": 144.15,
+   "index": 18
+  },
+  {
+   "start": 144.15,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "EARLY",
+    "label": "a few hours before"
+   },
+   "end": 150.87,
+   "index": 19
+  },
+  {
+   "start": 150.87,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 153.96,
+   "index": 20
+  },
+  {
+   "start": 153.96,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 163.6,
+   "index": 21
+  },
+  {
+   "start": 163.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "TEMPLATE",
+    "label": "keep one in your notes"
+   },
+   "end": 165.75,
+   "index": 22
+  },
+  {
+   "start": 165.75,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "FREE WORK",
+    "label": "test, not free work"
+   },
+   "end": 170.55,
+   "index": 23
+  },
+  {
+   "start": 170.55,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "TOO BIG?",
+    "label": "ask, then say no politely"
+   },
+   "end": 179.14,
+   "index": 24
+  },
+  {
+   "start": 179.14,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "understand · simple · explain"
+   },
+   "end": 186.09,
+   "index": 25
+  },
+  {
+   "start": 186.09,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMMENT",
+    "label": "your assignment story"
+   },
+   "end": 196.04,
+   "index": 26
+  },
+  {
+   "start": 196.04,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 201.17,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}
