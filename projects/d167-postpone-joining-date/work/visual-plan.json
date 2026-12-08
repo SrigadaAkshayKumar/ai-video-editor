@@ -1,0 +1,668 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.55,
+   "type": "title_slide",
+   "text": "Cannot join on your date?",
+   "eyebrow": "Crack IT · Day 167",
+   "style_hint": "3 steps to a new joining date"
+  },
+  {
+   "start": 4,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "I cannot join",
+   "side": "right"
+  },
+  {
+   "start": 8,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Silent = offer at risk",
+   "side": "left"
+  },
+  {
+   "start": 12.4,
+   "duration": 6.6,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Ask early, in writing"
+    },
+    {
+     "label": "Reason, proof, date"
+    },
+    {
+     "label": "Written reply"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 19.4,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "The one mistake: ?",
+   "side": "left"
+  },
+  {
+   "start": 24.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Can you ask?",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 27.6,
+   "duration": 3.8,
+   "type": "big_statement",
+   "text": "A request, not a right",
+   "eyebrow": "request"
+  },
+  {
+   "start": 31.8,
+   "duration": 2.4,
+   "type": "side_note",
+   "text": "Rules differ by company",
+   "side": "left"
+  },
+  {
+   "start": 34.5,
+   "duration": 8.5,
+   "type": "checklist",
+   "text": "Reasons companies hear",
+   "items": [
+    {
+     "label": "Medical problem",
+     "state": "yes"
+    },
+    {
+     "label": "Pending final result",
+     "state": "yes"
+    },
+    {
+     "label": "Family emergency",
+     "state": "yes"
+    },
+    {
+     "label": "Exam clash",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 43.4,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Weak: holiday first",
+   "side": "right"
+  },
+  {
+   "start": 46.7,
+   "duration": 5.2,
+   "type": "big_statement",
+   "text": "It is how you ask",
+   "eyebrow": "how"
+  },
+  {
+   "start": 52.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: Ask early",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 56,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Earlier, more options",
+   "side": "left"
+  },
+  {
+   "start": 59.3,
+   "duration": 9.2,
+   "type": "bullet_list",
+   "side": "right",
+   "text": "The email",
+   "items": [
+    {
+     "label": "Same address as the offer"
+    },
+    {
+     "label": "To recruiter or onboarding"
+    },
+    {
+     "label": "Offer ref in subject"
+    }
+   ]
+  },
+  {
+   "start": 68.7,
+   "duration": 5.3,
+   "type": "flow_diagram",
+   "text": "Call, then email",
+   "items": [
+    {
+     "label": "Call to warn",
+     "sublabel": "no proof"
+    },
+    {
+     "label": "Email with proof",
+     "sublabel": "always"
+    },
+    {
+     "label": "Written reply",
+     "sublabel": "wait for it"
+    }
+   ]
+  },
+  {
+   "start": 74.5,
+   "duration": 2.5,
+   "type": "side_note",
+   "text": "Sample story, not real",
+   "side": "left"
+  },
+  {
+   "start": 77.2,
+   "duration": 5.9,
+   "type": "quote_pull",
+   "text": "Typhoid. Doctor's note attached.",
+   "eyebrow": "Sample: Ravi, not a real person"
+  },
+  {
+   "start": 83.6,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "That mail protected him",
+   "side": "right"
+  },
+  {
+   "start": 86,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: Three things",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 89.5,
+   "duration": 9,
+   "type": "flow_diagram",
+   "text": "Your email carries",
+   "items": [
+    {
+     "label": "Reason",
+     "sublabel": "one honest line"
+    },
+    {
+     "label": "Proof",
+     "sublabel": "certificate, notice, hall ticket"
+    },
+    {
+     "label": "New date",
+     "sublabel": "a real date"
+    }
+   ]
+  },
+  {
+   "start": 98.9,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "ASAP is not a date",
+   "side": "left"
+  },
+  {
+   "start": 102.6,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Batches need a plan",
+   "side": "right"
+  },
+  {
+   "start": 106.3,
+   "duration": 10.5,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "SAMPLE EMAIL, NOT REAL\nSubject: Request for change of joining date\n[Your name], [Offer reference]\nDear team,\nI am due to join on the 1st, but I am\nunable to because of a medical problem."
+  },
+  {
+   "start": 117.1,
+   "duration": 8.1,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "SAMPLE EMAIL, NOT REAL\nI have attached my doctor's certificate.\nPlease allow me to join on the 15th.\nPlease confirm if this is possible.\nThank you."
+  },
+  {
+   "start": 125.6,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Short, polite, clear",
+   "side": "left"
+  },
+  {
+   "start": 127.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: In writing",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 131.5,
+   "duration": 9.1,
+   "type": "checklist",
+   "text": "Check the reply",
+   "items": [
+    {
+     "label": "New date agreed",
+     "state": "yes"
+    },
+    {
+     "label": "Offer still valid",
+     "state": "yes"
+    },
+    {
+     "label": "Extra documents",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 141.3,
+   "duration": 4.5,
+   "type": "quote_pull",
+   "text": "We will let you know.",
+   "eyebrow": "Not an approval yet"
+  },
+  {
+   "start": 146.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Ask for confirmation",
+   "side": "right"
+  },
+  {
+   "start": 149.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The one mistake",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 153.9,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Silence looks like no",
+   "side": "left"
+  },
+  {
+   "start": 157.4,
+   "duration": 3.5,
+   "type": "big_statement",
+   "text": "No reply = offer at risk",
+   "eyebrow": "risk"
+  },
+  {
+   "start": 161.2,
+   "duration": 7.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "Verbal vs written",
+   "left": {
+    "label": "Verbal yes",
+    "text": "Not proof"
+   },
+   "right": {
+    "label": "Written reply",
+    "text": "Proof"
+   }
+  },
+  {
+   "start": 169,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Wait for it in writing",
+   "side": "left"
+  },
+  {
+   "start": 174,
+   "duration": 8.9,
+   "type": "checklist",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Ask early",
+     "state": "yes"
+    },
+    {
+     "label": "Reason, proof, date",
+     "state": "yes"
+    },
+    {
+     "label": "Written approval",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 183.3,
+   "duration": 3.6,
+   "type": "quote_pull",
+   "text": "Early request beats late explanation.",
+   "eyebrow": "Write it today"
+  },
+  {
+   "start": 187.5,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Changed a date before?",
+   "side": "left"
+  },
+  {
+   "start": 191.4,
+   "duration": 4.4,
+   "type": "big_statement",
+   "text": "Your joining situation?",
+   "eyebrow": "situation"
+  },
+  {
+   "start": 196.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 11.9,
+   "index": 0
+  },
+  {
+   "start": 11.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "to ask for a new date"
+   },
+   "end": 19,
+   "index": 1
+  },
+  {
+   "start": 19,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 24,
+   "index": 2
+  },
+  {
+   "start": 24,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 31.8,
+   "index": 3
+  },
+  {
+   "start": 31.8,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 43.2,
+   "index": 4
+  },
+  {
+   "start": 43.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "REQUEST",
+    "label": "not your right"
+   },
+   "end": 46.6,
+   "index": 5
+  },
+  {
+   "start": 46.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "HOW",
+    "label": "you ask decides it"
+   },
+   "end": 52.5,
+   "index": 6
+  },
+  {
+   "start": 52.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 55.6,
+   "index": 7
+  },
+  {
+   "start": 55.6,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 62,
+   "index": 8
+  },
+  {
+   "start": 62,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "EMAIL",
+    "label": "offer reference in the subject"
+   },
+   "end": 68.7,
+   "index": 9
+  },
+  {
+   "start": 68.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 74.4,
+   "index": 10
+  },
+  {
+   "start": 74.4,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 14,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 85.9,
+   "index": 11
+  },
+  {
+   "start": 85.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 89.4,
+   "index": 12
+  },
+  {
+   "start": 89.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 98.9,
+   "index": 13
+  },
+  {
+   "start": 98.9,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 106.3,
+   "index": 14
+  },
+  {
+   "start": 106.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 116.9,
+   "index": 15
+  },
+  {
+   "start": 116.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 EMAIL",
+    "label": "short, polite, clear"
+   },
+   "end": 125.4,
+   "index": 16
+  },
+  {
+   "start": 125.4,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 131.4,
+   "index": 17
+  },
+  {
+   "start": 131.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 141.3,
+   "index": 18
+  },
+  {
+   "start": 141.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NOT YET",
+    "label": "no approval until written"
+   },
+   "end": 146.3,
+   "index": 19
+  },
+  {
+   "start": 146.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "CONFIRM",
+    "label": "ask in writing"
+   },
+   "end": 149.2,
+   "index": 20
+  },
+  {
+   "start": 149.2,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 153.8,
+   "index": 21
+  },
+  {
+   "start": 153.8,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 28,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 161,
+   "index": 22
+  },
+  {
+   "start": 161,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 168.7,
+   "index": 23
+  },
+  {
+   "start": 168.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WRITTEN",
+    "label": "approval first, then plan"
+   },
+   "end": 173.86,
+   "index": 24
+  },
+  {
+   "start": 173.86,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 183.2,
+   "index": 25
+  },
+  {
+   "start": 183.2,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 36,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 187.4,
+   "index": 26
+  },
+  {
+   "start": 187.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMMENT",
+    "label": "your joining situation"
+   },
+   "end": 196,
+   "index": 27
+  },
+  {
+   "start": 196,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 199.4,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}
