@@ -1,0 +1,105 @@
+{
+  "name": "d171-nda-confidentiality-agreement",
+  "createdAt": "2026-12-08T23:09:14.638Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d171-nda-confidentiality-agreement/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d171/d171-voice.wav",
+    "duration": 266.5,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d171-nda-confidentiality-agreement/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d171/d171_nda_confidentiality_agreement_voiceover.txt",
+    "words": 862,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d171-nda-confidentiality-agreement/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Question",
+    "Know",
+    "Never",
+    "Keep",
+    "Ask"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 25.2,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-08T23:11:49.298Z",
+      "words": 860,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-08T23:12:05.238Z",
+      "segments": 19,
+      "kept": 261.733
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-08T23:36:17.484Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d171-nda-confidentiality-agreement/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-08T23:36:21.144Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-08T23:36:21.183Z",
+      "groups": 221
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-08T23:36:28.573Z",
+      "music": 0,
+      "sfx": 17
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-08T23:39:52.526Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d171-nda-confidentiality-agreement/output/final-16x9.mp4",
+      "duration": 271.744
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.969534,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d171-nda-confidentiality-agreement/work/cleancut.wav",
+    "duration": 261.733292,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
