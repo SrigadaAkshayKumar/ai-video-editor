@@ -1,0 +1,102 @@
+{
+  "name": "d162-other-offers-interview-question",
+  "createdAt": "2026-12-08T17:56:36.110Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d162-other-offers-interview-question/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d162/d162-voice.wav",
+    "duration": 208.9,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d162-other-offers-interview-question/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d162/d162_other_offers_interview_question_voiceover.txt",
+    "words": 696,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d162-other-offers-interview-question/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Never",
+    "Now Ravi"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 12.27,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-08T18:00:08.820Z",
+      "words": 696,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-08T18:00:12.480Z",
+      "segments": 18,
+      "kept": 201.5
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:26:02.059Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d162-other-offers-interview-question/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:26:08.269Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:26:08.304Z",
+      "groups": 181
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-08T18:26:14.686Z",
+      "music": 0,
+      "sfx": 33
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-08T18:30:12.063Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d162-other-offers-interview-question/output/final-16x9.mp4",
+      "duration": 211.55
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.981504,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d162-other-offers-interview-question/work/cleancut.wav",
+    "duration": 201.500125,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
