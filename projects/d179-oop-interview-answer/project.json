@@ -1,0 +1,104 @@
+{
+  "name": "d179-oop-interview-answer",
+  "createdAt": "2026-12-09T15:34:00.986Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d179-oop-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d179/d179-voice.wav",
+    "duration": 228.94,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d179-oop-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d179/d179_oop_interview_answer_voiceover.txt",
+    "words": 734,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d179-oop-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Start",
+    "The Java",
+    "Say",
+    "Name"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21.88,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T15:38:58.089Z",
+      "words": 732,
+      "engine": "whisper.cpp medium.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T15:39:09.479Z",
+      "segments": 15,
+      "kept": 225.067
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T15:57:41.680Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d179-oop-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:11:01.606Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:11:01.636Z",
+      "groups": 157
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T16:11:03.495Z",
+      "music": 0,
+      "sfx": 29
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:13:33.839Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d179-oop-interview-answer/output/final-16x9.mp4",
+      "duration": 235.113
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.968369,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d179-oop-interview-answer/work/cleancut.wav",
+    "duration": 225.066833,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
