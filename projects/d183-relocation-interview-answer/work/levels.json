@@ -1,0 +1,51 @@
+{
+  "narration": {
+    "mean": -25.5,
+    "peak": -6.1
+  },
+  "music": {},
+  "sfx": {
+    "impact": {
+      "gain": 0.02,
+      "limitedBy": "transient-floor",
+      "trimDb": -4.7,
+      "band": "sub",
+      "seconds": 0.37
+    },
+    "click": {
+      "gain": 0.7413102413009174,
+      "limitedBy": "transient-floor",
+      "trimDb": 0,
+      "band": "vocal",
+      "seconds": 0.06
+    },
+    "reveal": {
+      "gain": 0.04120975190973302,
+      "limitedBy": "rms",
+      "trimDb": 0,
+      "band": "mixed",
+      "seconds": 0.17
+    },
+    "sub_drop": {
+      "gain": 0.02,
+      "limitedBy": "transient-floor",
+      "trimDb": -5.2,
+      "band": "sub",
+      "seconds": 0.4
+    },
+    "ding": {
+      "gain": 0.33884415613920243,
+      "limitedBy": "transient-floor",
+      "trimDb": -8,
+      "band": "vocal",
+      "seconds": 0.7
+    },
+    "typing": {
+      "gain": 0.6670874054856902,
+      "limitedBy": "transient-floor",
+      "trimDb": -3.3,
+      "band": "vocal",
+      "seconds": 0.3
+    }
+  }
+}

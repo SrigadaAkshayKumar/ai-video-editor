@@ -1,0 +1,103 @@
+{
+  "name": "d183-relocation-interview-answer",
+  "createdAt": "2026-12-09T20:47:38.893Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d183-relocation-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d183/d183-voice.wav",
+    "duration": 195.72,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d183-relocation-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d183/d183_relocation_interview_answer_voiceover.txt",
+    "words": 661,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d183-relocation-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Decide",
+    "Cities",
+    "Say"
+  ],
+  "mode": "faceless",
+  "style": "blueprint",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; terminal / data-desk look: monospace, stepped plotter arrivals; graphic-led (flow diagrams, checklists, number rolls), b-roll sparse and docked; a beat every 5-7 s; crisp digital ticks and soft clicks for SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.17,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T20:49:18.503Z",
+      "words": 659,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T20:49:21.749Z",
+      "segments": 16,
+      "kept": 190.867
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T21:43:42.797Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d183-relocation-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T21:43:42.944Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T21:43:42.984Z",
+      "groups": 168
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T21:43:43.854Z",
+      "music": 0,
+      "sfx": 24
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T21:48:27.612Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d183-relocation-interview-answer/output/final-16x9.mp4",
+      "duration": 200.904
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.984287,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d183-relocation-interview-answer/work/cleancut.wav",
+    "duration": 190.853542,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

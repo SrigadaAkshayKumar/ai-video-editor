@@ -1,0 +1,555 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Willing to relocate?",
+   "eyebrow": "Crack IT · Day 183",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 4.2,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "\"Yes sir, anywhere\"",
+   "side": "right"
+  },
+  {
+   "start": 8.6,
+   "duration": 1.4,
+   "type": "side_note",
+   "text": "Regret it later",
+   "side": "right"
+  },
+  {
+   "start": 10.3,
+   "duration": 11.5,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Decide your answer first"
+    },
+    {
+     "label": "Answer flexible, honest"
+    },
+    {
+     "label": "Check the offer letter"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 22.6,
+   "duration": 13.4,
+   "type": "flow_diagram",
+   "text": "Why they ask",
+   "items": [
+    {
+     "label": "You answer",
+     "sublabel": "in the interview"
+    },
+    {
+     "label": "Answer noted",
+     "sublabel": "in your file"
+    },
+    {
+     "label": "Offer letter",
+     "sublabel": "location clause"
+    },
+    {
+     "label": "Placement",
+     "sublabel": "where the seats are"
+    }
+   ]
+  },
+  {
+   "start": 36.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Not a trap",
+   "side": "left"
+  },
+  {
+   "start": 40,
+   "duration": 5.2,
+   "type": "side_note",
+   "text": "Your answer is recorded",
+   "side": "right"
+  },
+  {
+   "start": 45.35,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: Decide first",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 49.3,
+   "duration": 13.7,
+   "type": "data_table",
+   "text": "Sort the cities",
+   "columns": [
+    "Group",
+    "Rule"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Can go",
+      "No problem"
+     ],
+     "at": 2.4
+    },
+    {
+     "cells": [
+      "Can go if",
+      "Good project or salary"
+     ],
+     "at": 5
+    },
+    {
+     "cells": [
+      "Cannot go",
+      "Family health"
+     ],
+     "at": 9.4
+    }
+   ],
+   "footer": "Decide before the room",
+   "footer_at": 11.5
+  },
+  {
+   "start": 63.5,
+   "duration": 8.3,
+   "type": "checklist",
+   "text": "Month-one costs",
+   "items": [
+    {
+     "label": "Rent",
+     "state": "yes"
+    },
+    {
+     "label": "Deposit",
+     "state": "yes"
+    },
+    {
+     "label": "Food",
+     "state": "yes"
+    },
+    {
+     "label": "Travel",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 72,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "No salary received yet",
+   "side": "right"
+  },
+  {
+   "start": 75.8,
+   "duration": 3.9,
+   "type": "big_statement",
+   "text": "You are not guessing",
+   "eyebrow": "reading a decision"
+  },
+  {
+   "start": 80.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: Flexible, honest",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 83.4,
+   "duration": 9.5,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "SAMPLE ANSWER, OPEN\nYes, I am open to relocating wherever the project needs me. I only need a little time to arrange accommodation."
+  },
+  {
+   "start": 93.3,
+   "duration": 11.5,
+   "type": "sample_answer",
+   "side": "right",
+   "text": "SAMPLE ANSWER, WITH A LIMIT\nI am open to most locations. I have a family situation, so I would like to know if my preferred city is possible. But I will discuss it with you openly."
+  },
+  {
+   "start": 105.3,
+   "duration": 7.5,
+   "type": "comparison",
+   "side": "right",
+   "text": "How it sounds",
+   "left": {
+    "label": "Calm, one time",
+    "text": "Yes to the work, limit stated"
+   },
+   "right": {
+    "label": "Hard voice",
+    "text": "I will not go there"
+   }
+  },
+  {
+   "start": 113,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Never yes, then change on day one",
+   "side": "left"
+  },
+  {
+   "start": 117.85,
+   "duration": 3.75,
+   "type": "big_statement",
+   "text": "A yes you do not mean",
+   "eyebrow": "the wrong answer"
+  },
+  {
+   "start": 121.85,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: Check the letter",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 127.4,
+   "duration": 11.4,
+   "type": "checklist",
+   "text": "Look for these words",
+   "items": [
+    {
+     "label": "Location of work",
+     "state": "yes"
+    },
+    {
+     "label": "Transferable",
+     "state": "yes"
+    },
+    {
+     "label": "May transfer you to any office",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 139.4,
+   "duration": 8.5,
+   "type": "comparison",
+   "side": "right",
+   "text": "Interview vs letter",
+   "left": {
+    "label": "HR said",
+    "text": "You will be in Hyderabad"
+   },
+   "right": {
+    "label": "Letter says",
+    "text": "Any location in India"
+   }
+  },
+  {
+   "start": 148,
+   "duration": 1.8,
+   "type": "side_note",
+   "text": "The letter is what counts",
+   "side": "right"
+  },
+  {
+   "start": 150.1,
+   "duration": 7.9,
+   "type": "quote_pull",
+   "text": "Could you please confirm my initial work location in writing?",
+   "eyebrow": "Sample email line"
+  },
+  {
+   "start": 158.2,
+   "duration": 2.7,
+   "type": "keyword_chip",
+   "text": "A good company will not mind",
+   "side": "left"
+  },
+  {
+   "start": 161.5,
+   "duration": 8.5,
+   "type": "checklist",
+   "text": "Before you move",
+   "items": [
+    {
+     "label": "Keep savings for a move",
+     "state": "yes"
+    },
+    {
+     "label": "No long rent agreement in month one",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 170.2,
+   "duration": 7.2,
+   "type": "flow_diagram",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Decide",
+     "sublabel": "before the interview"
+    },
+    {
+     "label": "Answer",
+     "sublabel": "flexible, honest"
+    },
+    {
+     "label": "Check",
+     "sublabel": "the location clause"
+    }
+   ]
+  },
+  {
+   "start": 178,
+   "duration": 7.6,
+   "type": "quote_pull",
+   "text": "Which city do you prefer for your first job, and which worries you most?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 186,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "Like + subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/walk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 4,
+   "index": 0
+  },
+  {
+   "start": 4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ANYWHERE?",
+    "label": "the one-second answer"
+   },
+   "end": 10.1,
+   "index": 1
+  },
+  {
+   "start": 10.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "honest and safe"
+   },
+   "end": 22.39,
+   "index": 2
+  },
+  {
+   "start": 22.39,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 36.4,
+   "index": 3
+  },
+  {
+   "start": 36.4,
+   "kind": "broll",
+   "src": "assets/broll/city.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 45.3,
+   "index": 4
+  },
+  {
+   "start": 45.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 48.6,
+   "index": 5
+  },
+  {
+   "start": 48.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 1",
+    "label": "decide before you walk in"
+   },
+   "end": 63.45,
+   "index": 6
+  },
+  {
+   "start": 63.45,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "RENT + DEPOSIT",
+    "label": "before the first salary"
+   },
+   "end": 75.67,
+   "index": 7
+  },
+  {
+   "start": 75.67,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NOT GUESSING",
+    "label": "reading a decision"
+   },
+   "end": 80,
+   "index": 8
+  },
+  {
+   "start": 80,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 83.2,
+   "index": 9
+  },
+  {
+   "start": 83.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 2",
+    "label": "flexible but honest"
+   },
+   "end": 93.2,
+   "index": 10
+  },
+  {
+   "start": 93.2,
+   "kind": "broll",
+   "src": "assets/broll/city.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 105.2,
+   "index": 11
+  },
+  {
+   "start": 105.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 117.75,
+   "index": 12
+  },
+  {
+   "start": 117.75,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NOT A NO",
+    "label": "a yes you do not mean"
+   },
+   "end": 121.78,
+   "index": 13
+  },
+  {
+   "start": 121.78,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 125,
+   "index": 14
+  },
+  {
+   "start": 125,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "check the offer letter"
+   },
+   "end": 139.3,
+   "index": 15
+  },
+  {
+   "start": 139.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LETTER WINS",
+    "label": "a spoken promise is hard to prove"
+   },
+   "end": 150,
+   "index": 16
+  },
+  {
+   "start": 150,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 161.35,
+   "index": 17
+  },
+  {
+   "start": 161.35,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "KEEP SAVINGS",
+    "label": "no long rent in month one"
+   },
+   "end": 170.07,
+   "index": 18
+  },
+  {
+   "start": 170.07,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 177.93,
+   "index": 19
+  },
+  {
+   "start": 177.93,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR CITY?",
+    "label": "comment below"
+   },
+   "end": 185.91,
+   "index": 20
+  },
+  {
+   "start": 185.91,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 190.85,
+   "index": 21
+  }
+ ],
+ "camera_moves": []
+}
