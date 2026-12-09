@@ -1,0 +1,176 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: Run it on production?"
+  },
+  {
+   "time": 4.78,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: One missing word = every row"
+  },
+  {
+   "time": 16.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "step_progress: Three steps"
+  },
+  {
+   "time": 20.85,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "term_card: Production"
+  },
+  {
+   "time": 26.65,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "comparison: "
+  },
+  {
+   "time": 37.85,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: Small query, big damage"
+  },
+  {
+   "time": 41.45,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: Read before you write"
+  },
+  {
+   "time": 42.2,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "chapter_open: Read before you write hit"
+  },
+  {
+   "time": 44.88,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: Never start with UPDATE or DELETE"
+  },
+  {
+   "time": 49.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Select first"
+  },
+  {
+   "time": 56,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "stat_trio: Expected vs returned"
+  },
+  {
+   "time": 69.08,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: SELECT first, look, then change"
+  },
+  {
+   "time": 81.25,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: WHERE comes first"
+  },
+  {
+   "time": 82,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "chapter_open: WHERE comes first hit"
+  },
+  {
+   "time": 85.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: No WHERE = every row"
+  },
+  {
+   "time": 92.28,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: Type the WHERE first"
+  },
+  {
+   "time": 99.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Transaction"
+  },
+  {
+   "time": 120.58,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: Run it on staging first"
+  },
+  {
+   "time": 124.2,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: Backup and approval"
+  },
+  {
+   "time": 124.95,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "chapter_open: Backup and approval hit"
+  },
+  {
+   "time": 139.55,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "stat_trio: Save old values"
+  },
+  {
+   "time": 148.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote_pull: I will run this update on production. It should change 12 rows. Please confirm."
+  },
+  {
+   "time": 155.08,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: A second pair of eyes"
+  },
+  {
+   "time": 158.55,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: Never run what you do not understand"
+  },
+  {
+   "time": 175.9,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "comparison: "
+  },
+  {
+   "time": 183,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: To sum up first tick"
+  },
+  {
+   "time": 189.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote_pull: Ever run a query on a live system?"
+  },
+  {
+   "time": 194.88,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: Share what you learned"
+  }
+ ]
+}
