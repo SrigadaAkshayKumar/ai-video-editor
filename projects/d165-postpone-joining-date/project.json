@@ -1,0 +1,103 @@
+{
+  "name": "d165-postpone-joining-date",
+  "createdAt": "2026-12-09T04:22:47.556Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d165-postpone-joining-date/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d165/d165-voice.wav",
+    "duration": 230.76,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d165-postpone-joining-date/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d165/d165_postpone_joining_date_voiceover.txt",
+    "words": 791,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d165-postpone-joining-date/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Ask",
+    "Send",
+    "Until"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 24.9,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T04:23:52.393Z",
+      "words": 791,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T04:24:03.629Z",
+      "segments": 13,
+      "kept": 227.767
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:43:59.497Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d165-postpone-joining-date/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:44:18.016Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:44:18.041Z",
+      "groups": 199
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T04:44:18.567Z",
+      "music": 0,
+      "sfx": 14
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:46:46.066Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d165-postpone-joining-date/output/final-16x9.mp4",
+      "duration": 237.781
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.993892,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d165-postpone-joining-date/work/cleancut.wav",
+    "duration": 227.760125,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
