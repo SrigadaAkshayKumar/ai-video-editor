@@ -1,0 +1,660 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.05,
+   "type": "title_slide",
+   "text": "Asked the time complexity?",
+   "eyebrow": "Crack IT · Day 181",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 4.4,
+   "duration": 2,
+   "type": "keyword_chip",
+   "text": "What is the time complexity?",
+   "side": "right"
+  },
+  {
+   "start": 7,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "Half of all freshers go silent",
+   "side": "left"
+  },
+  {
+   "start": 12.4,
+   "duration": 8.3,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Count the loops"
+    },
+    {
+     "label": "Spot the smarter way"
+    },
+    {
+     "label": "Say the space too"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 21.3,
+   "duration": 8,
+   "type": "term_card",
+   "side": "right",
+   "text": "Time complexity",
+   "items": [
+    {
+     "label": "How much more work your code does as the input grows. Not seconds."
+    }
+   ]
+  },
+  {
+   "start": 29.9,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Bigger input, more work?",
+   "side": "left"
+  },
+  {
+   "start": 34.1,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "10 items or 10 lakh?",
+   "side": "left"
+  },
+  {
+   "start": 37.8,
+   "duration": 1.4,
+   "type": "side_note",
+   "text": "Slow, or explode?",
+   "side": "right"
+  },
+  {
+   "start": 39.6,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "Big O = how work grows",
+   "eyebrow": "in short"
+  },
+  {
+   "start": 42.9,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "When input is huge",
+   "side": "left"
+  },
+  {
+   "start": 46,
+   "duration": 1.7,
+   "type": "side_note",
+   "text": "Same question, asked twice",
+   "side": "right"
+  },
+  {
+   "start": 47.9,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 1: Count the loops",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 53.4,
+   "duration": 30.8,
+   "type": "data_table",
+   "text": "Count the loops",
+   "columns": [
+    "Your code",
+    "Time",
+    "10 items"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "No loop",
+      "O(1) constant",
+      "1 step"
+     ],
+     "at": 3.6,
+     "color": "#16a34a"
+    },
+    {
+     "cells": [
+      "One loop",
+      "O(n) linear",
+      "10 steps"
+     ],
+     "at": 12.2
+    },
+    {
+     "cells": [
+      "Loop in a loop",
+      "O(n²)",
+      "100 steps"
+     ],
+     "at": 21.7,
+     "color": "#dc2626"
+    }
+   ],
+   "footer": "Double the items: O(n) doubles, O(n²) quadruples",
+   "footer_at": 26.5
+  },
+  {
+   "start": 84.8,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Point at the code",
+   "side": "left"
+  },
+  {
+   "start": 88.2,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "One loop: O(n). Two: O(n²)",
+   "side": "right"
+  },
+  {
+   "start": 91.7,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 2: Spot the smarter way",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 95,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Two numbers, one target",
+   "side": "left"
+  },
+  {
+   "start": 100.3,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Do not hide it. Say it.",
+   "side": "right"
+  },
+  {
+   "start": 104.5,
+   "duration": 1.5,
+   "type": "keyword_chip",
+   "text": "I can do better",
+   "side": "left"
+  },
+  {
+   "start": 106.4,
+   "duration": 8.4,
+   "type": "bar_chart",
+   "side": "right",
+   "text": "Steps for 10 items",
+   "items": [
+    {
+     "label": "Two loops",
+     "value": 100
+    },
+    {
+     "label": "Hash map",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "start": 115,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Extra memory buys speed",
+   "side": "right"
+  },
+  {
+   "start": 120.8,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 3: Say the space too",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 124,
+   "duration": 4.8,
+   "type": "term_card",
+   "side": "right",
+   "text": "Space complexity",
+   "items": [
+    {
+     "label": "Extra memory your code uses as the input grows"
+    }
+   ]
+  },
+  {
+   "start": 129.2,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Hash map: O(n) space",
+   "side": "left"
+  },
+  {
+   "start": 133.7,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "Two loops: O(1) space",
+   "side": "right"
+  },
+  {
+   "start": 138.8,
+   "duration": 12.1,
+   "type": "data_table",
+   "text": "Your two approaches",
+   "columns": [
+    "Approach",
+    "Time",
+    "Space"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Two loops",
+      "O(n²)",
+      "O(1)"
+     ],
+     "at": 1.8
+    },
+    {
+     "cells": [
+      "Hash map",
+      "O(n)",
+      "O(n)"
+     ],
+     "at": 5.3,
+     "color": "#16a34a"
+    }
+   ],
+   "footer": "Choose hash map unless memory is very tight",
+   "footer_at": 8
+  },
+  {
+   "start": 151.5,
+   "duration": 7.3,
+   "type": "quote_pull",
+   "text": "Compare two options. Choose one, with a reason.",
+   "eyebrow": "What interviewers hire"
+  },
+  {
+   "start": 159.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Three traps",
+   "eyebrow": "Before the ending",
+   "numeral": "!",
+   "section": 3
+  },
+  {
+   "start": 162.6,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "Trap 1: hidden loops",
+   "side": "left"
+  },
+  {
+   "start": 167.7,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "A sort or search is work",
+   "side": "right"
+  },
+  {
+   "start": 171.3,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Trap 2: guessing",
+   "side": "left"
+  },
+  {
+   "start": 175,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Walk through a small input",
+   "side": "right"
+  },
+  {
+   "start": 178.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Trap 3: best case only",
+   "side": "left"
+  },
+  {
+   "start": 182,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "Say worst case",
+   "side": "right"
+  },
+  {
+   "start": 184.95,
+   "duration": 4.85,
+   "type": "checklist",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Count the loops",
+     "state": "yes"
+    },
+    {
+     "label": "Spot the smarter way",
+     "state": "yes"
+    },
+    {
+     "label": "Space as well as time",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 190.3,
+   "duration": 7.7,
+   "type": "quote_pull",
+   "text": "Big O, Recursion or DP?",
+   "eyebrow": "Which scares you more?"
+  },
+  {
+   "start": 198.7,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Comment one word",
+   "side": "left"
+  },
+  {
+   "start": 202.7,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Like + Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 6.5,
+   "index": 0
+  },
+  {
+   "start": 6.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "O(?)",
+    "label": "the one question"
+   },
+   "end": 12.2,
+   "index": 1
+  },
+  {
+   "start": 12.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 21,
+   "index": 2
+  },
+  {
+   "start": 21,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 29.6,
+   "index": 3
+  },
+  {
+   "start": 29.6,
+   "kind": "broll",
+   "src": "assets/broll/server.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 39.3,
+   "index": 4
+  },
+  {
+   "start": 39.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "HUGE?",
+    "label": "what happens to your code"
+   },
+   "end": 47.8,
+   "index": 5
+  },
+  {
+   "start": 47.8,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 55.5,
+   "index": 6
+  },
+  {
+   "start": 55.5,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 59.9,
+   "index": 7
+  },
+  {
+   "start": 59.9,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 69.6,
+   "index": 8
+  },
+  {
+   "start": 69.6,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 77.6,
+   "index": 9
+  },
+  {
+   "start": 77.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 → 100",
+    "label": "steps with nested loops"
+   },
+   "end": 84.6,
+   "index": 10
+  },
+  {
+   "start": 84.6,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 91.64,
+   "index": 11
+  },
+  {
+   "start": 91.64,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 100.1,
+   "index": 12
+  },
+  {
+   "start": 100.1,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 106.1,
+   "index": 13
+  },
+  {
+   "start": 106.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 117.45,
+   "index": 14
+  },
+  {
+   "start": 117.45,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MEMORY",
+    "label": "the part most freshers forget"
+   },
+   "end": 120.7,
+   "index": 15
+  },
+  {
+   "start": 120.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 128.9,
+   "index": 16
+  },
+  {
+   "start": 128.9,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 138.5,
+   "index": 17
+  },
+  {
+   "start": 138.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 146.9,
+   "index": 18
+  },
+  {
+   "start": 146.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CHOOSE",
+    "label": "and give a reason"
+   },
+   "end": 151.1,
+   "index": 19
+  },
+  {
+   "start": 151.1,
+   "kind": "broll",
+   "src": "assets/broll/class.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 159.4,
+   "index": 20
+  },
+  {
+   "start": 159.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 171.1,
+   "index": 21
+  },
+  {
+   "start": 171.1,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 178.4,
+   "index": 22
+  },
+  {
+   "start": 178.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "WORST CASE",
+    "label": "say it clearly"
+   },
+   "end": 184.75,
+   "index": 23
+  },
+  {
+   "start": 184.75,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 189.93,
+   "index": 24
+  },
+  {
+   "start": 189.93,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 198.4,
+   "index": 25
+  },
+  {
+   "start": 198.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "one word + your count"
+   },
+   "end": 202.4,
+   "index": 26
+  },
+  {
+   "start": 202.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 206.3,
+   "index": 27
+  }
+ ],
+ "camera_moves": []
+}

@@ -1,0 +1,106 @@
+{
+  "name": "d181-big-o-time-complexity",
+  "createdAt": "2026-12-09T16:00:52.680Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d181-big-o-time-complexity/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d181/d181-voice.wav",
+    "duration": 209.62,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d181-big-o-time-complexity/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d181/d181_big_o_time_complexity_voiceover.txt",
+    "words": 706,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d181-big-o-time-complexity/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Big",
+    "Count",
+    "Say",
+    "Spot",
+    "Trap",
+    "Saying"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.87,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T16:02:39.005Z",
+      "words": 671,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T16:02:49.638Z",
+      "segments": 14,
+      "kept": 206.333
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:24:45.126Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d181-big-o-time-complexity/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:25:02.086Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:25:02.126Z",
+      "groups": 188
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T16:25:14.936Z",
+      "music": 0,
+      "sfx": 21
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T16:27:51.191Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d181-big-o-time-complexity/output/final-16x9.mp4",
+      "duration": 216.371
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.950807,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d181-big-o-time-complexity/work/cleancut.wav",
+    "duration": 206.333417,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

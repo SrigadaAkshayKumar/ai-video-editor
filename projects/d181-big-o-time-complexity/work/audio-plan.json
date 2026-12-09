@@ -1,0 +1,134 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: Asked the time complexity?"
+  },
+  {
+   "time": 4.48,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: What is the time complexity?"
+  },
+  {
+   "time": 12.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "step_progress: Three steps"
+  },
+  {
+   "time": 21.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "term_card: Time complexity"
+  },
+  {
+   "time": 37.88,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: Slow, or explode?"
+  },
+  {
+   "time": 39.65,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: Big O = how work grows"
+  },
+  {
+   "time": 47.85,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: Step 1: Count the loops"
+  },
+  {
+   "time": 53.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: Count the loops"
+  },
+  {
+   "time": 88.28,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: One loop: O(n). Two: O(n²)"
+  },
+  {
+   "time": 91.65,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: Step 2: Spot the smarter way"
+  },
+  {
+   "time": 106.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "bar_chart: Steps for 10 items"
+  },
+  {
+   "time": 115.08,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: Extra memory buys speed"
+  },
+  {
+   "time": 120.75,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: Step 3: Say the space too"
+  },
+  {
+   "time": 124.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "term_card: Space complexity"
+  },
+  {
+   "time": 138.85,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: Your two approaches"
+  },
+  {
+   "time": 151.55,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote_pull: Compare two options. Choose one, with a reason."
+  },
+  {
+   "time": 159.45,
+   "sfx": "whoosh",
+   "gain": 1,
+   "reason": "chapter_open: Three traps"
+  },
+  {
+   "time": 167.78,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: A sort or search is work"
+  },
+  {
+   "time": 182.08,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: Say worst case"
+  },
+  {
+   "time": 186.35,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: To sum up first tick"
+  },
+  {
+   "time": 190.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote_pull: Big O, Recursion or DP?"
+  }
+ ]
+}
