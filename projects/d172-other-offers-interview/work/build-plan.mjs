@@ -1,0 +1,97 @@
+import { writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+const END = 221.77;
+const DUR = {};
+const dur = (n) => DUR[n] ??= +execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", new URL(`../assets/broll/${n}.mp4`, import.meta.url).pathname]).toString().trim();
+const g = (card, grade = "neutral") => ({ kind: "graphic", grade, ...(card ? { card } : {}) });
+const br = (src, ms = 0, grade = "neutral", motion = "ken_in") => ({ kind: "broll", src, media_start: ms, motion, grade, transition: "cut" });
+const S = []; const st = (t, o) => S.push({ start: t, ...o });
+st(0, br("handshake", 0, "neutral", "ken_in"));
+st(4.4, g({ value: "OTHER OFFERS?", label: "the question freshers dread" }, "warm"));
+st(8.77, br("lawn", 0, "neutral", "ken_in"));
+st(12.76, g({ value: "3 STEPS", label: "one honest answer" }, "cool"));
+st(17.75, g({ value: "1 LIE", label: "that can cost the offer" }, "warm"));
+st(21.77, g(null, "cool"));
+st(32.72, br("desk", 2, "neutral", "ken_in"));
+st(39.3, g({ value: "TRUST", label: "what the question is really about" }, "neutral"));
+st(46.35, br("campus", 0, "neutral", "ken_in"));
+st(54.9, g(null, "cool"));
+st(63.0, g({ value: "ONE LINE", label: "truth, kept short" }, "warm"));
+st(68.4, br("writing", 0, "neutral", "ken_in"));
+st(77.85, g({ value: "1 LINE", label: "short beats long" }, "cool"));
+st(85.49, br("office", 0, "cool", "ken_in"));
+st(96.02, g(null, "cool"));
+st(103.0, g({ value: "1 REASON", label: "real, not rehearsed" }, "warm"));
+st(108.12, br("lawn", 4, "neutral", "ken_in"));
+st(117.37, g({ value: "MOTIVATED", label: "one reason shows it" }, "warm"));
+st(123.94, br("buildings", 2, "neutral", "ken_in"));
+st(135.77, g(null, "noir"));
+st(143.49, br("desk", 8, "neutral", "ken_out"));
+st(151.0, g({ value: "NOTED", label: "recruiters talk to each other" }, "cool"));
+st(159.63, g(null, "cool"));
+st(169.03, br("writing", 8, "neutral", "ken_in"));
+st(174.08, g(null, "warm"));
+st(178.88, g(null, "cool"));
+st(183.68, br("class", 0, "neutral", "ken_in"));
+st(192.87, g(null, "neutral"));
+st(203.11, br("campus", 10, "neutral", "ken_in"));
+st(209.17, g({ value: "COMMENT", label: "which question scares you most?" }, "cool"));
+st(217.2, g({ value: "CRACK IT", label: "subscribe for the next one" }, "cool"));
+S.forEach((x, i) => { x.end = i + 1 < S.length ? S[i + 1].start : END; x.index = i; if (x.kind === "broll") { const len = x.end - x.start, d = dur(x.src); if (d < x.media_start + len + 0.3) throw new Error(`${x.src} ${d}s < ${x.media_start}+${len}`); x.src = `assets/broll/${x.src}.mp4`; } });
+const O = [];
+const o = (s, e, type, p) => O.push({ start: s, duration: +(e - s).toFixed(2), type, ...p });
+const chip = (s, e, text, side = "right") => o(s, e, "keyword_chip", { text, side });
+const note = (s, e, text, side = "right") => o(s, e, "side_note", { text, side });
+const chap = (s, text, eyebrow, numeral, section) => o(s, s + 3.1, "chapter_open", { text, eyebrow, numeral, section });
+const SAMPLE = "Sample answer, not real";
+// S01
+o(0.05, 4.3, "title_slide", { text: "Any other offers?", eyebrow: "Crack IT · Day 172", style_hint: "3 steps for freshers" });
+chip(4.6, 8.2, "Do you have any other offers?", "right");
+note(9.0, 12.5, "For freshers interviewing now", "left");
+o(13.0, 17.5, "stat_trio", { text: "In this video", items: [{ label: "Steps", value: 3 }, { label: "Question decoded", value: 1 }, { label: "Lie to avoid", value: 1 }] });
+chip(17.95, 21.3, "The one lie: ???", "left");
+// S02
+chap(22.0, "Why they ask", "Section 01", "1", 0);
+o(25.5, 32.5, "flow_diagram", { text: "What they check", items: [{ label: "Question" }, { label: "In demand?" }, { label: "Serious?" }, { label: "Will you join?" }, { label: "Trust" }] });
+note(32.95, 36.0, "Hiring costs time and money", "right");
+chip(36.3, 39.1, "Late declines hurt", "left");
+o(39.6, 42.8, "big_statement", { text: "It is about trust", eyebrow: "trust" });
+chip(43.2, 46.2, "Every good answer starts here", "right");
+o(46.6, 54.4, "comparison", { side: "left", text: "Two answers or three?", left: { label: "Yes or no", text: "Sounds like a script" }, right: { label: "The third way", text: "Truth, reason, promise" } });
+// S03
+chap(55.0, "Step 1: Truth in one line", "Section 02", "2", 1);
+o(58.5, 68.0, "checklist", { text: "Sample answers", items: [{ label: "One offer, not decided yet", state: "yes" }, { label: "An offer, this role is first choice", state: "yes" }, { label: "A long story about offers", state: "no" }] });
+chip(68.6, 71.7, "No offers? Do not pretend", "left");
+o(72.0, 76.9, "quote_pull", { text: "In process with a few companies, and this role excites me most.", eyebrow: SAMPLE });
+chip(78.0, 81.3, "Long story = bargaining", "left");
+chip(81.7, 85.3, "Made-up story = a lie", "right");
+o(85.7, 93.4, "timeline", { side: "left", text: "Sample story: Ravi", items: [{ label: "Nervous" }, { label: "Says 3 offers" }, { label: "Asked which?" }, { label: "No names" }], current: 3 });
+note(93.6, 95.9, "Not a real person", "right");
+// S04
+chap(96.2, "Step 2: A real reason", "Section 03", "3", 2);
+o(99.6, 108.0, "matrix_grid", { text: "One real reason", items: [{ label: "Tech stack" }, { label: "Training programme" }, { label: "Kind of projects" }, { label: "Team you met" }] });
+o(108.4, 114.8, "quote_pull", { text: "I like that this role works on cloud projects, and that is the skill I have been practising.", eyebrow: SAMPLE });
+note(115.6, 121.0, "Answers it and shows motivation", "right");
+o(124.1, 131.0, "comparison", { side: "right", text: "Keep it off the table", left: { label: "Say", text: "Why this role" }, right: { label: "Skip", text: "Bad words and salary figures" } });
+chip(131.4, 135.2, "Salary is a separate talk", "left");
+// S05
+chap(135.85, "Step 3: Never lie", "Section 04", "4", 3);
+o(139.2, 143.0, "big_statement", { text: "A lie costs you trust", eyebrow: "lie" });
+chip(143.7, 147.3, "After selection", "left");
+o(147.7, 154.4, "timeline", { side: "right", text: "After you say yes", items: [{ label: "Interview" }, { label: "Selection" }, { label: "Reply date" }, { label: "Joining" }], current: 2 });
+note(154.8, 159.2, "Recruiters talk to each other", "left");
+o(159.9, 168.9, "checklist", { text: "Sample email", items: [{ label: "Thank them", state: "yes" }, { label: "Ask for a date", state: "yes" }, { label: "Keep that date", state: "yes" }] });
+o(169.2, 173.8, "quote_pull", { text: "Thank you for the offer. Can I confirm by this date?", eyebrow: "Sample email" });
+o(174.3, 178.6, "big_statement", { text: "An honest answer. A promise kept.", eyebrow: "honest" });
+// S06
+chap(179.0, "Before your interview", "Section 05", "5", 4);
+o(183.0, 192.5, "checklist", { text: "Prepare", items: [{ label: "One line of truth", state: "yes" }, { label: "One real reason", state: "yes" }, { label: "Say it aloud 3 times", state: "yes" }] });
+o(193.1, 203.0, "data_table", { text: "Keep a simple note", columns: ["Company", "Stage", "Reply by"], rows: [{ cells: ["Company A", "Interview", "12 Dec"], at: 1.5 }, { cells: ["Company B", "Test done", "15 Dec"], at: 3.5 }, { cells: ["Company C", "Applied", "-"], at: 5.5 }], footer: "Sample tracker, not real", footer_at: 7.5 });
+// S07
+o(203.4, 208.9, "step_progress", { side: "right", text: "Recap", items: [{ label: "Truth in one line" }, { label: "One real reason" }, { label: "Keep your word" }], current_step: 2 });
+o(209.4, 216.8, "quote_pull", { text: "Which interview question scares you most?", eyebrow: "Comment below" });
+o(217.5, 221.5, "lower_third", { text: "Subscribe to Crack IT", eyebrow: "Like · Subscribe" });
+O.sort((a, b) => a.start - b.start);
+for (let i = 1; i < O.length; i++) { const p = O[i - 1]; if (p.start + p.duration > O[i].start) p.duration = +(O[i].start - p.start - 0.05).toFixed(2); }
+writeFileSync(new URL("./visual-plan.json", import.meta.url), JSON.stringify({ style: "cleantech", rail: true, overlays: O, scenes: S, camera_moves: [] }, null, 1));
+console.log(S.length, "scenes", O.length, "overlays");
