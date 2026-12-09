@@ -1,0 +1,272 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: 5,000 rows. By evening."
+  },
+  {
+   "time": 4.28,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Clean this up"
+  },
+  {
+   "time": 8.28,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: First week"
+  },
+  {
+   "time": 12.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "step_progress: Five skills"
+  },
+  {
+   "time": 23.05,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "flow_diagram: Rows and columns everywhere"
+  },
+  {
+   "time": 35.28,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Fastest way to look at data"
+  },
+  {
+   "time": 38.98,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: Google Sheets works too"
+  },
+  {
+   "time": 43.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "timeline: One weekend"
+  },
+  {
+   "time": 48.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Basic formulas"
+  },
+  {
+   "time": 48.55,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "chapter_open: Basic formulas tick"
+  },
+  {
+   "time": 51.35,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "checklist: Formulas"
+  },
+  {
+   "time": 64.15,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Sort and filter"
+  },
+  {
+   "time": 67.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Filter, step by step"
+  },
+  {
+   "time": 71.88,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Failed test cases"
+  },
+  {
+   "time": 76.48,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: Oldest or biggest on top"
+  },
+  {
+   "time": 80.35,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "big_statement: Select the whole table"
+  },
+  {
+   "time": 83.9,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: Sample: sort one column only"
+  },
+  {
+   "time": 84.4,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Sample: sort one column only rows print"
+  },
+  {
+   "time": 91.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Lookup"
+  },
+  {
+   "time": 91.95,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "chapter_open: Lookup tick"
+  },
+  {
+   "time": 94.65,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "flow_diagram: Sample: two tables, one key"
+  },
+  {
+   "time": 102.08,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Use lookup"
+  },
+  {
+   "time": 104.35,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "comparison: "
+  },
+  {
+   "time": 110.85,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "flow_diagram: What a lookup does"
+  },
+  {
+   "time": 119.98,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: Idea is enough"
+  },
+  {
+   "time": 123.35,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "quote_pull: I use lookup to match data from two tables by a common key."
+  },
+  {
+   "time": 130.15,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: The pivot table"
+  },
+  {
+   "time": 138.1,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: Sample pivot: bugs by module"
+  },
+  {
+   "time": 138.6,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Sample pivot: bugs by module rows print"
+  },
+  {
+   "time": 148.85,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "number_roll: to see open bugs per module"
+  },
+  {
+   "time": 152.95,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "comparison: "
+  },
+  {
+   "time": 158.48,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "side_note: Managers want the summary"
+  },
+  {
+   "time": 161.95,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: A habit, not a feature"
+  },
+  {
+   "time": 162.45,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "chapter_open: A habit, not a feature tick"
+  },
+  {
+   "time": 166.98,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: Formula stays in the cell"
+  },
+  {
+   "time": 172.3,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: Sample: typed over a formula"
+  },
+  {
+   "time": 172.8,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Sample: typed over a formula rows print"
+  },
+  {
+   "time": 178.35,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "big_statement: The total does not change"
+  },
+  {
+   "time": 187.55,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "checklist: Three rules"
+  },
+  {
+   "time": 189.1,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: Three rules first tick"
+  },
+  {
+   "time": 200.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Recap"
+  },
+  {
+   "time": 203.75,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "bullet_list: Five things"
+  },
+  {
+   "time": 213.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "quote_pull: Which one will you practise first? Write 1 to 5."
+  },
+  {
+   "time": 220.08,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Subscribe to Crack IT"
+  }
+ ]
+}

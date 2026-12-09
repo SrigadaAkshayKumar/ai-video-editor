@@ -1,0 +1,100 @@
+import { writeFileSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+const END = 225.93;
+const DUR = {};
+const dur = (n) => DUR[n] ??= +execFileSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", new URL(`../assets/broll/${n}.mp4`, import.meta.url).pathname]).toString().trim();
+const g = (card, grade = "neutral") => ({ kind: "graphic", grade, ...(card ? { card } : {}) });
+const br = (src, ms = 0, grade = "neutral", motion = "ken_in") => ({ kind: "broll", src, media_start: ms, motion, grade, transition: "cut" });
+const S = []; const st = (t, o) => S.push({ start: t, ...o });
+st(0, br("sheets", 0, "cool"));
+st(7.0, g({ value: "5,000 ROWS", label: "clean up by evening" }, "warm"));
+st(13.5, br("laptop", 0, "cool", "ken_out"));
+st(19.0, g({ value: "5 SKILLS", label: "one weekend" }, "cool"));
+st(25.2, g(null, "neutral"));
+st(31.0, br("office", 0, "neutral", "ken_in"));
+st(38.4, g({ value: "SHEETS", label: "works the same way" }, "cool"));
+st(44.5, g(null, "warm"));
+st(48.0, g(null, "cool"));
+st(60.0, g({ value: "= SUM ( )", label: "starts with an equals sign" }, "cool"));
+st(64.1, g(null, "cool"));
+st(71.5, g({ value: "FILTER", label: "only the rows you need" }, "cool"));
+st(80.2, g({ value: "WHOLE TABLE", label: "select it before sorting" }, "noir"));
+st(91.4, g(null, "cool"));
+st(98.4, br("notes", 0, "warm", "ken_in"));
+st(104.0, g({ value: "LOOKUP", label: "match two tables by a key" }, "cool"));
+st(112.2, g({ value: "VALUE · RANGE · COLUMN", label: "what you give the formula" }, "cool"));
+st(119.7, g(null, "neutral"));
+st(130.1, g({ value: "PIVOT", label: "a long list, a short summary" }, "cool"));
+st(141.8, g(null, "cool"));
+st(148.7, g({ value: "10 SECONDS", label: "open bugs per module" }, "warm"));
+st(154.9, br("laptop", 8, "neutral", "ken_out"));
+st(161.9, g({ value: "HABIT", label: "never type over a formula" }, "noir"));
+st(172.0, g(null, "noir"));
+st(178.1, g({ value: "TYPED OVER", label: "the total stops updating" }, "noir"));
+st(187.3, g({ value: "3 RULES", label: "before you send any file" }, "warm"));
+st(193.5, g({ value: "DATED COPY", label: "save before you send" }, "warm"));
+st(200.3, g(null, "cool"));
+st(207.0, g({ value: "5 SKILLS", label: "one weekend" }, "cool"));
+st(212.9, br("sheets", 8, "warm", "ken_out"));
+st(219.7, g({ value: "CRACK IT", label: "subscribe for the next one" }, "cool"));
+S.forEach((x, i) => { x.end = i + 1 < S.length ? S[i + 1].start : END; x.index = i; if (x.kind === "broll") { const len = x.end - x.start, d = dur(x.src); if (d < x.media_start + len + 0.3) throw new Error(`${x.src} ${d}s < ${x.media_start}+${len}`); x.src = `assets/broll/${x.src}.mp4`; } });
+const O = [];
+const o = (s, e, type, p) => O.push({ start: s, duration: +(e - s).toFixed(2), type, ...p });
+const chip = (s, e, text, side = "right") => o(s, e, "keyword_chip", { text, side });
+const note = (s, e, text, side = "right") => o(s, e, "side_note", { text, side });
+const chap = (s, text, eyebrow, numeral, section) => o(s, s + 3.0, "chapter_open", { text, eyebrow, numeral, section });
+const yes = (...l) => l.map((label) => ({ label, state: "yes" }));
+// hook
+o(0.05, 3.6, "title_slide", { text: "5,000 rows. By evening.", eyebrow: "Crack IT · Day 173", style_hint: "Excel for freshers" });
+chip(4.2, 7.6, "Clean this up", "left");
+chip(8.2, 12.0, "First week", "right");
+o(12.4, 21.6, "step_progress", { side: "right", text: "Five skills", items: [{ label: "Formulas" }, { label: "Sort and filter" }, { label: "Lookup" }, { label: "Pivot table" }, { label: "Never type over a formula" }], current_step: 4 });
+// why excel
+o(23.0, 31.0, "flow_diagram", { text: "Rows and columns everywhere", items: [{ label: "Bugs", sublabel: "tester" }, { label: "Test results", sublabel: "developer" }, { label: "Tickets", sublabel: "support" }, { label: "Spreadsheet", sublabel: "one view" }] });
+note(31.4, 34.6, "Attendance too", "left");
+chip(35.2, 38.2, "Fastest way to look at data", "right");
+chip(38.9, 43.0, "Google Sheets works too", "left");
+o(43.4, 47.7, "timeline", { side: "left", text: "One weekend", current: 1, items: [{ label: "Saturday", sublabel: "learn" }, { label: "Sunday", sublabel: "practise" }] });
+// skill 1
+chap(48.1, "Basic formulas", "Skill 01", "1", 0);
+o(51.3, 59.8, "checklist", { text: "Formulas", items: yes("SUM: add them up", "AVERAGE: the mean", "COUNT: cells with numbers", "MAX and MIN: biggest, smallest") });
+chip(60.3, 63.9, "Starts with =", "right");
+// skill 2
+chap(64.2, "Sort and filter", "Skill 02", "2", 1);
+o(67.4, 71.3, "flow_diagram", { text: "Filter, step by step", items: [{ label: "Header row" }, { label: "Filter on" }, { label: "Only the rows you want" }] });
+chip(71.8, 75.8, "Failed test cases", "left");
+note(76.4, 80.0, "Oldest or biggest on top", "right");
+o(80.3, 83.4, "big_statement", { text: "Select the whole table", eyebrow: "warning" });
+o(83.8, 91.2, "data_table", { text: "Sample: sort one column only", columns: ["Name", "Marks"], rows: [{ cells: ["Asha", "72"], at: 0.6 }, { cells: ["Ravi", "91"], at: 1.4 }, { cells: ["Meena", "65"], at: 2.2, color: "red" }], footer: "Names stayed. Marks moved.", footer_at: 4.2 });
+// skill 3
+chap(91.5, "Lookup", "Skill 03", "3", 2);
+o(94.6, 98.3, "flow_diagram", { text: "Sample: two tables, one key", items: [{ label: "Employee ID", sublabel: "sheet one" }, { label: "Project name", sublabel: "sheet two" }] });
+chip(98.9, 101.8, "5,000 rows by hand: no", "left");
+chip(102.0, 103.9, "Use lookup", "right");
+o(104.3, 110.4, "comparison", { side: "right", left: { label: "Older", text: "VLOOKUP" }, right: { label: "Newer", text: "XLOOKUP" } });
+o(110.8, 119.5, "flow_diagram", { text: "What a lookup does", items: [{ label: "A value", sublabel: "employee ID" }, { label: "Where to search" }, { label: "Matching item" }] });
+chip(119.9, 122.9, "Idea is enough", "left");
+o(123.3, 128.4, "quote_pull", { text: "I use lookup to match data from two tables by a common key.", eyebrow: "Sample interview line" });
+// skill 4
+chap(130.2, "The pivot table", "Skill 04", "4", 3);
+note(133.4, 137.6, "Long list in, summary out", "left");
+o(138.0, 148.4, "data_table", { text: "Sample pivot: bugs by module", columns: ["Module", "Open", "Closed"], rows: [{ cells: ["Login", "4", "9"], at: 1.0 }, { cells: ["Search", "7", "5"], at: 2.4 }, { cells: ["Payments", "2", "11"], at: 3.8 }], footer: "Rows: module · Columns: status · Values: count", footer_at: 6.0 });
+o(148.8, 152.5, "number_roll", { value: 10, suffix: " seconds", text: "to see open bugs per module" });
+o(152.9, 158.0, "comparison", { side: "left", left: { label: "By hand", text: "About an hour" }, right: { label: "Pivot table", text: "About 10 seconds" } });
+note(158.4, 161.6, "Managers want the summary", "right");
+// skill 5
+chap(162.0, "A habit, not a feature", "Skill 05", "5", 4);
+chip(166.9, 171.8, "Formula stays in the cell", "right");
+o(172.2, 178.0, "data_table", { text: "Sample: typed over a formula", columns: ["Cell", "Holds"], rows: [{ cells: ["Total", "= SUM ( B2:B9 )"], at: 0.6 }, { cells: ["Total", "4,250 (typed)"], at: 2.4, color: "red" }], footer: "New rows added. Total stuck.", footer_at: 4.2 });
+o(178.3, 184.2, "big_statement", { text: "The total does not change", eyebrow: "report" });
+chip(184.6, 187.1, "Nobody notices", "left");
+o(187.5, 200.0, "checklist", { text: "Three rules", items: yes("Keep the formula in the cell", "Raw data on one sheet", "Summary on another sheet", "Save a dated copy before sending") });
+// recap
+chap(200.5, "Recap", "Recap", "6", 5);
+o(203.7, 212.6, "bullet_list", { side: "left", text: "Five things", items: [{ label: "Basic formulas" }, { label: "Sort and filter" }, { label: "Lookup" }, { label: "Pivot tables" }, { label: "Never type over a formula" }] });
+o(213.0, 219.4, "quote_pull", { text: "Which one will you practise first? Write 1 to 5.", eyebrow: "Comment below" });
+chip(220.0, 224.4, "Subscribe to Crack IT", "right");
+O.sort((a, b) => a.start - b.start);
+for (let i = 1; i < O.length; i++) { const p = O[i - 1]; if (p.start + p.duration > O[i].start) p.duration = +(O[i].start - p.start - 0.05).toFixed(2); }
+writeFileSync(new URL("./visual-plan.json", import.meta.url), JSON.stringify({ style: "blueprint", rail: true, overlays: O, scenes: S, camera_moves: [] }, null, 1));
+console.log(S.length, "scenes", O.length, "overlays");

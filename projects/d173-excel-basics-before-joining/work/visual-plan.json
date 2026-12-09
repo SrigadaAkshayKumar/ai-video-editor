@@ -1,0 +1,846 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.55,
+   "type": "title_slide",
+   "text": "5,000 rows. By evening.",
+   "eyebrow": "Crack IT · Day 173",
+   "style_hint": "Excel for freshers"
+  },
+  {
+   "start": 4.2,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Clean this up",
+   "side": "left"
+  },
+  {
+   "start": 8.2,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "First week",
+   "side": "right"
+  },
+  {
+   "start": 12.4,
+   "duration": 9.2,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Five skills",
+   "items": [
+    {
+     "label": "Formulas"
+    },
+    {
+     "label": "Sort and filter"
+    },
+    {
+     "label": "Lookup"
+    },
+    {
+     "label": "Pivot table"
+    },
+    {
+     "label": "Never type over a formula"
+    }
+   ],
+   "current_step": 4
+  },
+  {
+   "start": 23,
+   "duration": 8,
+   "type": "flow_diagram",
+   "text": "Rows and columns everywhere",
+   "items": [
+    {
+     "label": "Bugs",
+     "sublabel": "tester"
+    },
+    {
+     "label": "Test results",
+     "sublabel": "developer"
+    },
+    {
+     "label": "Tickets",
+     "sublabel": "support"
+    },
+    {
+     "label": "Spreadsheet",
+     "sublabel": "one view"
+    }
+   ]
+  },
+  {
+   "start": 31.4,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Attendance too",
+   "side": "left"
+  },
+  {
+   "start": 35.2,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Fastest way to look at data",
+   "side": "right"
+  },
+  {
+   "start": 38.9,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Google Sheets works too",
+   "side": "left"
+  },
+  {
+   "start": 43.4,
+   "duration": 4.3,
+   "type": "timeline",
+   "side": "left",
+   "text": "One weekend",
+   "current": 1,
+   "items": [
+    {
+     "label": "Saturday",
+     "sublabel": "learn"
+    },
+    {
+     "label": "Sunday",
+     "sublabel": "practise"
+    }
+   ]
+  },
+  {
+   "start": 48.1,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Basic formulas",
+   "eyebrow": "Skill 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 51.3,
+   "duration": 8.5,
+   "type": "checklist",
+   "text": "Formulas",
+   "items": [
+    {
+     "label": "SUM: add them up",
+     "state": "yes"
+    },
+    {
+     "label": "AVERAGE: the mean",
+     "state": "yes"
+    },
+    {
+     "label": "COUNT: cells with numbers",
+     "state": "yes"
+    },
+    {
+     "label": "MAX and MIN: biggest, smallest",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 60.3,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Starts with =",
+   "side": "right"
+  },
+  {
+   "start": 64.2,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Sort and filter",
+   "eyebrow": "Skill 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 67.4,
+   "duration": 3.9,
+   "type": "flow_diagram",
+   "text": "Filter, step by step",
+   "items": [
+    {
+     "label": "Header row"
+    },
+    {
+     "label": "Filter on"
+    },
+    {
+     "label": "Only the rows you want"
+    }
+   ]
+  },
+  {
+   "start": 71.8,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Failed test cases",
+   "side": "left"
+  },
+  {
+   "start": 76.4,
+   "duration": 3.6,
+   "type": "side_note",
+   "text": "Oldest or biggest on top",
+   "side": "right"
+  },
+  {
+   "start": 80.3,
+   "duration": 3.1,
+   "type": "big_statement",
+   "text": "Select the whole table",
+   "eyebrow": "warning"
+  },
+  {
+   "start": 83.8,
+   "duration": 7.4,
+   "type": "data_table",
+   "text": "Sample: sort one column only",
+   "columns": [
+    "Name",
+    "Marks"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Asha",
+      "72"
+     ],
+     "at": 0.6
+    },
+    {
+     "cells": [
+      "Ravi",
+      "91"
+     ],
+     "at": 1.4
+    },
+    {
+     "cells": [
+      "Meena",
+      "65"
+     ],
+     "at": 2.2,
+     "color": "red"
+    }
+   ],
+   "footer": "Names stayed. Marks moved.",
+   "footer_at": 4.2
+  },
+  {
+   "start": 91.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Lookup",
+   "eyebrow": "Skill 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 94.6,
+   "duration": 3.7,
+   "type": "flow_diagram",
+   "text": "Sample: two tables, one key",
+   "items": [
+    {
+     "label": "Employee ID",
+     "sublabel": "sheet one"
+    },
+    {
+     "label": "Project name",
+     "sublabel": "sheet two"
+    }
+   ]
+  },
+  {
+   "start": 98.9,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "5,000 rows by hand: no",
+   "side": "left"
+  },
+  {
+   "start": 102,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Use lookup",
+   "side": "right"
+  },
+  {
+   "start": 104.3,
+   "duration": 6.1,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Older",
+    "text": "VLOOKUP"
+   },
+   "right": {
+    "label": "Newer",
+    "text": "XLOOKUP"
+   }
+  },
+  {
+   "start": 110.8,
+   "duration": 8.7,
+   "type": "flow_diagram",
+   "text": "What a lookup does",
+   "items": [
+    {
+     "label": "A value",
+     "sublabel": "employee ID"
+    },
+    {
+     "label": "Where to search"
+    },
+    {
+     "label": "Matching item"
+    }
+   ]
+  },
+  {
+   "start": 119.9,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Idea is enough",
+   "side": "left"
+  },
+  {
+   "start": 123.3,
+   "duration": 5.1,
+   "type": "quote_pull",
+   "text": "I use lookup to match data from two tables by a common key.",
+   "eyebrow": "Sample interview line"
+  },
+  {
+   "start": 130.2,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "The pivot table",
+   "eyebrow": "Skill 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 133.4,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Long list in, summary out",
+   "side": "left"
+  },
+  {
+   "start": 138,
+   "duration": 10.4,
+   "type": "data_table",
+   "text": "Sample pivot: bugs by module",
+   "columns": [
+    "Module",
+    "Open",
+    "Closed"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Login",
+      "4",
+      "9"
+     ],
+     "at": 1
+    },
+    {
+     "cells": [
+      "Search",
+      "7",
+      "5"
+     ],
+     "at": 2.4
+    },
+    {
+     "cells": [
+      "Payments",
+      "2",
+      "11"
+     ],
+     "at": 3.8
+    }
+   ],
+   "footer": "Rows: module · Columns: status · Values: count",
+   "footer_at": 6
+  },
+  {
+   "start": 148.8,
+   "duration": 3.7,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": " seconds",
+   "text": "to see open bugs per module"
+  },
+  {
+   "start": 152.9,
+   "duration": 5.1,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "By hand",
+    "text": "About an hour"
+   },
+   "right": {
+    "label": "Pivot table",
+    "text": "About 10 seconds"
+   }
+  },
+  {
+   "start": 158.4,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Managers want the summary",
+   "side": "right"
+  },
+  {
+   "start": 162,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "A habit, not a feature",
+   "eyebrow": "Skill 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 166.9,
+   "duration": 4.9,
+   "type": "keyword_chip",
+   "text": "Formula stays in the cell",
+   "side": "right"
+  },
+  {
+   "start": 172.2,
+   "duration": 5.8,
+   "type": "data_table",
+   "text": "Sample: typed over a formula",
+   "columns": [
+    "Cell",
+    "Holds"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Total",
+      "= SUM ( B2:B9 )"
+     ],
+     "at": 0.6
+    },
+    {
+     "cells": [
+      "Total",
+      "4,250 (typed)"
+     ],
+     "at": 2.4,
+     "color": "red"
+    }
+   ],
+   "footer": "New rows added. Total stuck.",
+   "footer_at": 4.2
+  },
+  {
+   "start": 178.3,
+   "duration": 5.9,
+   "type": "big_statement",
+   "text": "The total does not change",
+   "eyebrow": "report"
+  },
+  {
+   "start": 184.6,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Nobody notices",
+   "side": "left"
+  },
+  {
+   "start": 187.5,
+   "duration": 12.5,
+   "type": "checklist",
+   "text": "Three rules",
+   "items": [
+    {
+     "label": "Keep the formula in the cell",
+     "state": "yes"
+    },
+    {
+     "label": "Raw data on one sheet",
+     "state": "yes"
+    },
+    {
+     "label": "Summary on another sheet",
+     "state": "yes"
+    },
+    {
+     "label": "Save a dated copy before sending",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 200.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Recap",
+   "eyebrow": "Recap",
+   "numeral": "6",
+   "section": 5
+  },
+  {
+   "start": 203.7,
+   "duration": 8.9,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Five things",
+   "items": [
+    {
+     "label": "Basic formulas"
+    },
+    {
+     "label": "Sort and filter"
+    },
+    {
+     "label": "Lookup"
+    },
+    {
+     "label": "Pivot tables"
+    },
+    {
+     "label": "Never type over a formula"
+    }
+   ]
+  },
+  {
+   "start": 213,
+   "duration": 6.4,
+   "type": "quote_pull",
+   "text": "Which one will you practise first? Write 1 to 5.",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 220,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Subscribe to Crack IT",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/sheets.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7,
+   "index": 0
+  },
+  {
+   "start": 7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5,000 ROWS",
+    "label": "clean up by evening"
+   },
+   "end": 13.5,
+   "index": 1
+  },
+  {
+   "start": 13.5,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 19,
+   "index": 2
+  },
+  {
+   "start": 19,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 SKILLS",
+    "label": "one weekend"
+   },
+   "end": 25.2,
+   "index": 3
+  },
+  {
+   "start": 25.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 31,
+   "index": 4
+  },
+  {
+   "start": 31,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 38.4,
+   "index": 5
+  },
+  {
+   "start": 38.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SHEETS",
+    "label": "works the same way"
+   },
+   "end": 44.5,
+   "index": 6
+  },
+  {
+   "start": 44.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 48,
+   "index": 7
+  },
+  {
+   "start": 48,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 60,
+   "index": 8
+  },
+  {
+   "start": 60,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "= SUM ( )",
+    "label": "starts with an equals sign"
+   },
+   "end": 64.1,
+   "index": 9
+  },
+  {
+   "start": 64.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 71.5,
+   "index": 10
+  },
+  {
+   "start": 71.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "FILTER",
+    "label": "only the rows you need"
+   },
+   "end": 80.2,
+   "index": 11
+  },
+  {
+   "start": 80.2,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "WHOLE TABLE",
+    "label": "select it before sorting"
+   },
+   "end": 91.4,
+   "index": 12
+  },
+  {
+   "start": 91.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 98.4,
+   "index": 13
+  },
+  {
+   "start": 98.4,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 104,
+   "index": 14
+  },
+  {
+   "start": 104,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LOOKUP",
+    "label": "match two tables by a key"
+   },
+   "end": 112.2,
+   "index": 15
+  },
+  {
+   "start": 112.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "VALUE · RANGE · COLUMN",
+    "label": "what you give the formula"
+   },
+   "end": 119.7,
+   "index": 16
+  },
+  {
+   "start": 119.7,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 130.1,
+   "index": 17
+  },
+  {
+   "start": 130.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PIVOT",
+    "label": "a long list, a short summary"
+   },
+   "end": 141.8,
+   "index": 18
+  },
+  {
+   "start": 141.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 148.7,
+   "index": 19
+  },
+  {
+   "start": 148.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 SECONDS",
+    "label": "open bugs per module"
+   },
+   "end": 154.9,
+   "index": 20
+  },
+  {
+   "start": 154.9,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 161.9,
+   "index": 21
+  },
+  {
+   "start": 161.9,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "HABIT",
+    "label": "never type over a formula"
+   },
+   "end": 172,
+   "index": 22
+  },
+  {
+   "start": 172,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 178.1,
+   "index": 23
+  },
+  {
+   "start": 178.1,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "TYPED OVER",
+    "label": "the total stops updating"
+   },
+   "end": 187.3,
+   "index": 24
+  },
+  {
+   "start": 187.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 RULES",
+    "label": "before you send any file"
+   },
+   "end": 193.5,
+   "index": 25
+  },
+  {
+   "start": 193.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "DATED COPY",
+    "label": "save before you send"
+   },
+   "end": 200.3,
+   "index": 26
+  },
+  {
+   "start": 200.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 207,
+   "index": 27
+  },
+  {
+   "start": 207,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 SKILLS",
+    "label": "one weekend"
+   },
+   "end": 212.9,
+   "index": 28
+  },
+  {
+   "start": 212.9,
+   "kind": "broll",
+   "src": "assets/broll/sheets.mp4",
+   "media_start": 8,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 219.7,
+   "index": 29
+  },
+  {
+   "start": 219.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 225.93,
+   "index": 30
+  }
+ ],
+ "camera_moves": []
+}
