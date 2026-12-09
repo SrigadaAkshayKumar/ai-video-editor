@@ -1,0 +1,230 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: Code works. Still rejected?"
+  },
+  {
+   "time": 4.45,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "quote_pull: I cannot read this."
+  },
+  {
+   "time": 9.28,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: First tech job"
+  },
+  {
+   "time": 11.5,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "step_progress: Three habits"
+  },
+  {
+   "time": 23.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Why it matters"
+  },
+  {
+   "time": 23.6,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "chapter_open: Why it matters tick"
+  },
+  {
+   "time": 31.8,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Written once, read many times"
+  },
+  {
+   "time": 39.05,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "quote_pull: Code is read much more often than it is written."
+  },
+  {
+   "time": 49.88,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "side_note: Next person loses time"
+  },
+  {
+   "time": 58.95,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "number_roll: small habits"
+  },
+  {
+   "time": 62.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Habit 1: Names"
+  },
+  {
+   "time": 63,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "chapter_open: Habit 1: Names tick"
+  },
+  {
+   "time": 83.9,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Red-flag names row"
+  },
+  {
+   "time": 84.6,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Red-flag names row"
+  },
+  {
+   "time": 88.4,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "checklist: Naming rules"
+  },
+  {
+   "time": 89.9,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: Naming rules ticks"
+  },
+  {
+   "time": 99.38,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "side_note: PEP 8: lowercase_with_underscores"
+  },
+  {
+   "time": 109.85,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Habit 2: Small pieces"
+  },
+  {
+   "time": 110.4,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "chapter_open: Habit 2: Small pieces tick"
+  },
+  {
+   "time": 113.5,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: One function, sixty lines"
+  },
+  {
+   "time": 124.55,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "big_statement: One function, one job"
+  },
+  {
+   "time": 130.48,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "side_note: Split it"
+  },
+  {
+   "time": 148.65,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "comparison: Both are hard to read"
+  },
+  {
+   "time": 155.68,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "side_note: Explain each in one sentence"
+  },
+  {
+   "time": 158.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Habit 3: Why comments"
+  },
+  {
+   "time": 158.6,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "chapter_open: Habit 3: Why comments tick"
+  },
+  {
+   "time": 163.7,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Comments that only repeat the code row"
+  },
+  {
+   "time": 165.6,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Comments that only repeat the code row"
+  },
+  {
+   "time": 182.75,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "big_statement: The trap"
+  },
+  {
+   "time": 197.9,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Do this week"
+  },
+  {
+   "time": 198.45,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "chapter_open: Do this week tick"
+  },
+  {
+   "time": 201.4,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "checklist: Ten-minute clean-up"
+  },
+  {
+   "time": 202.9,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: Ten-minute clean-up ticks"
+  },
+  {
+   "time": 211.48,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Read it as a stranger"
+  },
+  {
+   "time": 223.38,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "side_note: Note the rule in a small file"
+  },
+  {
+   "time": 229.6,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "timeline: Three habits"
+  },
+  {
+   "time": 235.85,
+   "sfx": "clock_tick",
+   "gain": 1,
+   "reason": "quote_pull: What did a senior say about your code that you still forget?"
+  }
+ ]
+}

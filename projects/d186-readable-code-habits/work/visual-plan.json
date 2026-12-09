@@ -1,0 +1,884 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 4.05,
+   "type": "title_slide",
+   "text": "Code works. Still rejected?",
+   "eyebrow": "Crack IT · Day 186",
+   "style_hint": "3 readability habits for freshers"
+  },
+  {
+   "start": 4.4,
+   "duration": 4.5,
+   "type": "quote_pull",
+   "text": "I cannot read this.",
+   "eyebrow": "Sample review comment, not a real quote"
+  },
+  {
+   "start": 9.2,
+   "duration": 1.8,
+   "type": "keyword_chip",
+   "text": "First tech job",
+   "side": "left"
+  },
+  {
+   "start": 11.4,
+   "duration": 6.8,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three habits",
+   "items": [
+    {
+     "label": "Names"
+    },
+    {
+     "label": "Small pieces"
+    },
+    {
+     "label": "Comments: why"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 18.5,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "One trap: seniors stop trusting",
+   "side": "left"
+  },
+  {
+   "start": 23.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why it matters",
+   "eyebrow": "Section 00",
+   "numeral": "0",
+   "section": 0
+  },
+  {
+   "start": 26.5,
+   "duration": 4.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Who reads your code",
+   "left": {
+    "label": "College",
+    "text": "One reader: the examiner"
+   },
+   "right": {
+    "label": "Work",
+    "text": "Many readers, many times"
+   }
+  },
+  {
+   "start": 31.7,
+   "duration": 7.1,
+   "type": "flow_diagram",
+   "text": "Written once, read many times",
+   "items": [
+    {
+     "label": "You write",
+     "sublabel": "once"
+    },
+    {
+     "label": "Senior",
+     "sublabel": "reviews"
+    },
+    {
+     "label": "Tester",
+     "sublabel": "checks"
+    },
+    {
+     "label": "Bug fix",
+     "sublabel": "six months later"
+    }
+   ]
+  },
+  {
+   "start": 39,
+   "duration": 5.9,
+   "type": "quote_pull",
+   "text": "Code is read much more often than it is written.",
+   "eyebrow": "Python style guide (PEP 8)"
+  },
+  {
+   "start": 45.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Not being picky",
+   "side": "left"
+  },
+  {
+   "start": 49.8,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "Next person loses time",
+   "side": "right"
+  },
+  {
+   "start": 52.9,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Lost time gets noticed",
+   "side": "left"
+  },
+  {
+   "start": 55.9,
+   "duration": 2.6,
+   "type": "big_statement",
+   "text": "No years needed",
+   "eyebrow": "the good news"
+  },
+  {
+   "start": 58.9,
+   "duration": 3.4,
+   "type": "number_roll",
+   "value": 3,
+   "text": "small habits",
+   "suffix": ""
+  },
+  {
+   "start": 62.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Habit 1: Names",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 66,
+   "duration": 10.8,
+   "type": "comparison",
+   "side": "right",
+   "text": "Same work, two names",
+   "left": {
+    "label": "Hard to read",
+    "text": "x = a * b"
+   },
+   "right": {
+    "label": "Clear in 3 seconds",
+    "text": "total_price = unit_price * quantity"
+   }
+  },
+  {
+   "start": 78.9,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Read the name aloud",
+   "side": "right"
+  },
+  {
+   "start": 81.3,
+   "duration": 6.1,
+   "type": "data_table",
+   "text": "Red-flag names",
+   "columns": [
+    "Name",
+    "Verdict"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "a",
+      "red flag"
+     ],
+     "at": 2.6,
+     "color": "#ff5a5a"
+    },
+    {
+     "cells": [
+      "temp",
+      "red flag"
+     ],
+     "at": 2.95,
+     "color": "#ff5a5a"
+    },
+    {
+     "cells": [
+      "data",
+      "red flag"
+     ],
+     "at": 3.3,
+     "color": "#ff5a5a"
+    },
+    {
+     "cells": [
+      "final_two",
+      "red flag"
+     ],
+     "at": 4.1,
+     "color": "#ff5a5a"
+    }
+   ],
+   "footer": "Name it for what it holds",
+   "footer_at": 5.2
+  },
+  {
+   "start": 88.3,
+   "duration": 10.7,
+   "type": "checklist",
+   "text": "Naming rules",
+   "items": [
+    {
+     "label": "Full words, no invented short forms",
+     "state": "yes"
+    },
+    {
+     "label": "Variable = what it holds",
+     "state": "yes"
+    },
+    {
+     "label": "Function = what it does",
+     "state": "yes"
+    },
+    {
+     "label": "One style in the whole file",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 99.3,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "PEP 8: lowercase_with_underscores",
+   "side": "left"
+  },
+  {
+   "start": 105.7,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Copy the project's style",
+   "side": "right"
+  },
+  {
+   "start": 109.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Habit 2: Small pieces",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 113.4,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "One function, sixty lines",
+   "items": [
+    {
+     "label": "Read file"
+    },
+    {
+     "label": "Clean data"
+    },
+    {
+     "label": "Calculate"
+    },
+    {
+     "label": "Print"
+    }
+   ]
+  },
+  {
+   "start": 121.5,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Nobody knows where to look",
+   "side": "left"
+  },
+  {
+   "start": 124.5,
+   "duration": 5.5,
+   "type": "big_statement",
+   "text": "One function, one job",
+   "eyebrow": "if the name needs 'and'"
+  },
+  {
+   "start": 130.4,
+   "duration": 2.4,
+   "type": "side_note",
+   "text": "Split it",
+   "side": "right"
+  },
+  {
+   "start": 133,
+   "duration": 6.6,
+   "type": "number_roll",
+   "value": 79,
+   "text": "characters: Python standard library line limit",
+   "suffix": ""
+  },
+  {
+   "start": 140.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Your team may differ",
+   "side": "left"
+  },
+  {
+   "start": 143.9,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Line makes you scroll? Break it",
+   "side": "right"
+  },
+  {
+   "start": 148.6,
+   "duration": 6.7,
+   "type": "comparison",
+   "side": "right",
+   "text": "Both are hard to read",
+   "left": {
+    "label": "Too big",
+    "text": "One giant function"
+   },
+   "right": {
+    "label": "Too small",
+    "text": "Ten tiny chained ones"
+   }
+  },
+  {
+   "start": 155.6,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Explain each in one sentence",
+   "side": "left"
+  },
+  {
+   "start": 158.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Habit 3: Why comments",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 162.4,
+   "duration": 9.5,
+   "type": "data_table",
+   "text": "Comments that only repeat the code",
+   "columns": [
+    "Code",
+    "Comment"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "total += 1",
+      "# add one to total"
+     ],
+     "at": 1.3,
+     "color": "#ff5a5a"
+    },
+    {
+     "cells": [
+      "f = open(path)",
+      "# open the file"
+     ],
+     "at": 2.2,
+     "color": "#ff5a5a"
+    },
+    {
+     "cells": [
+      "f.close()",
+      "# close the file"
+     ],
+     "at": 3.2,
+     "color": "#ff5a5a"
+    }
+   ],
+   "footer": "Noise: the code already says it",
+   "footer_at": 4
+  },
+  {
+   "start": 172.5,
+   "duration": 9,
+   "type": "comparison",
+   "side": "right",
+   "text": "Sample comments",
+   "left": {
+    "label": "Says what",
+    "text": "# add one to total"
+   },
+   "right": {
+    "label": "Says why",
+    "text": "# refund window is 30 days, per policy"
+   }
+  },
+  {
+   "start": 182.7,
+   "duration": 3,
+   "type": "big_statement",
+   "text": "The trap",
+   "eyebrow": "habit three"
+  },
+  {
+   "start": 185.9,
+   "duration": 3.9,
+   "type": "quote_pull",
+   "text": "Comments that contradict the code are worse than no comments.",
+   "eyebrow": "Python style guide (PEP 8)"
+  },
+  {
+   "start": 190,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Change code, change comment",
+   "side": "left"
+  },
+  {
+   "start": 193.3,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "An old comment that lies",
+   "side": "right"
+  },
+  {
+   "start": 197.95,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Do this week",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 4
+  },
+  {
+   "start": 201.3,
+   "duration": 9.7,
+   "type": "checklist",
+   "text": "Ten-minute clean-up",
+   "items": [
+    {
+     "label": "Rename three unclear names",
+     "state": "yes"
+    },
+    {
+     "label": "Split one long function",
+     "state": "yes"
+    },
+    {
+     "label": "Delete comments that repeat code",
+     "state": "yes"
+    },
+    {
+     "label": "Add one comment that explains why",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 211.4,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Read it as a stranger",
+   "side": "left"
+  },
+  {
+   "start": 214.6,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "You stumble, the reviewer stumbles",
+   "side": "right"
+  },
+  {
+   "start": 218.8,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Fix it, do not argue",
+   "side": "left"
+  },
+  {
+   "start": 223.3,
+   "duration": 1.9,
+   "type": "side_note",
+   "text": "Note the rule in a small file",
+   "side": "right"
+  },
+  {
+   "start": 225.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Same comment twice sticks",
+   "side": "left"
+  },
+  {
+   "start": 229.5,
+   "duration": 5.9,
+   "type": "timeline",
+   "side": "right",
+   "text": "Three habits",
+   "current": 2,
+   "items": [
+    {
+     "label": "Names"
+    },
+    {
+     "label": "One job"
+    },
+    {
+     "label": "Why"
+    }
+   ]
+  },
+  {
+   "start": 235.8,
+   "duration": 6.6,
+   "type": "quote_pull",
+   "text": "What did a senior say about your code that you still forget?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 243,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 4.3,
+   "index": 0
+  },
+  {
+   "start": 4.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 COMMENT",
+    "label": "I cannot read this"
+   },
+   "end": 9,
+   "index": 1
+  },
+  {
+   "start": 9,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 14.4,
+   "index": 2
+  },
+  {
+   "start": 14.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 HABITS",
+    "label": "plus one trap"
+   },
+   "end": 22.6,
+   "index": 3
+  },
+  {
+   "start": 22.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 26.4,
+   "index": 4
+  },
+  {
+   "start": 26.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MANY READERS",
+    "label": "not just the examiner"
+   },
+   "end": 31.7,
+   "index": 5
+  },
+  {
+   "start": 31.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 39,
+   "index": 6
+  },
+  {
+   "start": 39,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 45.4,
+   "index": 7
+  },
+  {
+   "start": 45.4,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 52.4,
+   "index": 8
+  },
+  {
+   "start": 52.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 55.7,
+   "index": 9
+  },
+  {
+   "start": 55.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NO YEARS",
+    "label": "three small habits"
+   },
+   "end": 62.5,
+   "index": 10
+  },
+  {
+   "start": 62.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 66,
+   "index": 11
+  },
+  {
+   "start": 66,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NAMES",
+    "label": "for the reader"
+   },
+   "end": 77,
+   "index": 12
+  },
+  {
+   "start": 77,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 88.3,
+   "index": 13
+  },
+  {
+   "start": 88.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ONE STYLE",
+    "label": "copy the project"
+   },
+   "end": 99.2,
+   "index": 14
+  },
+  {
+   "start": 99.2,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0.5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 106,
+   "index": 15
+  },
+  {
+   "start": 106,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 109.9,
+   "index": 16
+  },
+  {
+   "start": 109.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 113.3,
+   "index": 17
+  },
+  {
+   "start": 113.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ONE JOB",
+    "label": "per function"
+   },
+   "end": 121.4,
+   "index": 18
+  },
+  {
+   "start": 121.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 124.5,
+   "index": 19
+  },
+  {
+   "start": 124.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 132.9,
+   "index": 20
+  },
+  {
+   "start": 132.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "LINE LENGTH",
+    "label": "if it scrolls, break it"
+   },
+   "end": 140.2,
+   "index": 21
+  },
+  {
+   "start": 140.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 148.4,
+   "index": 22
+  },
+  {
+   "start": 148.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "DON'T OVER SPLIT",
+    "label": "explain it in one sentence"
+   },
+   "end": 158.1,
+   "index": 23
+  },
+  {
+   "start": 158.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 162.4,
+   "index": 24
+  },
+  {
+   "start": 162.4,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 172.5,
+   "index": 25
+  },
+  {
+   "start": 172.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WHY",
+    "label": "not what"
+   },
+   "end": 182.7,
+   "index": 26
+  },
+  {
+   "start": 182.7,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "THE TRAP",
+    "label": "a comment that lies"
+   },
+   "end": 190,
+   "index": 27
+  },
+  {
+   "start": 190,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAME COMMIT",
+    "label": "change code and comment together"
+   },
+   "end": 197.9,
+   "index": 28
+  },
+  {
+   "start": 197.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 201.3,
+   "index": 29
+  },
+  {
+   "start": 201.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THIS WEEK",
+    "label": "ten minutes"
+   },
+   "end": 211.4,
+   "index": 30
+  },
+  {
+   "start": 211.4,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 218.6,
+   "index": 31
+  },
+  {
+   "start": 218.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 229.4,
+   "index": 32
+  },
+  {
+   "start": 229.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 HABITS",
+    "label": "names · one job · why"
+   },
+   "end": 235.6,
+   "index": 33
+  },
+  {
+   "start": 235.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR TURN",
+    "label": "what do you still forget?"
+   },
+   "end": 242.6,
+   "index": 34
+  },
+  {
+   "start": 242.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 246.23,
+   "index": 35
+  }
+ ],
+ "camera_moves": []
+}
