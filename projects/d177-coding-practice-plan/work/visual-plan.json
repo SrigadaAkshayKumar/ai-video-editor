@@ -1,0 +1,732 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.55,
+   "type": "title_slide",
+   "text": "Solved 100, still froze?",
+   "eyebrow": "Crack IT · Day 177",
+   "style_hint": "3 steps to practise coding problems"
+  },
+  {
+   "start": 4.2,
+   "duration": 3.8,
+   "type": "keyword_chip",
+   "text": "Solve hundreds of problems",
+   "side": "left"
+  },
+  {
+   "start": 9.6,
+   "duration": 2.9,
+   "type": "side_note",
+   "text": "Online coding test",
+   "side": "right"
+  },
+  {
+   "start": 13.8,
+   "duration": 7.1,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Pick patterns"
+    },
+    {
+     "label": "Fixed routine"
+    },
+    {
+     "label": "Real test"
+    },
+    {
+     "label": "+ one habit"
+    }
+   ],
+   "current_step": 0
+  },
+  {
+   "start": 21.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why random fails",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 25.8,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "Old patterns, new clothes",
+   "side": "left"
+  },
+  {
+   "start": 28.2,
+   "duration": 7.4,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "SAMPLE QUESTION A",
+    "text": "Longest name in a list"
+   },
+   "right": {
+    "label": "SAMPLE QUESTION B",
+    "text": "Biggest sum in a row"
+   }
+  },
+  {
+   "start": 36.1,
+   "duration": 5.1,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Random problems",
+    "text": "Many answers, no skill"
+   },
+   "right": {
+    "label": "One pattern at a time",
+    "text": "Few answers, real skill"
+   }
+  },
+  {
+   "start": 41.6,
+   "duration": 3.4,
+   "type": "side_note",
+   "text": "Practise patterns, not answers",
+   "side": "left"
+  },
+  {
+   "start": 46.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 1: Pick patterns",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 50.2,
+   "duration": 12.8,
+   "type": "checklist",
+   "side": "right",
+   "text": "Patterns to start with",
+   "items": [
+    {
+     "label": "Arrays and strings",
+     "state": "yes"
+    },
+    {
+     "label": "Hash map counting",
+     "state": "yes"
+    },
+    {
+     "label": "Two pointers",
+     "state": "yes"
+    },
+    {
+     "label": "Sorting and searching",
+     "state": "yes"
+    },
+    {
+     "label": "Basic recursion",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 68.8,
+   "duration": 5.95,
+   "type": "timeline",
+   "side": "right",
+   "text": "Sample plan: one pattern a week",
+   "current": 0,
+   "items": [
+    {
+     "label": "Week 1",
+     "sublabel": "arrays"
+    },
+    {
+     "label": "Week 2",
+     "sublabel": "hash map"
+    },
+    {
+     "label": "Week 3",
+     "sublabel": "two pointers"
+    },
+    {
+     "label": "Week 4",
+     "sublabel": "sorting"
+    },
+    {
+     "label": "Week 5",
+     "sublabel": "recursion"
+    },
+    {
+     "label": "Week 6",
+     "sublabel": "mixed"
+    }
+   ]
+  },
+  {
+   "start": 74.8,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Easy ones still hard? Stay",
+   "side": "left"
+  },
+  {
+   "start": 77.8,
+   "duration": 7,
+   "type": "quote_pull",
+   "text": "Fewer problems, every one explained.",
+   "eyebrow": "Sample story, not a real person"
+  },
+  {
+   "start": 85.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 2: Fixed routine",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 88.9,
+   "duration": 14.85,
+   "type": "flow_diagram",
+   "side": "right",
+   "text": "Same routine, every problem",
+   "items": [
+    {
+     "label": "Restate",
+     "sublabel": "own words"
+    },
+    {
+     "label": "Example",
+     "sublabel": "by hand"
+    },
+    {
+     "label": "Slow way",
+     "sublabel": "say it"
+    },
+    {
+     "label": "Code",
+     "sublabel": "then"
+    },
+    {
+     "label": "Test",
+     "sublabel": "+ tricky case"
+    }
+   ]
+  },
+  {
+   "start": 103.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Tricky case: empty input",
+   "side": "left"
+  },
+  {
+   "start": 108,
+   "duration": 6,
+   "type": "number_roll",
+   "value": 25,
+   "suffix": " min",
+   "text": "then read the hint, close it, rewrite"
+  },
+  {
+   "start": 120,
+   "duration": 6.5,
+   "type": "quote_pull",
+   "text": "Think out loud: the slow way first.",
+   "eyebrow": "What interviewers watch for"
+  },
+  {
+   "start": 127.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The habit: revision",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 136.2,
+   "duration": 6.3,
+   "type": "checklist",
+   "side": "right",
+   "text": "One line per problem",
+   "items": [
+    {
+     "label": "Pattern",
+     "state": "yes"
+    },
+    {
+     "label": "Key idea",
+     "state": "yes"
+    },
+    {
+     "label": "My mistake",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 143.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Solved → Solve again",
+   "side": "left"
+  },
+  {
+   "start": 147.2,
+   "duration": 2.8,
+   "type": "side_note",
+   "text": "Half the time = it stayed",
+   "side": "right"
+  },
+  {
+   "start": 150.2,
+   "duration": 5.8,
+   "type": "comparison",
+   "side": "right",
+   "left": {
+    "label": "Ten you can repeat",
+    "text": "Real skill"
+   },
+   "right": {
+    "label": "Fifty only ticked",
+    "text": "Gone in weeks"
+   }
+  },
+  {
+   "start": 156.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Step 3: The real test",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 161,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Hidden test cases",
+   "side": "left"
+  },
+  {
+   "start": 165.4,
+   "duration": 6.2,
+   "type": "timeline",
+   "side": "right",
+   "text": "One timed session a week",
+   "current": 0,
+   "items": [
+    {
+     "label": "Two problems",
+     "sublabel": "full timer"
+    },
+    {
+     "label": "No help",
+     "sublabel": "same editor"
+    },
+    {
+     "label": "Review",
+     "sublabel": "what failed"
+    }
+   ]
+  },
+  {
+   "start": 176,
+   "duration": 6.6,
+   "type": "checklist",
+   "side": "right",
+   "text": "After the timer",
+   "items": [
+    {
+     "label": "Review what failed",
+     "state": "yes"
+    },
+    {
+     "label": "Note the next step",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 183.6,
+   "duration": 3,
+   "type": "side_note",
+   "text": "Marks for cases that pass",
+   "side": "left"
+  },
+  {
+   "start": 187,
+   "duration": 4,
+   "type": "quote_pull",
+   "text": "A working simple answer beats a perfect idea with no code.",
+   "eyebrow": "Keep going"
+  },
+  {
+   "start": 195.2,
+   "duration": 5.8,
+   "type": "timeline",
+   "side": "right",
+   "text": "To sum up",
+   "current": 2,
+   "items": [
+    {
+     "label": "Practise by pattern",
+     "sublabel": "not random"
+    },
+    {
+     "label": "Five step routine",
+     "sublabel": "every problem"
+    },
+    {
+     "label": "Revision notebook",
+     "sublabel": "+ weekly timed session"
+    }
+   ]
+  },
+  {
+   "start": 201.5,
+   "duration": 6.3,
+   "type": "quote_pull",
+   "text": "First pattern you will practise this week? One word.",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 209,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.9,
+   "index": 0
+  },
+  {
+   "start": 6.9,
+   "kind": "broll",
+   "src": "assets/broll/stuck.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 13.6,
+   "index": 1
+  },
+  {
+   "start": 13.6,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 21.2,
+   "index": 2
+  },
+  {
+   "start": 21.2,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 27.9,
+   "index": 3
+  },
+  {
+   "start": 27.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SAME PATTERN",
+    "label": "new clothes"
+   },
+   "end": 36,
+   "index": 4
+  },
+  {
+   "start": 36,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 46,
+   "index": 5
+  },
+  {
+   "start": 46,
+   "kind": "broll",
+   "src": "assets/broll/library.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 56,
+   "index": 6
+  },
+  {
+   "start": 56,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "5 PATTERNS",
+    "label": "to start with"
+   },
+   "end": 63.7,
+   "index": 7
+  },
+  {
+   "start": 63.7,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 70,
+   "index": 8
+  },
+  {
+   "start": 70,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 77.5,
+   "index": 9
+  },
+  {
+   "start": 77.5,
+   "kind": "broll",
+   "src": "assets/broll/class.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 85.4,
+   "index": 10
+  },
+  {
+   "start": 85.4,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 93.5,
+   "index": 11
+  },
+  {
+   "start": 93.5,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 101.5,
+   "index": 12
+  },
+  {
+   "start": 101.5,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 107.9,
+   "index": 13
+  },
+  {
+   "start": 107.9,
+   "kind": "broll",
+   "src": "assets/broll/timer.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 116,
+   "index": 14
+  },
+  {
+   "start": 116,
+   "kind": "broll",
+   "src": "assets/broll/class.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 127,
+   "index": 15
+  },
+  {
+   "start": 127,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "REVISION",
+    "label": "the habit that stays"
+   },
+   "end": 135,
+   "index": 16
+  },
+  {
+   "start": 135,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 143,
+   "index": 17
+  },
+  {
+   "start": 143,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SOLVE AGAIN",
+    "label": "3 old problems a week"
+   },
+   "end": 150,
+   "index": 18
+  },
+  {
+   "start": 150,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "10 > 50",
+    "label": "repeatable beats ticked"
+   },
+   "end": 156.3,
+   "index": 19
+  },
+  {
+   "start": 156.3,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 165,
+   "index": 20
+  },
+  {
+   "start": 165,
+   "kind": "broll",
+   "src": "assets/broll/timer.mp4",
+   "media_start": 7,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 171.9,
+   "index": 21
+  },
+  {
+   "start": 171.9,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 175.7,
+   "index": 22
+  },
+  {
+   "start": 175.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "REVIEW",
+    "label": "what failed"
+   },
+   "end": 183,
+   "index": 23
+  },
+  {
+   "start": 183,
+   "kind": "broll",
+   "src": "assets/broll/study.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 191.3,
+   "index": 24
+  },
+  {
+   "start": 191.3,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 194.8,
+   "index": 25
+  },
+  {
+   "start": 194.8,
+   "kind": "broll",
+   "src": "assets/broll/notebook.mp4",
+   "media_start": 12,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 201.1,
+   "index": 26
+  },
+  {
+   "start": 201.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ONE WORD",
+    "label": "your first pattern"
+   },
+   "end": 208.4,
+   "index": 27
+  },
+  {
+   "start": 208.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 212.9,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}

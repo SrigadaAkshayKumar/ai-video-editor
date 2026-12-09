@@ -1,0 +1,103 @@
+{
+  "name": "d177-coding-practice-plan",
+  "createdAt": "2026-12-09T04:33:05.739Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d177-coding-practice-plan/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d177/d177-voice.wav",
+    "duration": 216.78,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d177-coding-practice-plan/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d177/d177_coding_practice_plan_voiceover.txt",
+    "words": 748,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d177-coding-practice-plan/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Pick",
+    "Solve",
+    "Practise"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T04:34:13.722Z",
+      "words": 746,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T04:34:17.084Z",
+      "segments": 15,
+      "kept": 212.9
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:02:30.767Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d177-coding-practice-plan/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:02:36.043Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:02:36.072Z",
+      "groups": 201
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T05:02:41.384Z",
+      "music": 0,
+      "sfx": 12
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:05:01.426Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d177-coding-practice-plan/output/final-16x9.mp4",
+      "duration": 222.912
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.993619,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d177-coding-practice-plan/work/cleancut.wav",
+    "duration": 212.900125,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
