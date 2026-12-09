@@ -1,0 +1,104 @@
+{
+  "name": "d166-first-ninety-days-tech-job",
+  "createdAt": "2026-12-09T04:12:27.730Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d166-first-ninety-days-tech-job/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d166/d166-voice.wav",
+    "duration": 228.14,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d166-first-ninety-days-tech-job/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d166/d166_first_ninety_days_tech_job_voiceover.txt",
+    "words": 791,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d166-first-ninety-days-tech-job/source/screen-script.md"
+  },
+  "language": "en",
+  "keyterms": [
+    "Meet Ravi",
+    "Ravi",
+    "Ask",
+    "Keep",
+    "Days"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 17.06,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T04:14:03.978Z",
+      "words": 786,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T04:15:41.817Z",
+      "segments": 12,
+      "kept": 224.467
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:41:30.677Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d166-first-ninety-days-tech-job/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:41:38.609Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:41:38.641Z",
+      "groups": 213
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T04:41:45.408Z",
+      "music": 0,
+      "sfx": 33
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:45:09.020Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d166-first-ninety-days-tech-job/output/final-16x9.mp4",
+      "duration": 234.481
+    }
+  },
+  "detectedLanguage": {
+    "code": "eng",
+    "probability": null
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d166-first-ninety-days-tech-job/work/cleancut.wav",
+    "duration": 224.466708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
