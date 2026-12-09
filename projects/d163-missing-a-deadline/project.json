@@ -1,0 +1,105 @@
+{
+  "name": "d163-missing-a-deadline",
+  "createdAt": "2026-12-09T04:19:21.913Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d163-missing-a-deadline/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d163/d163-voice.wav",
+    "duration": 220,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d163-missing-a-deadline/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d163/d163_missing_a_deadline_voiceover.txt",
+    "words": 770,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d163-missing-a-deadline/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Know",
+    "Keep",
+    "On Tuesday",
+    "On Wednesday",
+    "Maybe"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 21.5,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T04:21:22.840Z",
+      "words": 767,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T04:21:25.791Z",
+      "segments": 15,
+      "kept": 216.9
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:00:57.963Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d163-missing-a-deadline/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:00:58.064Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:00:58.093Z",
+      "groups": 199
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T05:00:58.783Z",
+      "music": 0,
+      "sfx": 25
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T05:03:53.130Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d163-missing-a-deadline/output/final-16x9.mp4",
+      "duration": 226.922
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.881344,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d163-missing-a-deadline/work/cleancut.wav",
+    "duration": 216.900125,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
