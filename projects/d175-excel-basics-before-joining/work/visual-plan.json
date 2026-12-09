@@ -1,0 +1,749 @@
+{
+ "style": "broadcast",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.45,
+   "type": "title_slide",
+   "text": "5,000 rows. By evening.",
+   "eyebrow": "Crack IT · Day 175",
+   "style_hint": "Excel for freshers"
+  },
+  {
+   "start": 4.4,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Find the duplicates",
+   "side": "right"
+  },
+  {
+   "start": 7.9,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Waiting to join?",
+   "side": "left"
+  },
+  {
+   "start": 11.4,
+   "duration": 7.2,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three skills",
+   "items": [
+    {
+     "label": "Sort, filter, freeze"
+    },
+    {
+     "label": "Look things up"
+    },
+    {
+     "label": "Pivot table"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 19.9,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Not just for accounts",
+   "side": "left"
+  },
+  {
+   "start": 23.8,
+   "duration": 8.2,
+   "type": "flow_diagram",
+   "text": "Where sheets live",
+   "items": [
+    {
+     "label": "Bug list",
+     "sublabel": "testers"
+    },
+    {
+     "label": "Ticket export",
+     "sublabel": "support"
+    },
+    {
+     "label": "Task tracker",
+     "sublabel": "managers"
+    },
+    {
+     "label": "Report",
+     "sublabel": "seniors"
+    }
+   ]
+  },
+  {
+   "start": 32.4,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Can you check this sheet?",
+   "side": "left"
+  },
+  {
+   "start": 36,
+   "duration": 3.2,
+   "type": "side_note",
+   "text": "Newest person asked",
+   "side": "right"
+  },
+  {
+   "start": 39.9,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "Not an expert",
+   "side": "left"
+  },
+  {
+   "start": 42.5,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Free online sheet",
+   "side": "right"
+  },
+  {
+   "start": 46.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Sort, filter, freeze",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 50.3,
+   "duration": 10.2,
+   "type": "checklist",
+   "text": "Skill one",
+   "items": [
+    {
+     "label": "Sort the whole table",
+     "state": "yes"
+    },
+    {
+     "label": "Filter one column",
+     "state": "yes"
+    },
+    {
+     "label": "Freeze the top row",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "duration": 1.9,
+   "type": "keyword_chip",
+   "text": "Which column is which",
+   "side": "left"
+  },
+  {
+   "start": 63.1,
+   "duration": 3.9,
+   "type": "big_statement",
+   "text": "Here is the catch",
+   "eyebrow": "catch"
+  },
+  {
+   "start": 67.4,
+   "duration": 9.6,
+   "type": "comparison",
+   "side": "left",
+   "left": {
+    "label": "Sample · one column",
+    "text": "Names moved, marks stayed"
+   },
+   "right": {
+    "label": "Sample · whole table",
+    "text": "Every row stays true"
+   }
+  },
+  {
+   "start": 77.4,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Count rows at the bottom",
+   "side": "right"
+  },
+  {
+   "start": 81.8,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Look things up",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 85.2,
+   "duration": 8.2,
+   "type": "flow_diagram",
+   "text": "Sample: employee IDs to teams",
+   "items": [
+    {
+     "label": "Employee ID",
+     "sublabel": "sheet one"
+    },
+    {
+     "label": "Names and teams",
+     "sublabel": "sheet two"
+    },
+    {
+     "label": "Lookup formula",
+     "sublabel": "one second"
+    }
+   ]
+  },
+  {
+   "start": 97.3,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "VLOOKUP: older",
+   "side": "left"
+  },
+  {
+   "start": 101,
+   "duration": 3,
+   "type": "side_note",
+   "text": "XLOOKUP: newer, not in Excel 2016/2019",
+   "side": "right"
+  },
+  {
+   "start": 104.4,
+   "duration": 4.8,
+   "type": "flow_diagram",
+   "text": "Sample lookup",
+   "items": [
+    {
+     "label": "Value to find"
+    },
+    {
+     "label": "Table to search"
+    },
+    {
+     "label": "Column to return"
+    },
+    {
+     "label": "Answer"
+    }
+   ]
+  },
+  {
+   "start": 109.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Learn the idea first",
+   "side": "right"
+  },
+  {
+   "start": 113.1,
+   "duration": 3.3,
+   "type": "number_roll",
+   "value": 3,
+   "suffix": " rows",
+   "text": "check by hand"
+  },
+  {
+   "start": 116.6,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Pivot table",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 120,
+   "duration": 6,
+   "type": "big_statement",
+   "text": "Long list. Short summary.",
+   "eyebrow": "pivot"
+  },
+  {
+   "start": 126.2,
+   "duration": 7.8,
+   "type": "flow_diagram",
+   "text": "Sample pivot",
+   "items": [
+    {
+     "label": "5,000 ticket rows"
+    },
+    {
+     "label": "Pivot table",
+     "sublabel": "team × status"
+    },
+    {
+     "label": "Open tickets per team"
+    }
+   ]
+  },
+  {
+   "start": 134.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "About a minute",
+   "side": "left"
+  },
+  {
+   "start": 138,
+   "duration": 8.5,
+   "type": "sample_answer",
+   "side": "left",
+   "text": "FILE NAME, SAMPLE\ntickets_08Dec_copy\n\nOriginal: untouched\nWork: on the copy"
+  },
+  {
+   "start": 146.8,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "Show what you changed",
+   "side": "right"
+  },
+  {
+   "start": 149.6,
+   "duration": 3.9,
+   "type": "quote_pull",
+   "text": "No client data in free online tools.",
+   "eyebrow": "Company tools only"
+  },
+  {
+   "start": 153.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Your plan this week",
+   "eyebrow": "This week",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 157.4,
+   "duration": 9.6,
+   "type": "timeline",
+   "side": "right",
+   "text": "Three days",
+   "current": 2,
+   "items": [
+    {
+     "label": "Day 1",
+     "sublabel": "Sort, filter, freeze"
+    },
+    {
+     "label": "Day 2",
+     "sublabel": "Lookup"
+    },
+    {
+     "label": "Day 3",
+     "sublabel": "Pivot table"
+    }
+   ]
+  },
+  {
+   "start": 167.6,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Marks or monthly spending",
+   "side": "left"
+  },
+  {
+   "start": 172.2,
+   "duration": 9.6,
+   "type": "checklist",
+   "text": "Before the resume line",
+   "items": [
+    {
+     "label": "Sort, filter, freeze",
+     "state": "yes"
+    },
+    {
+     "label": "One lookup",
+     "state": "yes"
+    },
+    {
+     "label": "One pivot table",
+     "state": "yes"
+    },
+    {
+     "label": "An honest line",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 182.2,
+   "duration": 5.6,
+   "type": "keyword_chip",
+   "text": "Honest beats big claims",
+   "side": "right"
+  },
+  {
+   "start": 188.3,
+   "duration": 9,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "To sum up",
+   "items": [
+    {
+     "label": "Sort the whole table"
+    },
+    {
+     "label": "Look up, check 3 rows"
+    },
+    {
+     "label": "Pivot to summarise"
+    },
+    {
+     "label": "Save a copy first"
+    }
+   ]
+  },
+  {
+   "start": 197.9,
+   "duration": 5.9,
+   "type": "quote_pull",
+   "text": "Which of the three will you practise first, and why?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 204.2,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Tip for day one?",
+   "side": "left"
+  },
+  {
+   "start": 208,
+   "duration": 5.4,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/sheets.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7.54,
+   "index": 0
+  },
+  {
+   "start": 7.54,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 SKILLS",
+    "label": "that save hours"
+   },
+   "end": 14.63,
+   "index": 1
+  },
+  {
+   "start": 14.63,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 19.41,
+   "index": 2
+  },
+  {
+   "start": 19.41,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 25.7,
+   "index": 3
+  },
+  {
+   "start": 25.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "BUGS · TICKETS · TASKS",
+    "label": "all live in sheets"
+   },
+   "end": 32.18,
+   "index": 4
+  },
+  {
+   "start": 32.18,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 6,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 39.65,
+   "index": 5
+  },
+  {
+   "start": 39.65,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 SKILLS",
+    "label": "cover most of it"
+   },
+   "end": 46.79,
+   "index": 6
+  },
+  {
+   "start": 46.79,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 54.86,
+   "index": 7
+  },
+  {
+   "start": 54.86,
+   "kind": "broll",
+   "src": "assets/broll/sheets.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 63.05,
+   "index": 8
+  },
+  {
+   "start": 63.05,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "SORT",
+    "label": "the whole table"
+   },
+   "end": 71,
+   "index": 9
+  },
+  {
+   "start": 71,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAMPLE",
+    "label": "names moved, marks stayed"
+   },
+   "end": 77,
+   "index": 10
+  },
+  {
+   "start": 77,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 81.69,
+   "index": 11
+  },
+  {
+   "start": 81.69,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "STEP 2",
+    "label": "look things up"
+   },
+   "end": 93.5,
+   "index": 12
+  },
+  {
+   "start": 93.5,
+   "kind": "news",
+   "url": "https://support.microsoft.com/en-us/office/xlookup-function-b7fd680e-6d10-43e6-84f9-88eae8bf5929",
+   "source": "Microsoft Support",
+   "headline": "XLOOKUP function",
+   "highlight": {
+    "x": 0.28,
+    "y": 0.22,
+    "w": 0.67,
+    "h": 0.07
+   },
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 104.2,
+   "index": 13
+  },
+  {
+   "start": 104.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "VALUE · RANGE · COLUMN",
+    "label": "what you give the formula"
+   },
+   "end": 109.3,
+   "index": 14
+  },
+  {
+   "start": 109.3,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 116.55,
+   "index": 15
+  },
+  {
+   "start": 116.55,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 126,
+   "index": 16
+  },
+  {
+   "start": 126,
+   "kind": "broll",
+   "src": "assets/broll/sheets.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 134,
+   "index": 17
+  },
+  {
+   "start": 134,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SAVE A COPY",
+    "label": "date in the file name"
+   },
+   "end": 141,
+   "index": 18
+  },
+  {
+   "start": 141,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ORIGINAL",
+    "label": "stays untouched"
+   },
+   "end": 147.5,
+   "index": 19
+  },
+  {
+   "start": 147.5,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NO CLIENT DATA",
+    "label": "in free online tools"
+   },
+   "end": 153.76,
+   "index": 20
+  },
+  {
+   "start": 153.76,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 160,
+   "index": 21
+  },
+  {
+   "start": 160,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 DAYS",
+    "label": "one skill a day"
+   },
+   "end": 167.5,
+   "index": 22
+  },
+  {
+   "start": 167.5,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 174,
+   "index": 23
+  },
+  {
+   "start": 174,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "HONEST",
+    "label": "resume line"
+   },
+   "end": 182,
+   "index": 24
+  },
+  {
+   "start": 182,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 188.19,
+   "index": 25
+  },
+  {
+   "start": 188.19,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SORT · LOOKUP · PIVOT",
+    "label": "then save a copy"
+   },
+   "end": 197.65,
+   "index": 26
+  },
+  {
+   "start": 197.65,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 202.4,
+   "index": 27
+  },
+  {
+   "start": 202.4,
+   "kind": "broll",
+   "src": "assets/broll/sheets.mp4",
+   "media_start": 12,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 207.3,
+   "index": 28
+  },
+  {
+   "start": 207.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 213.6,
+   "index": 29
+  }
+ ],
+ "camera_moves": []
+}

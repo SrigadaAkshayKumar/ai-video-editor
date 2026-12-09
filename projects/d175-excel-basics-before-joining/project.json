@@ -1,0 +1,101 @@
+{
+  "name": "d175-excel-basics-before-joining",
+  "createdAt": "2026-12-09T04:19:22.070Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d175-excel-basics-before-joining/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d175/d175-voice.wav",
+    "duration": 217.7,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d175-excel-basics-before-joining/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d175/d175_excel_basics_before_joining_voiceover.txt",
+    "words": 738,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d175-excel-basics-before-joining/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Sort"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 19.29,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T04:21:06.259Z",
+      "words": 734,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T04:21:09.848Z",
+      "segments": 18,
+      "kept": 213.6
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:49:43.976Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d175-excel-basics-before-joining/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:50:00.205Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:50:00.242Z",
+      "groups": 185
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T04:50:02.531Z",
+      "music": 0,
+      "sfx": 29
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:54:15.778Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d175-excel-basics-before-joining/output/final-16x9.mp4",
+      "duration": 223.626
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.945143,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d175-excel-basics-before-joining/work/cleancut.wav",
+    "duration": 213.59975,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
