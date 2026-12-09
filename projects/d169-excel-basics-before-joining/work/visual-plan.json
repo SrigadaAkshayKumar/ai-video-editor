@@ -1,0 +1,833 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.7,
+   "type": "title_slide",
+   "text": "10,000 rows by evening",
+   "eyebrow": "Crack IT · Day 169",
+   "style_hint": "3 Excel skills for freshers"
+  },
+  {
+   "start": 3.95,
+   "duration": 3.85,
+   "type": "keyword_chip",
+   "text": "Find the duplicates by evening.",
+   "side": "right"
+  },
+  {
+   "start": 8,
+   "duration": 4.3,
+   "type": "side_note",
+   "text": "For freshers joining soon",
+   "side": "left"
+  },
+  {
+   "start": 12.6,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "Excel shows up in month one",
+   "side": "right"
+  },
+  {
+   "start": 15.9,
+   "duration": 7.9,
+   "type": "flow_diagram",
+   "text": "In this video",
+   "items": [
+    {
+     "label": "Sort, filter, clean"
+    },
+    {
+     "label": "Five formulas"
+    },
+    {
+     "label": "Pivot table"
+    },
+    {
+     "label": "One habit"
+    }
+   ]
+  },
+  {
+   "start": 24.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Why Excel matters",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 27.5,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Most teams run on sheets",
+   "side": "right"
+  },
+  {
+   "start": 30.2,
+   "duration": 4.4,
+   "type": "checklist",
+   "text": "Where sheets show up",
+   "items": [
+    {
+     "label": "Test cases",
+     "state": "yes"
+    },
+    {
+     "label": "Bug lists",
+     "state": "yes"
+    },
+    {
+     "label": "Daily reports",
+     "state": "yes"
+    },
+    {
+     "label": "Client data",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 34.9,
+   "duration": 5.3,
+   "type": "big_statement",
+   "text": "The first task is often a sheet task",
+   "eyebrow": "new joiner"
+  },
+  {
+   "start": 40.5,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Neat sheet = early trust",
+   "side": "left"
+  },
+  {
+   "start": 44.3,
+   "duration": 2.3,
+   "type": "keyword_chip",
+   "text": "No advanced tricks",
+   "side": "right"
+  },
+  {
+   "start": 46.8,
+   "duration": 3.2,
+   "type": "stat_trio",
+   "text": "What you need",
+   "items": [
+    {
+     "value": 3,
+     "label": "skills"
+    },
+    {
+     "value": 5,
+     "label": "formulas"
+    },
+    {
+     "value": 1,
+     "label": "habit"
+    }
+   ]
+  },
+  {
+   "start": 50.2,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Skill 1: Sort, filter, clean",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 53.3,
+   "duration": 6.9,
+   "type": "flow_diagram",
+   "text": "Skill one",
+   "items": [
+    {
+     "label": "Sort"
+    },
+    {
+     "label": "Filter"
+    },
+    {
+     "label": "Clean"
+    }
+   ]
+  },
+  {
+   "start": 60.4,
+   "duration": 2.6,
+   "type": "keyword_chip",
+   "text": "Data tab: one click",
+   "side": "right"
+  },
+  {
+   "start": 63.5,
+   "duration": 6.4,
+   "type": "comparison",
+   "side": "right",
+   "text": "Sample data",
+   "left": {
+    "label": "Before",
+    "text": "__Ravi_"
+   },
+   "right": {
+    "label": "After",
+    "text": "Ravi"
+   }
+  },
+  {
+   "start": 70.2,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "TRIM removes extra spaces",
+   "side": "left"
+  },
+  {
+   "start": 74,
+   "duration": 5.6,
+   "type": "number_roll",
+   "value": 10,
+   "suffix": " sec",
+   "text": "Remove Duplicates, evening task done"
+  },
+  {
+   "start": 80.1,
+   "duration": 3.9,
+   "type": "big_statement",
+   "text": "Remove Duplicates deletes rows for real",
+   "eyebrow": "careful"
+  },
+  {
+   "start": 84.2,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Hence: the habit",
+   "side": "right"
+  },
+  {
+   "start": 86.6,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Skill 2: Five formulas",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 89.7,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Every formula starts with =",
+   "side": "right"
+  },
+  {
+   "start": 93.7,
+   "duration": 7.3,
+   "type": "checklist",
+   "text": "Five formulas",
+   "items": [
+    {
+     "label": "Sum",
+     "state": "yes"
+    },
+    {
+     "label": "Average",
+     "state": "yes"
+    },
+    {
+     "label": "Count",
+     "state": "yes"
+    },
+    {
+     "label": "If",
+     "state": "yes"
+    },
+    {
+     "label": "V lookup",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 101.3,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "V lookup: the big one",
+   "side": "left"
+  },
+  {
+   "start": 105.4,
+   "duration": 10.6,
+   "type": "flow_diagram",
+   "text": "V lookup (sample)",
+   "items": [
+    {
+     "label": "Employee number"
+    },
+    {
+     "label": "Search other sheet"
+    },
+    {
+     "label": "Name comes back"
+    }
+   ]
+  },
+  {
+   "start": 116.4,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "X lookup: newer, simpler",
+   "side": "right"
+  },
+  {
+   "start": 120.6,
+   "duration": 3.1,
+   "type": "side_note",
+   "text": "Learn what your company uses",
+   "side": "left"
+  },
+  {
+   "start": 124.1,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Practise on your own marks sheet",
+   "side": "right"
+  },
+  {
+   "start": 129.1,
+   "duration": 5.3,
+   "type": "number_roll",
+   "value": 1,
+   "suffix": " hour",
+   "text": "of practice is enough"
+  },
+  {
+   "start": 134.7,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Skill 3: Pivot table",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 137.8,
+   "duration": 3.5,
+   "type": "number_roll",
+   "value": 10000,
+   "suffix": " rows",
+   "text": "into a small summary"
+  },
+  {
+   "start": 141.7,
+   "duration": 4.9,
+   "type": "stat_trio",
+   "text": "Sample bug sheet",
+   "items": [
+    {
+     "value": 10000,
+     "label": "bug rows"
+    },
+    {
+     "value": 1,
+     "label": "team column"
+    },
+    {
+     "value": 1,
+     "label": "status column"
+    }
+   ]
+  },
+  {
+   "start": 147.1,
+   "duration": 4.7,
+   "type": "bar_chart",
+   "side": "right",
+   "text": "Sample: open bugs per team",
+   "items": [
+    {
+     "label": "Team A",
+     "value": 42
+    },
+    {
+     "label": "Team B",
+     "value": 27
+    },
+    {
+     "label": "Team C",
+     "value": 15
+    }
+   ]
+  },
+  {
+   "start": 152.1,
+   "duration": 10.8,
+   "type": "flow_diagram",
+   "text": "Make a pivot table",
+   "items": [
+    {
+     "label": "Insert tab"
+    },
+    {
+     "label": "Pivot Table"
+    },
+    {
+     "label": "Team to Rows"
+    },
+    {
+     "label": "Status to Columns"
+    },
+    {
+     "label": "Count"
+    }
+   ]
+  },
+  {
+   "start": 163.3,
+   "duration": 3.1,
+   "type": "big_statement",
+   "text": "Exactly the summary asked for",
+   "eyebrow": "pivot"
+  },
+  {
+   "start": 166.8,
+   "duration": 2,
+   "type": "number_roll",
+   "value": 1,
+   "suffix": " min",
+   "text": "not one evening"
+  },
+  {
+   "start": 169.2,
+   "duration": 3.5,
+   "type": "quote_pull",
+   "text": "This summary is perfect.",
+   "eyebrow": "Sample, not real"
+  },
+  {
+   "start": 173,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "The habit: work on a copy",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 176,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Save a dated copy",
+   "side": "right"
+  },
+  {
+   "start": 179.6,
+   "duration": 2.7,
+   "type": "big_statement",
+   "text": "Work only on the copy",
+   "eyebrow": "habit"
+  },
+  {
+   "start": 182.6,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "The original stays safe",
+   "side": "left"
+  },
+  {
+   "start": 187.4,
+   "duration": 6.9,
+   "type": "checklist",
+   "text": "Sheet habits",
+   "items": [
+    {
+     "label": "Save a dated copy",
+     "state": "yes"
+    },
+    {
+     "label": "Raw data on one sheet",
+     "state": "yes"
+    },
+    {
+     "label": "Summary on another",
+     "state": "yes"
+    },
+    {
+     "label": "Formulas, not typed numbers",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 194.7,
+   "duration": 3.1,
+   "type": "keyword_chip",
+   "text": "No personal email",
+   "side": "right"
+  },
+  {
+   "start": 198,
+   "duration": 2.2,
+   "type": "keyword_chip",
+   "text": "No free online tools",
+   "side": "left"
+  },
+  {
+   "start": 200.5,
+   "duration": 2.8,
+   "type": "big_statement",
+   "text": "Company data stays inside company systems",
+   "eyebrow": "rule"
+  },
+  {
+   "start": 203.7,
+   "duration": 7.6,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "Sort, filter, clean"
+    },
+    {
+     "label": "Five formulas"
+    },
+    {
+     "label": "Pivot table"
+    },
+    {
+     "label": "Work on a copy"
+    }
+   ],
+   "current_step": 3
+  },
+  {
+   "start": 211.6,
+   "duration": 2.6,
+   "type": "big_statement",
+   "text": "Which one scares you most?",
+   "eyebrow": "comment"
+  },
+  {
+   "start": 214.4,
+   "duration": 3.9,
+   "type": "keyword_chip",
+   "text": "V lookup or pivot table?",
+   "side": "left"
+  },
+  {
+   "start": 218.7,
+   "duration": 4.9,
+   "type": "lower_third",
+   "text": "Subscribe to Crack IT",
+   "eyebrow": "Like · Subscribe"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 6.3,
+   "index": 0
+  },
+  {
+   "start": 6.3,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "10,000",
+    "label": "rows, due by evening"
+   },
+   "end": 12.5,
+   "index": 1
+  },
+  {
+   "start": 12.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 SKILLS",
+    "label": "plus 1 habit"
+   },
+   "end": 24.2,
+   "index": 2
+  },
+  {
+   "start": 24.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 27.4,
+   "index": 3
+  },
+  {
+   "start": 27.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SHEETS",
+    "label": "every team has them"
+   },
+   "end": 34.8,
+   "index": 4
+  },
+  {
+   "start": 34.8,
+   "kind": "broll",
+   "src": "assets/broll/hands.mp4",
+   "media_start": 2,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 44.2,
+   "index": 5
+  },
+  {
+   "start": 44.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "NO TRICKS",
+    "label": "just three skills"
+   },
+   "end": 50.1,
+   "index": 6
+  },
+  {
+   "start": 50.1,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 55.9,
+   "index": 7
+  },
+  {
+   "start": 55.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "SORT",
+    "label": "FILTER · CLEAN"
+   },
+   "end": 63.4,
+   "index": 8
+  },
+  {
+   "start": 63.4,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TRIM",
+    "label": "removes extra spaces"
+   },
+   "end": 73.9,
+   "index": 9
+  },
+  {
+   "start": 73.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "10 SEC",
+    "label": "Remove Duplicates"
+   },
+   "end": 80,
+   "index": 10
+  },
+  {
+   "start": 80,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "DELETES",
+    "label": "rows for real"
+   },
+   "end": 86.5,
+   "index": 11
+  },
+  {
+   "start": 86.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 93.6,
+   "index": 12
+  },
+  {
+   "start": 93.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "= SUM",
+    "label": "AVERAGE · COUNT · IF"
+   },
+   "end": 101.2,
+   "index": 13
+  },
+  {
+   "start": 101.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "VLOOKUP",
+    "label": "finds it in another table"
+   },
+   "end": 109.5,
+   "index": 14
+  },
+  {
+   "start": 109.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "EMP NO",
+    "label": "to name, from another sheet"
+   },
+   "end": 116.3,
+   "index": 15
+  },
+  {
+   "start": 116.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "XLOOKUP",
+    "label": "newer, simpler"
+   },
+   "end": 124,
+   "index": 16
+  },
+  {
+   "start": 124,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1 HOUR",
+    "label": "of practice"
+   },
+   "end": 134.6,
+   "index": 17
+  },
+  {
+   "start": 134.6,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 141.5,
+   "index": 18
+  },
+  {
+   "start": 141.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PIVOT",
+    "label": "10,000 rows to a summary"
+   },
+   "end": 152,
+   "index": 19
+  },
+  {
+   "start": 152,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "INSERT",
+    "label": "PIVOT TABLE"
+   },
+   "end": 163.2,
+   "index": 20
+  },
+  {
+   "start": 163.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1 MIN",
+    "label": "not one evening"
+   },
+   "end": 172.9,
+   "index": 21
+  },
+  {
+   "start": 172.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 176,
+   "index": 22
+  },
+  {
+   "start": 176,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COPY",
+    "label": "dated file name"
+   },
+   "end": 187.3,
+   "index": 23
+  },
+  {
+   "start": 187.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RAW",
+    "label": "one sheet · summary on another"
+   },
+   "end": 194.5,
+   "index": 24
+  },
+  {
+   "start": 194.5,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NO EMAIL",
+    "label": "no free online tools"
+   },
+   "end": 203.5,
+   "index": 25
+  },
+  {
+   "start": 203.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "RECAP",
+    "label": "3 skills, 1 habit"
+   },
+   "end": 211.5,
+   "index": 26
+  },
+  {
+   "start": 211.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMMENT",
+    "label": "V lookup or pivot?"
+   },
+   "end": 218.6,
+   "index": 27
+  },
+  {
+   "start": 218.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 223.8,
+   "index": 28
+  }
+ ],
+ "camera_moves": []
+}
