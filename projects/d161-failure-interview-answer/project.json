@@ -1,0 +1,102 @@
+{
+  "name": "d161-failure-interview-answer",
+  "createdAt": "2026-12-09T04:29:03.344Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d161-failure-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d161/d161-voice.wav",
+    "duration": 214.420042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d161-failure-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d161/d161_failure_interview_answer_voiceover.txt",
+    "words": 721,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d161-failure-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Pick",
+    "Part"
+  ],
+  "mode": "faceless",
+  "style": "broadcast",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; bold newsroom look: news screenshots and NewsCards lead, split-screen framing, oversized section numerals, high-contrast accents; punchy pace, a beat every 3-5 s; wipe whooshes and hits on section changes",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 22.96,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-09T04:30:12.121Z",
+      "words": 721,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-09T04:30:15.078Z",
+      "segments": 15,
+      "kept": 211
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:44:38.774Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d161-failure-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:44:44.170Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:44:44.194Z",
+      "groups": 185
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-09T04:44:51.126Z",
+      "music": 0,
+      "sfx": 24
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-09T04:46:58.897Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d161-failure-interview-answer/output/final-16x9.mp4",
+      "duration": 221.02
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.977775,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d161-failure-interview-answer/work/cleancut.wav",
+    "duration": 211.000125,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
