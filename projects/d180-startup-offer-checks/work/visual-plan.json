@@ -1,0 +1,789 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.75,
+   "type": "title_slide",
+   "text": "Start-up job offer?",
+   "eyebrow": "Crack IT · Day 180",
+   "style_hint": "4 checks before you accept"
+  },
+  {
+   "start": 3.9,
+   "duration": 1.3,
+   "type": "side_note",
+   "text": "Skipped by most freshers",
+   "side": "right"
+  },
+  {
+   "start": 5.3,
+   "duration": 3.9,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Four checks",
+   "items": [
+    {
+     "label": "Real company"
+    },
+    {
+     "label": "Salary + date"
+    },
+    {
+     "label": "P.F. + papers"
+    },
+    {
+     "label": "Real person"
+    }
+   ],
+   "current_step": 0
+  },
+  {
+   "start": 9.8,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Small company or start-up",
+   "side": "left"
+  },
+  {
+   "start": 13.3,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "Know what to ask",
+   "side": "right"
+  },
+  {
+   "start": 16.3,
+   "duration": 2.1,
+   "type": "big_statement",
+   "text": "Walk away signs",
+   "eyebrow": "you will know"
+  },
+  {
+   "start": 18.7,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Check 4 protects salary",
+   "side": "left"
+  },
+  {
+   "start": 22.2,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Be fair first",
+   "side": "right"
+  },
+  {
+   "start": 25.9,
+   "duration": 1.5,
+   "type": "side_note",
+   "text": "Real work early",
+   "side": "left"
+  },
+  {
+   "start": 27.9,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Meet the founders",
+   "side": "right"
+  },
+  {
+   "start": 32,
+   "duration": 6,
+   "type": "comparison",
+   "side": "right",
+   "text": "General comparison",
+   "left": {
+    "label": "Large company",
+    "text": "Years of records, HR team, fixed process"
+   },
+   "right": {
+    "label": "Start-up",
+    "text": "Small team. Check everything."
+   }
+  },
+  {
+   "start": 38.6,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Not a scam, just check",
+   "side": "left"
+  },
+  {
+   "start": 43.6,
+   "duration": 3.3,
+   "type": "quote_pull",
+   "text": "Trust the paperwork, not the promises",
+   "eyebrow": "The rule"
+  },
+  {
+   "start": 47.4,
+   "duration": 1.7,
+   "type": "keyword_chip",
+   "text": "Four checks",
+   "side": "right"
+  },
+  {
+   "start": 49.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Check 1: Is it real?",
+   "eyebrow": "Check 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 52.6,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Registered with the ministry",
+   "side": "left"
+  },
+  {
+   "start": 56.9,
+   "duration": 10.4,
+   "type": "flow_diagram",
+   "text": "Verify the company",
+   "items": [
+    {
+     "label": "Offer letter",
+     "sublabel": "company name"
+    },
+    {
+     "label": "Ministry master data",
+     "sublabel": "official search"
+    },
+    {
+     "label": "Match?",
+     "sublabel": "yes or no"
+    }
+   ]
+  },
+  {
+   "start": 67.9,
+   "duration": 2.1,
+   "type": "keyword_chip",
+   "text": "Compare with offer",
+   "side": "right"
+  },
+  {
+   "start": 70.3,
+   "duration": 6.5,
+   "type": "checklist",
+   "text": "Must match",
+   "items": [
+    {
+     "label": "Company name",
+     "state": "yes"
+    },
+    {
+     "label": "Address",
+     "state": "yes"
+    },
+    {
+     "label": "Registration number",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 77.2,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "Name different? Ask H.R.",
+   "side": "left"
+  },
+  {
+   "start": 81.3,
+   "duration": 4.1,
+   "type": "checklist",
+   "text": "Also check",
+   "items": [
+    {
+     "label": "Company email",
+     "state": "yes"
+    },
+    {
+     "label": "Website name",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 85.6,
+   "duration": 2.7,
+   "type": "side_note",
+   "text": "Source: MCA master data service",
+   "side": "left"
+  },
+  {
+   "start": 88.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Check 2: Salary + date",
+   "eyebrow": "Check 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 93.7,
+   "duration": 8,
+   "type": "stat_trio",
+   "text": "Find in the letter",
+   "items": [
+    {
+     "value": 1,
+     "label": "Fixed pay"
+    },
+    {
+     "value": 2,
+     "label": "Variable pay"
+    },
+    {
+     "value": 3,
+     "label": "Credited monthly"
+    }
+   ]
+  },
+  {
+   "start": 102,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Variable not guaranteed?",
+   "side": "left"
+  },
+  {
+   "start": 105.4,
+   "duration": 6.4,
+   "type": "side_note",
+   "text": "Real pay may be lower",
+   "side": "right"
+  },
+  {
+   "start": 112.6,
+   "duration": 7.4,
+   "type": "quote_pull",
+   "text": "What will be credited to my bank account every month, and on which date?",
+   "eyebrow": "Ask in writing"
+  },
+  {
+   "start": 120.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Check 3: P.F. + papers",
+   "eyebrow": "Check 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 125.2,
+   "duration": 6.1,
+   "type": "checklist",
+   "text": "Genuine employer gives",
+   "items": [
+    {
+     "label": "Appointment letter",
+     "state": "yes"
+    },
+    {
+     "label": "P.F. account set up",
+     "state": "yes"
+    },
+    {
+     "label": "P.F. on salary slip",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 131.8,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "U.A.N. linked",
+   "side": "right"
+  },
+  {
+   "start": 135,
+   "duration": 5.8,
+   "type": "keyword_chip",
+   "text": "No P.F. in year one? Be careful",
+   "side": "left"
+  },
+  {
+   "start": 141.2,
+   "duration": 1.8,
+   "type": "side_note",
+   "text": "Ask for the reason",
+   "side": "right"
+  },
+  {
+   "start": 143.4,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Never pay for a job",
+   "side": "left"
+  },
+  {
+   "start": 148,
+   "duration": 4.4,
+   "type": "big_statement",
+   "text": "Never pay for a job",
+   "eyebrow": "trap"
+  },
+  {
+   "start": 152.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Check 4: Real person",
+   "eyebrow": "Check 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 156.2,
+   "duration": 8.8,
+   "type": "checklist",
+   "text": "Ask H.R.",
+   "items": [
+    {
+     "label": "Manager name",
+     "state": "yes"
+    },
+    {
+     "label": "Team you will join",
+     "state": "yes"
+    },
+    {
+     "label": "Look them up online",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 165.5,
+   "duration": 8.8,
+   "type": "flow_diagram",
+   "text": "Three questions",
+   "items": [
+    {
+     "label": "First 3 months",
+     "sublabel": "what work"
+    },
+    {
+     "label": "Team size",
+     "sublabel": "how many"
+    },
+    {
+     "label": "Salary history",
+     "sublabel": "paid on time?"
+    }
+   ]
+  },
+  {
+   "start": 174.8,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Message one employee",
+   "side": "left"
+  },
+  {
+   "start": 178.5,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "One honest reply",
+   "side": "right"
+  },
+  {
+   "start": 182.3,
+   "duration": 7.1,
+   "type": "timeline",
+   "side": "right",
+   "text": "Red flags",
+   "current": 2,
+   "items": [
+    {
+     "label": "Rushed to accept"
+    },
+    {
+     "label": "No written offer"
+    },
+    {
+     "label": "Vague salary"
+    }
+   ]
+  },
+  {
+   "start": 189.8,
+   "duration": 10.2,
+   "type": "checklist",
+   "text": "Before you say yes",
+   "items": [
+    {
+     "label": "Company is registered",
+     "state": "yes"
+    },
+    {
+     "label": "Salary + date in writing",
+     "state": "yes"
+    },
+    {
+     "label": "P.F. and papers, pay nothing",
+     "state": "yes"
+    },
+    {
+     "label": "Talked to a real person",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 200.5,
+   "duration": 3.3,
+   "type": "keyword_chip",
+   "text": "Start-up offer yet?",
+   "side": "left"
+  },
+  {
+   "start": 206.3,
+   "duration": 4.2,
+   "type": "quote_pull",
+   "text": "Which check will you do first?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 211,
+   "duration": 1.6,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 5,
+   "index": 0
+  },
+  {
+   "start": 5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "4 CHECKS",
+    "label": "under one hour"
+   },
+   "end": 9.5,
+   "index": 1
+  },
+  {
+   "start": 9.5,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 16,
+   "index": 2
+  },
+  {
+   "start": 16,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "WALK AWAY",
+    "label": "if answers are vague"
+   },
+   "end": 21.9,
+   "index": 3
+  },
+  {
+   "start": 21.9,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 6,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 27.5,
+   "index": 4
+  },
+  {
+   "start": 27.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "GREAT TO LEARN",
+    "label": "real work, early"
+   },
+   "end": 31.7,
+   "index": 5
+  },
+  {
+   "start": 31.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 38.3,
+   "index": 6
+  },
+  {
+   "start": 38.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NOT A SCAM",
+    "label": "just check first"
+   },
+   "end": 43.4,
+   "index": 7
+  },
+  {
+   "start": 43.4,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 49.3,
+   "index": 8
+  },
+  {
+   "start": 49.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 56.7,
+   "index": 9
+  },
+  {
+   "start": 56.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "MASTER DATA",
+    "label": "free, official lookup"
+   },
+   "end": 67.6,
+   "index": 10
+  },
+  {
+   "start": 67.6,
+   "kind": "broll",
+   "src": "assets/broll/signing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 77,
+   "index": 11
+  },
+  {
+   "start": 77,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "NAME MISMATCH?",
+    "label": "ask H.R. why"
+   },
+   "end": 81.1,
+   "index": 12
+  },
+  {
+   "start": 81.1,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 3,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 88.6,
+   "index": 13
+  },
+  {
+   "start": 88.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 93.5,
+   "index": 14
+  },
+  {
+   "start": 93.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 THINGS",
+    "label": "salary, date, fixed vs variable"
+   },
+   "end": 101.9,
+   "index": 15
+  },
+  {
+   "start": 101.9,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "THE TRAP",
+    "label": "variable pay"
+   },
+   "end": 112.4,
+   "index": 16
+  },
+  {
+   "start": 112.4,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 120.3,
+   "index": 17
+  },
+  {
+   "start": 120.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 125,
+   "index": 18
+  },
+  {
+   "start": 125,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 131.5,
+   "index": 19
+  },
+  {
+   "start": 131.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "U.A.N.",
+    "label": "universal account number"
+   },
+   "end": 140.9,
+   "index": 20
+  },
+  {
+   "start": 140.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ASK IN WRITING",
+    "label": "for the reason"
+   },
+   "end": 147.7,
+   "index": 21
+  },
+  {
+   "start": 147.7,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NEVER PAY",
+    "label": "for a job, ever"
+   },
+   "end": 152.8,
+   "index": 22
+  },
+  {
+   "start": 152.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 156,
+   "index": 23
+  },
+  {
+   "start": 156,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 165.3,
+   "index": 24
+  },
+  {
+   "start": 165.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 QUESTIONS",
+    "label": "work, team size, salary history"
+   },
+   "end": 174.6,
+   "index": 25
+  },
+  {
+   "start": 174.6,
+   "kind": "broll",
+   "src": "assets/broll/typing.mp4",
+   "media_start": 5,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 182.1,
+   "index": 26
+  },
+  {
+   "start": 182.1,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "RED FLAGS",
+    "label": "slow down"
+   },
+   "end": 189.6,
+   "index": 27
+  },
+  {
+   "start": 189.6,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 200.2,
+   "index": 28
+  },
+  {
+   "start": 200.2,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 206.1,
+   "index": 29
+  },
+  {
+   "start": 206.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "COMMENT",
+    "label": "which check first?"
+   },
+   "end": 210.7,
+   "index": 30
+  },
+  {
+   "start": 210.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 212.9,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}
