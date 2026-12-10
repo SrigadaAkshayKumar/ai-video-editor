@@ -1,0 +1,666 @@
+{
+ "style": "glass",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Fake email at work?",
+   "eyebrow": "Crack IT · Day 190",
+   "style_hint": "3 signs, 3 steps"
+  },
+  {
+   "start": 4.2,
+   "duration": 4.6,
+   "type": "keyword_chip",
+   "text": "One click",
+   "side": "right"
+  },
+  {
+   "start": 14,
+   "duration": 5.5,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "3 signs",
+     "sublabel": "of a fake email"
+    },
+    {
+     "label": "3 steps",
+     "sublabel": "when you are unsure"
+    }
+   ]
+  },
+  {
+   "start": 20,
+   "duration": 5.2,
+   "type": "side_note",
+   "text": "Step three protects you",
+   "side": "right"
+  },
+  {
+   "start": 26.2,
+   "duration": 10.2,
+   "type": "flow_diagram",
+   "text": "Why you",
+   "items": [
+    {
+     "label": "Fake message",
+     "sublabel": "looks like HR"
+    },
+    {
+     "label": "New joiner trusts",
+     "sublabel": "wants to help"
+    },
+    {
+     "label": "One click",
+     "sublabel": "that is all it takes"
+    }
+   ]
+  },
+  {
+   "start": 37,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "\"Hi, I am from HR\"",
+   "side": "left"
+  },
+  {
+   "start": 41,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Feels normal. It is not.",
+   "side": "right"
+  },
+  {
+   "start": 44.8,
+   "duration": 12.5,
+   "type": "quote_pull",
+   "text": "Phishing: messages designed to look like they come from someone you trust",
+   "eyebrow": "CISA definition, paraphrased"
+  },
+  {
+   "start": 57.8,
+   "duration": 3.7,
+   "type": "keyword_chip",
+   "text": "The key word: trusted",
+   "side": "right"
+  },
+  {
+   "start": 62.3,
+   "duration": 3.7,
+   "type": "big_statement",
+   "text": "They only need your trust",
+   "eyebrow": "one message"
+  },
+  {
+   "start": 66.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Three signs",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 70,
+   "duration": 11.8,
+   "type": "checklist",
+   "text": "Sign one: urgency",
+   "items": [
+    {
+     "label": "Do it today",
+     "state": "no"
+    },
+    {
+     "label": "Account will be blocked",
+     "state": "no"
+    },
+    {
+     "label": "Salary will be held",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 82.9,
+   "duration": 4.9,
+   "type": "keyword_chip",
+   "text": "A real deadline never skips thinking",
+   "side": "left"
+  },
+  {
+   "start": 88.4,
+   "duration": 9.9,
+   "type": "checklist",
+   "text": "Sign two: the request",
+   "items": [
+    {
+     "label": "Your password",
+     "state": "no"
+    },
+    {
+     "label": "A one-time code",
+     "state": "no"
+    },
+    {
+     "label": "Bank details",
+     "state": "no"
+    },
+    {
+     "label": "Aadhaar number",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 99,
+   "duration": 11.6,
+   "type": "comparison",
+   "side": "right",
+   "text": "Sign three: the address",
+   "left": {
+    "label": "Real sender",
+    "text": "hr@yourcompany.com"
+   },
+   "right": {
+    "label": "Fake sender",
+    "text": "hr@yourcornpany.com"
+   }
+  },
+  {
+   "start": 111.3,
+   "duration": 3.5,
+   "type": "keyword_chip",
+   "text": "Free mail account",
+   "side": "left"
+  },
+  {
+   "start": 115.2,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Short links hide where they go",
+   "side": "right"
+  },
+  {
+   "start": 119.6,
+   "duration": 11.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "A trap",
+   "left": {
+    "label": "Myth",
+    "text": "Bad spelling means fake"
+   },
+   "right": {
+    "label": "Reality",
+    "text": "AI makes perfect grammar. Do not trust it."
+   }
+  },
+  {
+   "start": 131.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Three steps",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 135,
+   "duration": 6.8,
+   "type": "flow_diagram",
+   "text": "When unsure",
+   "items": [
+    {
+     "label": "Stop",
+     "sublabel": "do not click"
+    },
+    {
+     "label": "Check another way",
+     "sublabel": "second channel"
+    },
+    {
+     "label": "Report it",
+     "sublabel": "then delete"
+    }
+   ]
+  },
+  {
+   "start": 142.6,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Second channel",
+   "side": "right"
+  },
+  {
+   "start": 147.3,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Not the number in the message",
+   "side": "right"
+  },
+  {
+   "start": 151.8,
+   "duration": 3,
+   "type": "quote_pull",
+   "text": "Checking makes you look careful",
+   "eyebrow": "Step two"
+  },
+  {
+   "start": 155.4,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Report phishing button",
+   "side": "right"
+  },
+  {
+   "start": 159.6,
+   "duration": 8,
+   "type": "checklist",
+   "text": "Where to report",
+   "items": [
+    {
+     "label": "Report phishing button",
+     "state": "yes"
+    },
+    {
+     "label": "Security team mailbox",
+     "state": "yes"
+    },
+    {
+     "label": "Then delete it",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 168.4,
+   "duration": 6.4,
+   "type": "keyword_chip",
+   "text": "Your report protects them",
+   "side": "right"
+  },
+  {
+   "start": 175.15,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Already clicked?",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 180.4,
+   "duration": 9.6,
+   "type": "timeline",
+   "side": "right",
+   "text": "Ravi's story · an illustration",
+   "current": 1,
+   "items": [
+    {
+     "label": "Day 2",
+     "sublabel": "clicks the link"
+    },
+    {
+     "label": "Two days",
+     "sublabel": "says nothing"
+    },
+    {
+     "label": "Day 4",
+     "sublabel": "security finds out"
+    }
+   ]
+  },
+  {
+   "start": 190.3,
+   "duration": 6,
+   "type": "timeline",
+   "side": "right",
+   "text": "If he had reported",
+   "current": 1,
+   "items": [
+    {
+     "label": "Day 2",
+     "sublabel": "clicks the link"
+    },
+    {
+     "label": "5 minutes",
+     "sublabel": "tells security"
+    },
+    {
+     "label": "Same day",
+     "sublabel": "password reset"
+    }
+   ]
+  },
+  {
+   "start": 196.9,
+   "duration": 6.9,
+   "type": "checklist",
+   "text": "Tell them exactly",
+   "items": [
+    {
+     "label": "Which mail",
+     "state": "yes"
+    },
+    {
+     "label": "Which link",
+     "state": "yes"
+    },
+    {
+     "label": "Did you type anything",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 204.2,
+   "duration": 5.8,
+   "type": "quote_pull",
+   "text": "A fast, honest report is a good habit",
+   "eyebrow": "Hiding it is what hurts"
+  },
+  {
+   "start": 210.8,
+   "duration": 5.1,
+   "type": "side_note",
+   "text": "Typed a password? Tell the team too",
+   "side": "left"
+  },
+  {
+   "start": 216.4,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "3 signs",
+     "sublabel": "urgency, request, address"
+    },
+    {
+     "label": "3 steps",
+     "sublabel": "stop, check, report"
+    },
+    {
+     "label": "Clicked?",
+     "sublabel": "say so at once"
+    }
+   ]
+  },
+  {
+   "start": 224.5,
+   "duration": 9.5,
+   "type": "quote_pull",
+   "text": "Did a fake HR message ever reach you?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 235,
+   "duration": 6,
+   "type": "keyword_chip",
+   "text": "Subscribe + share",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/mail.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 9.04,
+   "index": 0
+  },
+  {
+   "start": 9.04,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 19.8,
+   "index": 1
+  },
+  {
+   "start": 19.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 + 3",
+    "label": "signs and steps"
+   },
+   "end": 25.74,
+   "index": 2
+  },
+  {
+   "start": 25.74,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 36.67,
+   "index": 3
+  },
+  {
+   "start": 36.67,
+   "kind": "broll",
+   "src": "assets/broll/deskback.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 44.54,
+   "index": 4
+  },
+  {
+   "start": 44.54,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 57.6,
+   "index": 5
+  },
+  {
+   "start": 57.6,
+   "kind": "broll",
+   "src": "assets/broll/open.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 66.12,
+   "index": 6
+  },
+  {
+   "start": 66.12,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 69.64,
+   "index": 7
+  },
+  {
+   "start": 69.64,
+   "kind": "broll",
+   "src": "assets/broll/worried.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 82.54,
+   "index": 8
+  },
+  {
+   "start": 82.54,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "URGENCY",
+    "label": "a real deadline never skips thinking"
+   },
+   "end": 88.06,
+   "index": 9
+  },
+  {
+   "start": 88.06,
+   "kind": "broll",
+   "src": "assets/broll/keys.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 98.59,
+   "index": 10
+  },
+  {
+   "start": 98.59,
+   "kind": "broll",
+   "src": "assets/broll/webpage.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 111,
+   "index": 11
+  },
+  {
+   "start": 111,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ONE LETTER",
+    "label": "changed in the address"
+   },
+   "end": 119.19,
+   "index": 12
+  },
+  {
+   "start": 119.19,
+   "kind": "broll",
+   "src": "assets/broll/encrypt.mp4",
+   "media_start": 10,
+   "motion": "ken_in",
+   "grade": "noir",
+   "transition": "cut",
+   "end": 131.06,
+   "index": 13
+  },
+  {
+   "start": 131.06,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 142.01,
+   "index": 14
+  },
+  {
+   "start": 142.01,
+   "kind": "broll",
+   "src": "assets/broll/team.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 154.99,
+   "index": 15
+  },
+  {
+   "start": 154.99,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 167.9,
+   "index": 16
+  },
+  {
+   "start": 167.9,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "50 PEOPLE",
+    "label": "probably got the same email"
+   },
+   "end": 175.12,
+   "index": 17
+  },
+  {
+   "start": 175.12,
+   "kind": "broll",
+   "src": "assets/broll/corridor.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 187,
+   "index": 18
+  },
+  {
+   "start": 187,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "5 MIN",
+    "label": "not two days"
+   },
+   "end": 196.55,
+   "index": 19
+  },
+  {
+   "start": 196.55,
+   "kind": "broll",
+   "src": "assets/broll/openb.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 208.5,
+   "index": 20
+  },
+  {
+   "start": 208.5,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "PASSWORD?",
+    "label": "change it from a safe device"
+   },
+   "end": 216.22,
+   "index": 21
+  },
+  {
+   "start": 216.22,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 224.11,
+   "index": 22
+  },
+  {
+   "start": 224.11,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 234.44,
+   "index": 23
+  },
+  {
+   "start": 234.44,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 241.37,
+   "index": 24
+  }
+ ],
+ "camera_moves": []
+}

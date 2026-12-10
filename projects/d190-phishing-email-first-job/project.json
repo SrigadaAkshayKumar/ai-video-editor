@@ -1,0 +1,103 @@
+{
+  "name": "d190-phishing-email-first-job",
+  "createdAt": "2026-12-10T07:59:15.080Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d190-phishing-email-first-job/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d190/d190-voice.wav",
+    "duration": 244.78,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d190-phishing-email-first-job/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d190/d190_phishing_email_first_job_voiceover.txt",
+    "words": 798,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d190-phishing-email-first-job/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "The United States",
+    "Sign",
+    "Look"
+  ],
+  "mode": "faceless",
+  "style": "glass",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; documentary storytelling look: full-frame b-roll leads, graphics docked to one side, quote pulls on the key lines, timelines for the backstory; slower, a beat every 6-10 s; low sub-band SFX on structure only",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "introAt": 25.55,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-10T08:00:59.740Z",
+      "words": 799,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-10T08:01:06.852Z",
+      "segments": 14,
+      "kept": 241.367
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-10T08:28:12.973Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d190-phishing-email-first-job/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-10T08:28:20.457Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-10T08:28:20.489Z",
+      "groups": 209
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-10T08:28:21.181Z",
+      "music": 0,
+      "sfx": 11
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-10T08:31:59.281Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d190-phishing-email-first-job/output/final-16x9.mp4",
+      "duration": 251.408
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.990544,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d190-phishing-email-first-job/work/cleancut.wav",
+    "duration": 241.366708,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

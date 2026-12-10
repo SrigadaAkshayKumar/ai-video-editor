@@ -1,0 +1,30 @@
+{
+  "narration": {
+    "mean": -25.2,
+    "peak": -5.4
+  },
+  "music": {},
+  "sfx": {
+    "impact": {
+      "gain": 0.020235135554331703,
+      "limitedBy": "transient-floor",
+      "trimDb": -4.7,
+      "band": "sub",
+      "seconds": 0.37
+    },
+    "sub_drop": {
+      "gain": 0.02,
+      "limitedBy": "transient-floor",
+      "trimDb": -5.2,
+      "band": "sub",
+      "seconds": 0.4
+    },
+    "reveal": {
+      "gain": 0.04265795188015926,
+      "limitedBy": "rms",
+      "trimDb": 0,
+      "band": "mixed",
+      "seconds": 0.17
+    }
+  }
+}
