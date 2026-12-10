@@ -1,0 +1,642 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "What is normalization?",
+   "eyebrow": "Crack IT · Day 193",
+   "style_hint": "DBMS interview: a 3-step answer"
+  },
+  {
+   "start": 4.2,
+   "duration": 5.4,
+   "type": "keyword_chip",
+   "text": "\"Removing duplicate data\"",
+   "side": "right"
+  },
+  {
+   "start": 10.6,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "Half an answer",
+   "side": "right"
+  },
+  {
+   "start": 13.6,
+   "duration": 6.3,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "3 steps",
+     "sublabel": "the answer"
+    },
+    {
+     "label": "1 table",
+     "sublabel": "draw in 10 s"
+    },
+    {
+     "label": "1 trap",
+     "sublabel": "the follow-up"
+    }
+   ]
+  },
+  {
+   "start": 21,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they ask",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 24.6,
+   "duration": 4,
+   "type": "flow_diagram",
+   "text": "Bad tables",
+   "items": [
+    {
+     "label": "Messy tables",
+     "sublabel": "repeated data"
+    },
+    {
+     "label": "Bugs",
+     "sublabel": "hard to fix"
+    }
+   ]
+  },
+  {
+   "start": 29,
+   "duration": 15.6,
+   "type": "data_table",
+   "text": "student table · repeated college",
+   "section": 0,
+   "columns": [
+    "Student",
+    "College",
+    "City",
+    "Phone"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Asha",
+      "Sunrise Coll.",
+      "Pune",
+      "020-1111"
+     ],
+     "at": 3.6
+    },
+    {
+     "cells": [
+      "Ravi",
+      "Sunrise Coll.",
+      "Pune",
+      "020-1111"
+     ],
+     "at": 4.6
+    },
+    {
+     "cells": [
+      "Meena",
+      "Sunrise Coll.",
+      "Pune",
+      "020-1111"
+     ],
+     "at": 5.6
+    },
+    {
+     "cells": [
+      "Kiran",
+      "Sunrise Coll.",
+      "Pune",
+      "020-2222"
+     ],
+     "at": 10.6,
+     "color": "#ff6b6b"
+    }
+   ],
+   "footer": "1000 rows. One missed. Two stories.",
+   "footer_at": 11.8
+  },
+  {
+   "start": 45.2,
+   "duration": 4.6,
+   "type": "side_note",
+   "text": "Keep this table in mind",
+   "side": "right"
+  },
+  {
+   "start": 50.1,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Say what it is",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 53.8,
+   "duration": 6.6,
+   "type": "term_card",
+   "side": "right",
+   "text": "Normalization",
+   "eyebrow": "Definition",
+   "items": [
+    {
+     "label": "Separate, related tables. Each fact stored in one place."
+    }
+   ]
+  },
+  {
+   "start": 61,
+   "duration": 4.3,
+   "type": "bullet_list",
+   "side": "left",
+   "text": "Why it matters",
+   "items": [
+    {
+     "label": "Less repeated data"
+    },
+    {
+     "label": "No update problems"
+    }
+   ]
+  },
+  {
+   "start": 65.8,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "Not just \"remove duplicates\"",
+   "side": "left"
+  },
+  {
+   "start": 69.8,
+   "duration": 5.7,
+   "type": "big_statement",
+   "text": "One fact, one place",
+   "eyebrow": "place"
+  },
+  {
+   "start": 75.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Three forms",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 80.2,
+   "duration": 14.4,
+   "type": "checklist",
+   "text": "1NF · cells and keys",
+   "items": [
+    {
+     "label": "One value per cell",
+     "state": "yes"
+    },
+    {
+     "label": "No repeating groups",
+     "state": "yes"
+    },
+    {
+     "label": "Primary key per row",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 95.4,
+   "duration": 11.2,
+   "type": "comparison",
+   "side": "right",
+   "text": "2NF · whole key",
+   "left": {
+    "label": "Wrong",
+    "text": "Student name in the marks table"
+   },
+   "right": {
+    "label": "Right",
+    "text": "Name lives in the student table"
+   }
+  },
+  {
+   "start": 107.6,
+   "duration": 10.7,
+   "type": "flow_diagram",
+   "text": "3NF · only the key",
+   "items": [
+    {
+     "label": "Pin code",
+     "sublabel": "decides the city"
+    },
+    {
+     "label": "City",
+     "sublabel": "extra dependency"
+    },
+    {
+     "label": "Own table",
+     "sublabel": "city moves out"
+    }
+   ]
+  },
+  {
+   "start": 118.9,
+   "duration": 4.2,
+   "type": "quote_pull",
+   "text": "The key, the whole key, and nothing but the key",
+   "eyebrow": "Memory line"
+  },
+  {
+   "start": 123.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 127,
+   "duration": 4.9,
+   "type": "big_statement",
+   "text": "Always normalize fully?",
+   "eyebrow": "Always"
+  },
+  {
+   "start": 132.5,
+   "duration": 7.3,
+   "type": "comparison",
+   "side": "left",
+   "text": "The trade-off",
+   "left": {
+    "label": "Fully normalized",
+    "text": "Fewer duplicates, more joins"
+   },
+   "right": {
+    "label": "Denormalized",
+    "text": "Faster reads, repeated data"
+   }
+  },
+  {
+   "start": 140,
+   "duration": 5.6,
+   "type": "keyword_chip",
+   "text": "3NF: enough for most apps",
+   "side": "right"
+  },
+  {
+   "start": 145.9,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "Real world: not always perfect",
+   "side": "left"
+  },
+  {
+   "start": 150.2,
+   "duration": 10,
+   "type": "sample_answer",
+   "text": "I normalize to 3NF by default,\nand break the rule on purpose\nonly when reads must be very fast."
+  },
+  {
+   "start": 160.7,
+   "duration": 4.5,
+   "type": "big_statement",
+   "text": "They test your judgment",
+   "eyebrow": "judgment"
+  },
+  {
+   "start": 165.5,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "This week",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 0
+  },
+  {
+   "start": 169,
+   "duration": 5.8,
+   "type": "flow_diagram",
+   "text": "Today",
+   "items": [
+    {
+     "label": "Draw it",
+     "sublabel": "student + college"
+    },
+    {
+     "label": "Split it",
+     "sublabel": "two tables"
+    },
+    {
+     "label": "No peeking",
+     "sublabel": "from memory"
+    }
+   ]
+  },
+  {
+   "start": 175.3,
+   "duration": 6.4,
+   "type": "checklist",
+   "text": "Tomorrow: your own project",
+   "items": [
+    {
+     "label": "The key",
+     "state": "yes"
+    },
+    {
+     "label": "The whole key",
+     "state": "yes"
+    },
+    {
+     "label": "Nothing but the key",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 182.3,
+   "duration": 6.7,
+   "type": "number_roll",
+   "value": 30,
+   "suffix": " sec",
+   "text": "Say the answer out loud"
+  },
+  {
+   "start": 189.4,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "No stopping = ready",
+   "side": "right"
+  },
+  {
+   "start": 193.4,
+   "duration": 9.2,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "One fact",
+     "sublabel": "one place"
+    },
+    {
+     "label": "Three forms",
+     "sublabel": "1NF 2NF 3NF"
+    },
+    {
+     "label": "Trade-off",
+     "sublabel": "speed vs repeats"
+    }
+   ]
+  },
+  {
+   "start": 203.2,
+   "duration": 5.5,
+   "type": "quote_pull",
+   "text": "Which database question confused you most?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 209.3,
+   "duration": 5.7,
+   "type": "keyword_chip",
+   "text": "Like + subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 10.2,
+   "index": 0
+  },
+  {
+   "start": 10.2,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 20.9,
+   "index": 1
+  },
+  {
+   "start": 20.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 35.5,
+   "index": 2
+  },
+  {
+   "start": 35.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "1000 ROWS",
+    "label": "one missed"
+   },
+   "end": 50,
+   "index": 3
+  },
+  {
+   "start": 50,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ONE FACT",
+    "label": "stored in one place"
+   },
+   "end": 60.8,
+   "index": 4
+  },
+  {
+   "start": 60.8,
+   "kind": "broll",
+   "src": "assets/broll/write.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 69.7,
+   "index": 5
+  },
+  {
+   "start": 69.7,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 75.8,
+   "index": 6
+  },
+  {
+   "start": 75.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 80.2,
+   "index": 7
+  },
+  {
+   "start": 80.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "1NF",
+    "label": "one value per cell"
+   },
+   "end": 95.2,
+   "index": 8
+  },
+  {
+   "start": 95.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2NF",
+    "label": "the whole key"
+   },
+   "end": 107.2,
+   "index": 9
+  },
+  {
+   "start": 107.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3NF",
+    "label": "nothing but the key"
+   },
+   "end": 118.6,
+   "index": 10
+  },
+  {
+   "start": 118.6,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 123.3,
+   "index": 11
+  },
+  {
+   "start": 123.3,
+   "kind": "graphic",
+   "grade": "noir",
+   "end": 132.2,
+   "index": 12
+  },
+  {
+   "start": 132.2,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "JOINS",
+    "label": "cost time"
+   },
+   "end": 140,
+   "index": 13
+  },
+  {
+   "start": 140,
+   "kind": "news",
+   "url": "https://learn.microsoft.com/en-us/office/troubleshoot/access/database-normalization-description",
+   "source": "Microsoft Learn",
+   "headline": "Description of the database normalization basics",
+   "highlight": {
+    "x": 0.26,
+    "y": 0.456,
+    "w": 0.48,
+    "h": 0.06
+   },
+   "motion": "static",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 149.8,
+   "index": 14
+  },
+  {
+   "start": 149.8,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 160.5,
+   "index": 15
+  },
+  {
+   "start": 160.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 165.4,
+   "index": 16
+  },
+  {
+   "start": 165.4,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 168.8,
+   "index": 17
+  },
+  {
+   "start": 168.8,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 175,
+   "index": 18
+  },
+  {
+   "start": 175,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "TOMORROW",
+    "label": "check one project"
+   },
+   "end": 182,
+   "index": 19
+  },
+  {
+   "start": 182,
+   "kind": "broll",
+   "src": "assets/broll/type.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 193.2,
+   "index": 20
+  },
+  {
+   "start": 193.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 203,
+   "index": 21
+  },
+  {
+   "start": 203,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 209,
+   "index": 22
+  },
+  {
+   "start": 209,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 215.83,
+   "index": 23
+  }
+ ],
+ "camera_moves": []
+}

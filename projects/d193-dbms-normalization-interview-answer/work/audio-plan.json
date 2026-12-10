@@ -1,0 +1,206 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: What is normalization?"
+  },
+  {
+   "time": 4.25,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: \"Removing duplicate data\""
+  },
+  {
+   "time": 13.65,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "fact_band: "
+  },
+  {
+   "time": 20.95,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Why they ask"
+  },
+  {
+   "time": 24.65,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "flow_diagram: Bad tables"
+  },
+  {
+   "time": 29.1,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: student table · repeated college"
+  },
+  {
+   "time": 32.6,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "row printed"
+  },
+  {
+   "time": 33.6,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "row printed"
+  },
+  {
+   "time": 34.6,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "row printed"
+  },
+  {
+   "time": 39.6,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "row printed"
+  },
+  {
+   "time": 50.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Say what it is"
+  },
+  {
+   "time": 53.85,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "term_card: Normalization"
+  },
+  {
+   "time": 61.05,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "bullet_list: Why it matters"
+  },
+  {
+   "time": 65.85,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Not just \"remove duplicates\""
+  },
+  {
+   "time": 69.85,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: One fact, one place"
+  },
+  {
+   "time": 75.85,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Three forms"
+  },
+  {
+   "time": 80.25,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "checklist: 1NF · cells and keys"
+  },
+  {
+   "time": 95.45,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "comparison: 2NF · whole key"
+  },
+  {
+   "time": 107.65,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: 3NF · only the key"
+  },
+  {
+   "time": 118.95,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote_pull: The key, the whole key, and nothing but the key"
+  },
+  {
+   "time": 123.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: The trap"
+  },
+  {
+   "time": 127.05,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: Always normalize fully?"
+  },
+  {
+   "time": 132.55,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "comparison: The trade-off"
+  },
+  {
+   "time": 140.05,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: 3NF: enough for most apps"
+  },
+  {
+   "time": 160.75,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: They test your judgment"
+  },
+  {
+   "time": 165.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: This week"
+  },
+  {
+   "time": 169.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Today"
+  },
+  {
+   "time": 175.35,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "checklist: Tomorrow: your own project"
+  },
+  {
+   "time": 182.35,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "number_roll: Say the answer out loud"
+  },
+  {
+   "time": 189.45,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: No stopping = ready"
+  },
+  {
+   "time": 193.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Recap"
+  },
+  {
+   "time": 203.25,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "quote_pull: Which database question confused you most?"
+  },
+  {
+   "time": 209.35,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "keyword_chip: Like + subscribe"
+  }
+ ]
+}
