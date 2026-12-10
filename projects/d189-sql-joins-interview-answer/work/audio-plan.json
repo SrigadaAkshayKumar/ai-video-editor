@@ -1,0 +1,146 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: Inner join vs left join?"
+  },
+  {
+   "time": 4.03,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "keyword_chip: \"…all rows from the left table\""
+  },
+  {
+   "time": 9.35,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "big_statement: A half answer loses the question"
+  },
+  {
+   "time": 15.25,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "step_progress: Three steps"
+  },
+  {
+   "time": 27.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: How a join works"
+  },
+  {
+   "time": 40.65,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "data_table: Students and Marks"
+  },
+  {
+   "time": 53.45,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Step 1: Inner join"
+  },
+  {
+   "time": 58.65,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: Inner join result"
+  },
+  {
+   "time": 76.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Step 2: Left join"
+  },
+  {
+   "time": 80.08,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "side_note: All left rows + matches, else null"
+  },
+  {
+   "time": 87.65,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "data_table: Left join result"
+  },
+  {
+   "time": 109.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Step 3: Say it"
+  },
+  {
+   "time": 113.25,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "checklist: Say it in this order"
+  },
+  {
+   "time": 115,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: Say it in this order tick"
+  },
+  {
+   "time": 118.75,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "comparison: The whole difference"
+  },
+  {
+   "time": 127.35,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "data_table: If they ask more"
+  },
+  {
+   "time": 138.95,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: The trap"
+  },
+  {
+   "time": 143.05,
+   "sfx": "pop",
+   "gain": 1,
+   "reason": "flow_diagram: Left join + WHERE"
+  },
+  {
+   "time": 159.95,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "checklist: The fix"
+  },
+  {
+   "time": 161.7,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: The fix tick"
+  },
+  {
+   "time": 175.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Three steps"
+  },
+  {
+   "time": 183.05,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "checklist: This week"
+  },
+  {
+   "time": 184.8,
+   "sfx": "ding",
+   "gain": 1,
+   "reason": "checklist: This week tick"
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+  "name": "d189-sql-joins-interview-answer",
+  "createdAt": "2026-12-10T07:39:47.629Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d189-sql-joins-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d189/d189-voice.wav",
+    "duration": 209.08,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d189-sql-joins-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d189/d189_sql_joins_interview_answer_voiceover.txt",
+    "words": 693,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d189-sql-joins-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Asha",
+    "Ravi",
+    "Meena",
+    "Kiran"
+  ],
+  "mode": "faceless",
+  "style": "cleantech",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; light product-explainer look: calm and clean, charts and comparison tables carry the numbers, generous white space, office/campus b-roll full frame between graphics; a beat every 6-8 s; soft, sparse SFX",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 25.45,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-10T07:41:38.416Z",
+      "words": 689,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-10T07:41:44.327Z",
+      "segments": 15,
+      "kept": 206.267
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:58:36.174Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d189-sql-joins-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:58:44.468Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:58:44.508Z",
+      "groups": 190
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-10T07:58:59.335Z",
+      "music": 0,
+      "sfx": 23
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-10T08:01:49.265Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d189-sql-joins-interview-answer/output/final-16x9.mp4",
+      "duration": 216.294
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.974563,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d189-sql-joins-interview-answer/work/cleancut.wav",
+    "duration": 206.266583,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

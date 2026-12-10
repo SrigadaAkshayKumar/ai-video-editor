@@ -1,0 +1,706 @@
+{
+ "style": "cleantech",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.45,
+   "type": "title_slide",
+   "text": "Inner join vs left join?",
+   "eyebrow": "Crack IT · Day 189",
+   "style_hint": "3 steps for freshers"
+  },
+  {
+   "start": 3.95,
+   "duration": 4.05,
+   "type": "keyword_chip",
+   "text": "\"…all rows from the left table\"",
+   "side": "right"
+  },
+  {
+   "start": 8.1,
+   "duration": 0.9,
+   "type": "side_note",
+   "text": "Then silence",
+   "side": "right"
+  },
+  {
+   "start": 9.3,
+   "duration": 5.4,
+   "type": "big_statement",
+   "text": "A half answer loses the question",
+   "eyebrow": "SQL interview"
+  },
+  {
+   "start": 15.2,
+   "duration": 6.8,
+   "type": "step_progress",
+   "side": "right",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Inner join"
+    },
+    {
+     "label": "Left join"
+    },
+    {
+     "label": "Say it with an example"
+    }
+   ],
+   "current_step": 2
+  },
+  {
+   "start": 22.6,
+   "duration": 2.5,
+   "type": "keyword_chip",
+   "text": "The left join trap",
+   "side": "left"
+  },
+  {
+   "start": 27.4,
+   "duration": 12.1,
+   "type": "flow_diagram",
+   "text": "How a join works",
+   "items": [
+    {
+     "label": "Students",
+     "sublabel": "table"
+    },
+    {
+     "label": "student ID",
+     "sublabel": "common column"
+    },
+    {
+     "label": "Marks",
+     "sublabel": "table"
+    }
+   ]
+  },
+  {
+   "start": 40.6,
+   "duration": 12.4,
+   "type": "data_table",
+   "text": "Students and Marks",
+   "columns": [
+    "Students table",
+    "Marks table"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Asha",
+      "has marks"
+     ],
+     "at": 3
+    },
+    {
+     "cells": [
+      "Ravi",
+      "has marks"
+     ],
+     "at": 4.5
+    },
+    {
+     "cells": [
+      "Meena",
+      "has marks"
+     ],
+     "at": 6.5
+    },
+    {
+     "cells": [
+      "Kiran",
+      "No marks row"
+     ],
+     "at": 8.3
+    }
+   ],
+   "footer": "Kiran missed the exam",
+   "footer_at": 8.8
+  },
+  {
+   "start": 53.5,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 1: Inner join",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 58.6,
+   "duration": 11.2,
+   "type": "data_table",
+   "text": "Inner join result",
+   "columns": [
+    "Student",
+    "Marks"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Asha",
+      "matched"
+     ],
+     "at": 2.6
+    },
+    {
+     "cells": [
+      "Ravi",
+      "matched"
+     ],
+     "at": 3.4
+    },
+    {
+     "cells": [
+      "Meena",
+      "matched"
+     ],
+     "at": 4.2
+    }
+   ],
+   "footer": "Only matching rows, Kiran is gone",
+   "footer_at": 5
+  },
+  {
+   "start": 71.2,
+   "duration": 4.6,
+   "type": "keyword_chip",
+   "text": "Orders that have a payment",
+   "side": "right"
+  },
+  {
+   "start": 76.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 2: Left join",
+   "eyebrow": "Section 02",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 80,
+   "duration": 6.5,
+   "type": "side_note",
+   "text": "All left rows + matches, else null",
+   "side": "right"
+  },
+  {
+   "start": 87.6,
+   "duration": 12.8,
+   "type": "data_table",
+   "text": "Left join result",
+   "columns": [
+    "Student",
+    "Marks"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Asha",
+      "matched"
+     ],
+     "at": 2.8
+    },
+    {
+     "cells": [
+      "Ravi",
+      "matched"
+     ],
+     "at": 3.4
+    },
+    {
+     "cells": [
+      "Meena",
+      "matched"
+     ],
+     "at": 4
+    },
+    {
+     "cells": [
+      "Kiran",
+      "null"
+     ],
+     "at": 5.6
+    }
+   ],
+   "footer": "Four rows, Kiran with null",
+   "footer_at": 8
+  },
+  {
+   "start": 104.4,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Who did not write the exam?",
+   "side": "left"
+  },
+  {
+   "start": 109.4,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "Step 3: Say it",
+   "eyebrow": "Section 03",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 113.2,
+   "duration": 5,
+   "type": "checklist",
+   "text": "Say it in this order",
+   "items": [
+    {
+     "label": "One-line difference",
+     "state": "yes"
+    },
+    {
+     "label": "The table",
+     "state": "yes"
+    },
+    {
+     "label": "The result",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 118.7,
+   "duration": 8.1,
+   "type": "comparison",
+   "side": "right",
+   "text": "The whole difference",
+   "left": {
+    "label": "Inner join",
+    "text": "3 rows, Kiran missing"
+   },
+   "right": {
+    "label": "Left join",
+    "text": "4 rows, Kiran with null"
+   }
+  },
+  {
+   "start": 127.3,
+   "duration": 11.3,
+   "type": "data_table",
+   "text": "If they ask more",
+   "columns": [
+    "Join",
+    "Keeps"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Right join",
+      "Left join, tables swapped"
+     ],
+     "at": 2.4
+    },
+    {
+     "cells": [
+      "Full join",
+      "Unmatched rows, both sides"
+     ],
+     "at": 4.8
+    }
+   ],
+   "footer": "Stay calm, step by step",
+   "footer_at": 9.2
+  },
+  {
+   "start": 139,
+   "duration": 3,
+   "type": "chapter_open",
+   "text": "The trap",
+   "eyebrow": "Section 04",
+   "numeral": "4",
+   "section": 3
+  },
+  {
+   "start": 143,
+   "duration": 15.9,
+   "type": "flow_diagram",
+   "text": "Left join + WHERE",
+   "items": [
+    {
+     "label": "Left join",
+     "sublabel": "4 rows"
+    },
+    {
+     "label": "WHERE marks > 40",
+     "sublabel": "null is never above 40"
+    },
+    {
+     "label": "Kiran removed",
+     "sublabel": "now an inner join"
+    }
+   ]
+  },
+  {
+   "start": 159.9,
+   "duration": 7.9,
+   "type": "checklist",
+   "text": "The fix",
+   "items": [
+    {
+     "label": "Put the condition in the ON part",
+     "state": "yes"
+    },
+    {
+     "label": "Or keep the null rows on purpose",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 169,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Mention the trap yourself",
+   "side": "left"
+  },
+  {
+   "start": 175,
+   "duration": 7,
+   "type": "flow_diagram",
+   "text": "Three steps",
+   "items": [
+    {
+     "label": "Inner join",
+     "sublabel": "matches only"
+    },
+    {
+     "label": "Left join",
+     "sublabel": "all left + null"
+    },
+    {
+     "label": "Example",
+     "sublabel": "always"
+    }
+   ]
+  },
+  {
+   "start": 183,
+   "duration": 9.9,
+   "type": "checklist",
+   "text": "This week",
+   "items": [
+    {
+     "label": "Make two tiny tables",
+     "state": "yes"
+    },
+    {
+     "label": "Run an inner join",
+     "state": "yes"
+    },
+    {
+     "label": "Run a left join, spot the null",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 193.8,
+   "duration": 7,
+   "type": "quote_pull",
+   "text": "Which SQL question scared you most: joins, group by, or something else?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 201.6,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Subscribe",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 9.1,
+   "index": 0
+  },
+  {
+   "start": 9.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "HALF ANSWER",
+    "label": "silence in the room"
+   },
+   "end": 15,
+   "index": 1
+  },
+  {
+   "start": 15,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 STEPS",
+    "label": "one answer, every join question"
+   },
+   "end": 22.3,
+   "index": 2
+  },
+  {
+   "start": 22.3,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 25.67,
+   "index": 3
+  },
+  {
+   "start": 25.67,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "JOINS",
+    "label": "why data is split in tables"
+   },
+   "end": 33,
+   "index": 4
+  },
+  {
+   "start": 33,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "1 COLUMN",
+    "label": "student ID"
+   },
+   "end": 40.18,
+   "index": 5
+  },
+  {
+   "start": 40.18,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "4 vs 3",
+    "label": "students vs marks rows"
+   },
+   "end": 47.2,
+   "index": 6
+  },
+  {
+   "start": 47.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "KIRAN",
+    "label": "missed the exam"
+   },
+   "end": 53.38,
+   "index": 7
+  },
+  {
+   "start": 53.38,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 1",
+    "label": "inner join"
+   },
+   "end": 62,
+   "index": 8
+  },
+  {
+   "start": 62,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "3 ROWS",
+    "label": "matches only"
+   },
+   "end": 70,
+   "index": 9
+  },
+  {
+   "start": 70,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 76.2,
+   "index": 10
+  },
+  {
+   "start": 76.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 2",
+    "label": "left join"
+   },
+   "end": 87.5,
+   "index": 11
+  },
+  {
+   "start": 87.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "4 ROWS",
+    "label": "Kiran stays, marks null"
+   },
+   "end": 94,
+   "index": 12
+  },
+  {
+   "start": 94,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "NULL",
+    "label": "means empty"
+   },
+   "end": 100.7,
+   "index": 13
+  },
+  {
+   "start": 100.7,
+   "kind": "broll",
+   "src": "assets/broll/campus.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 109.3,
+   "index": 14
+  },
+  {
+   "start": 109.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 3",
+    "label": "say it with an example"
+   },
+   "end": 118.5,
+   "index": 15
+  },
+  {
+   "start": 118.5,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "10 SECONDS",
+    "label": "the whole difference"
+   },
+   "end": 127.14,
+   "index": 16
+  },
+  {
+   "start": 127.14,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "RIGHT · FULL",
+    "label": "if they ask"
+   },
+   "end": 138.9,
+   "index": 17
+  },
+  {
+   "start": 138.9,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "THE TRAP",
+    "label": "where vs on"
+   },
+   "end": 148.5,
+   "index": 18
+  },
+  {
+   "start": 148.5,
+   "kind": "graphic",
+   "grade": "noir",
+   "card": {
+    "value": "NULL > 40",
+    "label": "never true"
+   },
+   "end": 159.3,
+   "index": 19
+  },
+  {
+   "start": 159.3,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "THE FIX",
+    "label": "condition in the on part"
+   },
+   "end": 168,
+   "index": 20
+  },
+  {
+   "start": 168,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 14,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 174.46,
+   "index": 21
+  },
+  {
+   "start": 174.46,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "RECAP",
+    "label": "inner · left · example"
+   },
+   "end": 182.41,
+   "index": 22
+  },
+  {
+   "start": 182.41,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "15 MINUTES",
+    "label": "two tiny tables"
+   },
+   "end": 193.4,
+   "index": 23
+  },
+  {
+   "start": 193.4,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "YOUR TURN",
+    "label": "comment below"
+   },
+   "end": 201.2,
+   "index": 24
+  },
+  {
+   "start": 201.2,
+   "kind": "graphic",
+   "grade": "neutral",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 206.27,
+   "index": 25
+  }
+ ],
+ "camera_moves": []
+}
