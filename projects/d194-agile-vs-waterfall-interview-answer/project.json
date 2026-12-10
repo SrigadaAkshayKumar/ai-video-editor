@@ -1,0 +1,109 @@
+{
+  "name": "d194-agile-vs-waterfall-interview-answer",
+  "createdAt": "2026-12-10T11:31:06.998Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d194-agile-vs-waterfall-interview-answer/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d194/d194-voice.wav",
+    "duration": 205.400042,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d194-agile-vs-waterfall-interview-answer/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d194/d194_agile_vs_waterfall_interview_answer_voiceover.txt",
+    "words": 661,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d194-agile-vs-waterfall-interview-answer/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "Agile",
+    "Waterfall",
+    "In Waterfall",
+    "In Agile",
+    "Agile Manifesto",
+    "Scrum",
+    "In Scrum",
+    "Scrum Guide",
+    "Say"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 20.9,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-10T11:32:15.389Z",
+      "words": 645,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-10T11:32:30.046Z",
+      "segments": 16,
+      "kept": 200.9
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-10T11:54:34.615Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d194-agile-vs-waterfall-interview-answer/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-10T11:54:36.681Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-10T11:54:36.707Z",
+      "groups": 183
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-10T11:54:41.041Z",
+      "music": 0,
+      "sfx": 21
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-10T11:56:52.285Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d194-agile-vs-waterfall-interview-answer/output/final-16x9.mp4",
+      "duration": 210.922
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.916123,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d194-agile-vs-waterfall-interview-answer/work/cleancut.wav",
+    "duration": 200.9,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}

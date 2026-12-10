@@ -1,0 +1,612 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Agile vs Waterfall?",
+   "eyebrow": "Crack IT · Day 194",
+   "style_hint": "the 3 step answer"
+  },
+  {
+   "start": 4.3,
+   "duration": 3.6,
+   "type": "keyword_chip",
+   "text": "\"Agile is fast, Waterfall is slow\"",
+   "side": "right"
+  },
+  {
+   "start": 8.4,
+   "duration": 4.2,
+   "type": "side_note",
+   "text": "Sounds fine. It is wrong.",
+   "side": "right"
+  },
+  {
+   "start": 13.5,
+   "duration": 6.9,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "3 steps",
+     "sublabel": "the answer"
+    },
+    {
+     "label": "1 example",
+     "sublabel": "ten seconds"
+    },
+    {
+     "label": "1 trap",
+     "sublabel": "the follow-up"
+    }
+   ]
+  },
+  {
+   "start": 22,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Day one: same meetings",
+   "side": "right"
+  },
+  {
+   "start": 26.9,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "The board, the words people use",
+   "side": "right"
+  },
+  {
+   "start": 32.6,
+   "duration": 6.7,
+   "type": "flow_diagram",
+   "text": "Waterfall",
+   "items": [
+    {
+     "label": "Plan",
+     "sublabel": "everything first"
+    },
+    {
+     "label": "Build"
+    },
+    {
+     "label": "Test"
+    },
+    {
+     "label": "Release",
+     "sublabel": "one stage at a time"
+    }
+   ]
+  },
+  {
+   "start": 39.6,
+   "duration": 4.3,
+   "type": "flow_diagram",
+   "text": "Agile",
+   "items": [
+    {
+     "label": "Build",
+     "sublabel": "a small piece"
+    },
+    {
+     "label": "Show"
+    },
+    {
+     "label": "Feedback"
+    },
+    {
+     "label": "Repeat"
+    }
+   ]
+  },
+  {
+   "start": 44.3,
+   "duration": 3.9,
+   "type": "big_statement",
+   "text": "When do you find out?",
+   "eyebrow": "the real difference"
+  },
+  {
+   "start": 48.5,
+   "duration": 5.1,
+   "type": "comparison",
+   "side": "right",
+   "text": "Finding out you are wrong",
+   "left": {
+    "label": "Waterfall",
+    "text": "At the very end"
+   },
+   "right": {
+    "label": "Agile",
+    "text": "Every few weeks"
+   }
+  },
+  {
+   "start": 53.9,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "One sentence",
+   "eyebrow": "Step 1",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 57.3,
+   "duration": 6.1,
+   "type": "comparison",
+   "side": "right",
+   "text": "The one sentence answer",
+   "left": {
+    "label": "Waterfall",
+    "text": "Plan first, step by step"
+   },
+   "right": {
+    "label": "Agile",
+    "text": "Small pieces, keep improving with feedback"
+   }
+  },
+  {
+   "start": 65,
+   "duration": 7,
+   "type": "quote_pull",
+   "text": "Responding to change over following a plan",
+   "eyebrow": "Agile Manifesto · agilemanifesto.org"
+  },
+  {
+   "start": 72.6,
+   "duration": 6.3,
+   "type": "keyword_chip",
+   "text": "Know where Agile comes from",
+   "side": "right"
+  },
+  {
+   "start": 79.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Real life example",
+   "eyebrow": "Step 2",
+   "numeral": "2",
+   "section": 1
+  },
+  {
+   "start": 85,
+   "duration": 4.5,
+   "type": "keyword_chip",
+   "text": "House = Waterfall",
+   "side": "left"
+  },
+  {
+   "start": 89.9,
+   "duration": 3.3,
+   "type": "side_note",
+   "text": "Walls before the roof",
+   "side": "left"
+  },
+  {
+   "start": 93.6,
+   "duration": 6,
+   "type": "keyword_chip",
+   "text": "Cooking = Agile",
+   "side": "left"
+  },
+  {
+   "start": 100.6,
+   "duration": 10.3,
+   "type": "comparison",
+   "side": "right",
+   "text": "Which one fits?",
+   "left": {
+    "label": "Requirements fixed",
+    "text": "Waterfall can work well"
+   },
+   "right": {
+    "label": "Users keep changing",
+    "text": "Agile works better"
+   }
+  },
+  {
+   "start": 111.3,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Scrum words",
+   "eyebrow": "Step 3",
+   "numeral": "3",
+   "section": 2
+  },
+  {
+   "start": 114.8,
+   "duration": 4.9,
+   "type": "keyword_chip",
+   "text": "Scrum = Agile inside a team",
+   "side": "right"
+  },
+  {
+   "start": 120.4,
+   "duration": 6,
+   "type": "timeline",
+   "side": "right",
+   "text": "Sprints · Scrum Guide 2020 · scrumguides.org",
+   "current": 1,
+   "items": [
+    {
+     "label": "Sprint 1",
+     "sublabel": "one month or less"
+    },
+    {
+     "label": "Sprint 2",
+     "sublabel": "many use 2 weeks"
+    },
+    {
+     "label": "Sprint 3",
+     "sublabel": "same again"
+    }
+   ]
+  },
+  {
+   "start": 126.8,
+   "duration": 4.1,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "15 min",
+     "sublabel": "daily scrum"
+    },
+    {
+     "label": "Every day",
+     "sublabel": "the stand-up"
+    }
+   ]
+  },
+  {
+   "start": 131.4,
+   "duration": 2.6,
+   "type": "side_note",
+   "text": "You join this in week one",
+   "side": "left"
+  },
+  {
+   "start": 134.4,
+   "duration": 7.2,
+   "type": "checklist",
+   "text": "Say these three words",
+   "items": [
+    {
+     "label": "Sprint",
+     "state": "yes"
+    },
+    {
+     "label": "Backlog",
+     "state": "yes"
+    },
+    {
+     "label": "Daily stand-up",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 142.2,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Sound like you've been there",
+   "side": "right"
+  },
+  {
+   "start": 148,
+   "duration": 3.3,
+   "type": "big_statement",
+   "text": "Is Agile always better?",
+   "eyebrow": "the follow-up"
+  },
+  {
+   "start": 151.8,
+   "duration": 5.2,
+   "type": "quote_pull",
+   "text": "Not always. It depends on the project.",
+   "eyebrow": "Say this"
+  },
+  {
+   "start": 157.4,
+   "duration": 5.7,
+   "type": "comparison",
+   "side": "right",
+   "text": "When each fits",
+   "left": {
+    "label": "Agile",
+    "text": "Team talks daily, customer gives feedback"
+   },
+   "right": {
+    "label": "Waterfall",
+    "text": "Fixed needs, customer only at the end"
+   }
+  },
+  {
+   "start": 163.5,
+   "duration": 2.3,
+   "type": "side_note",
+   "text": "Many projects use a mix",
+   "side": "right"
+  },
+  {
+   "start": 166.3,
+   "duration": 9.4,
+   "type": "checklist",
+   "text": "Two mistakes to avoid",
+   "items": [
+    {
+     "label": "Agile means no planning",
+     "state": "no"
+    },
+    {
+     "label": "Waterfall is outdated",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 176.2,
+   "duration": 11,
+   "type": "flow_diagram",
+   "text": "Your answer",
+   "items": [
+    {
+     "label": "One sentence",
+     "sublabel": "plus the Manifesto"
+    },
+    {
+     "label": "House vs cooking",
+     "sublabel": "real life example"
+    },
+    {
+     "label": "Scrum words",
+     "sublabel": "then: it depends"
+    }
+   ]
+  },
+  {
+   "start": 188,
+   "duration": 6,
+   "type": "quote_pull",
+   "text": "Which Agile question were you asked?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 194.8,
+   "duration": 5.8,
+   "type": "keyword_chip",
+   "text": "Subscribe + share",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/interview.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 8.1,
+   "index": 0
+  },
+  {
+   "start": 8.1,
+   "kind": "graphic",
+   "grade": "warm",
+   "end": 13.1,
+   "index": 1
+  },
+  {
+   "start": 13.1,
+   "kind": "broll",
+   "src": "assets/broll/deskperson.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 21.1,
+   "index": 2
+  },
+  {
+   "start": 21.1,
+   "kind": "broll",
+   "src": "assets/broll/meeting.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 32.1,
+   "index": 3
+  },
+  {
+   "start": 32.1,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 44,
+   "index": 4
+  },
+  {
+   "start": 44,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "WHEN",
+    "label": "you find out you are wrong"
+   },
+   "end": 53.8,
+   "index": 5
+  },
+  {
+   "start": 53.8,
+   "kind": "broll",
+   "src": "assets/broll/board.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 63.7,
+   "index": 6
+  },
+  {
+   "start": 63.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 72.5,
+   "index": 7
+  },
+  {
+   "start": 72.5,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "VALUES",
+    "label": "software, customers, change"
+   },
+   "end": 79.2,
+   "index": 8
+  },
+  {
+   "start": 79.2,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "STEP 2",
+    "label": "a real life example"
+   },
+   "end": 84.8,
+   "index": 9
+  },
+  {
+   "start": 84.8,
+   "kind": "broll",
+   "src": "assets/broll/house.mp4",
+   "media_start": 4,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 93.4,
+   "index": 10
+  },
+  {
+   "start": 93.4,
+   "kind": "broll",
+   "src": "assets/broll/soup.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 100.2,
+   "index": 11
+  },
+  {
+   "start": 100.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 111.2,
+   "index": 12
+  },
+  {
+   "start": 111.2,
+   "kind": "broll",
+   "src": "assets/broll/trio.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 120.2,
+   "index": 13
+  },
+  {
+   "start": 120.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 131.1,
+   "index": 14
+  },
+  {
+   "start": 131.1,
+   "kind": "broll",
+   "src": "assets/broll/notes.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 141.8,
+   "index": 15
+  },
+  {
+   "start": 141.8,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ALWAYS?",
+    "label": "the follow-up question"
+   },
+   "end": 153.3,
+   "index": 16
+  },
+  {
+   "start": 153.3,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 159.5,
+   "index": 17
+  },
+  {
+   "start": 159.5,
+   "kind": "broll",
+   "src": "assets/broll/deskperson.mp4",
+   "media_start": 4,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 165.9,
+   "index": 18
+  },
+  {
+   "start": 165.9,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 175.9,
+   "index": 19
+  },
+  {
+   "start": 175.9,
+   "kind": "graphic",
+   "grade": "neutral",
+   "end": 187.6,
+   "index": 20
+  },
+  {
+   "start": 187.6,
+   "kind": "broll",
+   "src": "assets/broll/trio.mp4",
+   "media_start": 20,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 194.3,
+   "index": 21
+  },
+  {
+   "start": 194.3,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 200.9,
+   "index": 22
+  }
+ ],
+ "camera_moves": []
+}
