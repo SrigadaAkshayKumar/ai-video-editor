@@ -1,0 +1,107 @@
+{
+  "name": "d188-joining-documents-digilocker",
+  "createdAt": "2026-12-10T07:25:56.290Z",
+  "source": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d188-joining-documents-digilocker/source/raw.wav",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d188/d188-voice.wav",
+    "duration": 240.04,
+    "width": 0,
+    "height": 0,
+    "fps": 0,
+    "vfr": false,
+    "hasAudio": true,
+    "videoCodec": null,
+    "audioCodec": "pcm_s16le",
+    "rotation": 0
+  },
+  "script": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d188-joining-documents-digilocker/source/script.txt",
+    "original": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/faceless/Crack_IT_Daily_Videos/d188/d188_joining_documents_digilocker_voiceover.txt",
+    "words": 769,
+    "directions": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d188-joining-documents-digilocker/source/screen-script.md"
+  },
+  "language": null,
+  "keyterms": [
+    "DigiLocker",
+    "Make",
+    "Aadhaar",
+    "Pull",
+    "Information Technology",
+    "Information Technology Rules",
+    "Check"
+  ],
+  "mode": "faceless",
+  "style": "liquid",
+  "sourceAspect": null,
+  "formats": [
+    "16:9"
+  ],
+  "fps": 30,
+  "brief": "Crack IT edit: 16:9 YouTube, no captions, Crack IT brand intro after the hook, SFX, cut audio mistakes; no BGM; English; modern liquid-glass look for a young audience: glossy capsules, jelly-spring arrivals, slow push-ins on b-roll, keyword chips and stat trios; energetic, a beat every 3-5 s; airy swooshes and pops",
+  "brand": "crack-it",
+  "noCaptions": true,
+  "intro": "/home/runner/work/ai-video-editor/ai-video-editor/inbox/brand/Intro.mp4",
+  "introAt": 28.06,
+  "outro": null,
+  "stages": {
+    "transcribe": {
+      "done": true,
+      "at": "2026-12-10T07:28:06.522Z",
+      "words": 774,
+      "engine": "whisper.cpp small.en"
+    },
+    "cut": {
+      "done": true,
+      "at": "2026-12-10T07:29:49.874Z",
+      "segments": 15,
+      "kept": 236.633
+    },
+    "visuals@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:50:50.374Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d188-joining-documents-digilocker/work/visuals-16x9.mp4"
+    },
+    "scaffold@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:51:07.557Z"
+    },
+    "captions@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:51:07.589Z",
+      "groups": 205
+    },
+    "mix": {
+      "done": true,
+      "at": "2026-12-10T07:51:08.531Z",
+      "music": 0,
+      "sfx": 36
+    },
+    "finalize@16x9": {
+      "done": true,
+      "at": "2026-12-10T07:55:55.108Z",
+      "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d188-joining-documents-digilocker/output/final-16x9.mp4",
+      "duration": 246.662
+    }
+  },
+  "detectedLanguage": {
+    "code": "en",
+    "probability": 0.991163,
+    "by": "whisper"
+  },
+  "cleancut": {
+    "file": "/home/runner/work/ai-video-editor/ai-video-editor/projects/d188-joining-documents-digilocker/work/cleancut.wav",
+    "duration": 236.633417,
+    "width": 0,
+    "height": 0,
+    "fps": 30
+  },
+  "captions": {
+    "style": "pop",
+    "accent": "#FFD400",
+    "uppercase": false,
+    "16x9": {
+      "maxWords": 5,
+      "position": "bottom"
+    }
+  }
+}
