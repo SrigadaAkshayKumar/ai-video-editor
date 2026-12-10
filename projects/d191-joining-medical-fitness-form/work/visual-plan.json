@@ -1,0 +1,786 @@
+{
+ "style": "liquid",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 3.85,
+   "type": "title_slide",
+   "text": "Medical form before joining?",
+   "eyebrow": "Crack IT · Day 191",
+   "style_hint": "3 steps freshers must follow"
+  },
+  {
+   "start": 4.3,
+   "duration": 6.6,
+   "type": "quote_pull",
+   "text": "Submit your medical fitness form before joining.",
+   "eyebrow": "Sample onboarding line, not a real quote"
+  },
+  {
+   "start": 11.5,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Panic or tick blindly?",
+   "side": "right"
+  },
+  {
+   "start": 18.2,
+   "duration": 3.5,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "1",
+     "sublabel": "Read the ask"
+    },
+    {
+     "label": "2",
+     "sublabel": "Be honest"
+    },
+    {
+     "label": "3",
+     "sublabel": "Plan the time"
+    }
+   ]
+  },
+  {
+   "start": 22,
+   "duration": 4.8,
+   "type": "side_note",
+   "text": "One mistake can put your offer at risk",
+   "side": "right"
+  },
+  {
+   "start": 27.45,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "What is this form?",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 31.6,
+   "duration": 7.4,
+   "type": "flow_diagram",
+   "text": "Where it sits",
+   "items": [
+    {
+     "label": "Offer email",
+     "sublabel": "asks for the form"
+    },
+    {
+     "label": "Medical form",
+     "sublabel": "part of onboarding"
+    },
+    {
+     "label": "Joining day",
+     "sublabel": "start fit and cleared"
+    }
+   ]
+  },
+  {
+   "start": 39.6,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Like background verification",
+   "side": "left"
+  },
+  {
+   "start": 43.4,
+   "duration": 5,
+   "type": "keyword_chip",
+   "text": "Insurance + safety rules",
+   "side": "right"
+  },
+  {
+   "start": 51,
+   "duration": 8.6,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "Self declaration",
+     "sublabel": "you fill it"
+    },
+    {
+     "label": "Doctor certificate",
+     "sublabel": "a doctor signs"
+    },
+    {
+     "label": "Clinic test",
+     "sublabel": "approved clinic"
+    }
+   ]
+  },
+  {
+   "start": 60.2,
+   "duration": 4.1,
+   "type": "side_note",
+   "text": "Every company is different. Read your own email.",
+   "side": "right"
+  },
+  {
+   "start": 65,
+   "duration": 7.3,
+   "type": "quote_pull",
+   "text": "A routine fitness check is not a competition",
+   "eyebrow": "This is not an interview"
+  },
+  {
+   "start": 72.65,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Read the ask",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 78.5,
+   "duration": 9.6,
+   "type": "checklist",
+   "text": "Find three things",
+   "items": [
+    {
+     "label": "Which document is needed",
+     "state": "yes"
+    },
+    {
+     "label": "Who can issue it",
+     "state": "yes"
+    },
+    {
+     "label": "The last date to submit",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 88.7,
+   "duration": 4,
+   "type": "keyword_chip",
+   "text": "Unclear? Ask in writing",
+   "side": "left"
+  },
+  {
+   "start": 93.2,
+   "duration": 10.2,
+   "type": "quote_pull",
+   "text": "Dear Sir or Madam, is a self declaration enough, or do I need a doctor's certificate? And what is the last date?",
+   "eyebrow": "Sample mail, not an official template"
+  },
+  {
+   "start": 103.9,
+   "duration": 4.8,
+   "type": "keyword_chip",
+   "text": "Keep that reply",
+   "side": "right"
+  },
+  {
+   "start": 109.2,
+   "duration": 2.8,
+   "type": "keyword_chip",
+   "text": "Official email or portal only",
+   "side": "left"
+  },
+  {
+   "start": 112.3,
+   "duration": 7,
+   "type": "big_statement",
+   "text": "Asked to pay for a medical test? Scam.",
+   "eyebrow": "Safety point"
+  },
+  {
+   "start": 119.64,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Be honest, keep copies",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 125.8,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Hiding a condition?",
+   "side": "right"
+  },
+  {
+   "start": 129.2,
+   "duration": 8.3,
+   "type": "comparison",
+   "side": "right",
+   "text": "Illustration, rules differ by company",
+   "left": {
+    "label": "Hidden answer",
+    "text": "Can be treated as a false declaration"
+   },
+   "right": {
+    "label": "True answer + doctor's note",
+    "text": "Normal. Nothing to fear."
+   }
+  },
+  {
+   "start": 138,
+   "duration": 4.9,
+   "type": "side_note",
+   "text": "Spectacles or an allergy: normal",
+   "side": "right"
+  },
+  {
+   "start": 143.4,
+   "duration": 5,
+   "type": "quote_pull",
+   "text": "Tell the truth, in the form's own words",
+   "eyebrow": "Step two"
+  },
+  {
+   "start": 148.9,
+   "duration": 8.4,
+   "type": "checklist",
+   "text": "Keep copies",
+   "items": [
+    {
+     "label": "Scan every page",
+     "state": "yes"
+    },
+    {
+     "label": "One folder with the offer letter",
+     "state": "yes"
+    },
+    {
+     "label": "Photo before submitting",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 157.8,
+   "duration": 4.2,
+   "type": "keyword_chip",
+   "text": "Resend in minutes",
+   "side": "right"
+  },
+  {
+   "start": 162.2,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Plan the time",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 166.3,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Clinics are not free on your day",
+   "side": "right"
+  },
+  {
+   "start": 170.5,
+   "duration": 4.4,
+   "type": "keyword_chip",
+   "text": "Two days before joining?",
+   "side": "left"
+  },
+  {
+   "start": 175.5,
+   "duration": 3.5,
+   "type": "side_note",
+   "text": "Ask your family doctor early",
+   "side": "right"
+  },
+  {
+   "start": 179.4,
+   "duration": 5.15,
+   "type": "timeline",
+   "side": "right",
+   "text": "Plan it backwards",
+   "current": 1,
+   "items": [
+    {
+     "label": "Email arrives",
+     "sublabel": "read it today"
+    },
+    {
+     "label": "Book the doctor",
+     "sublabel": "this week"
+    },
+    {
+     "label": "Scan and send",
+     "sublabel": "before the deadline"
+    },
+    {
+     "label": "Joining day",
+     "sublabel": "nothing pending"
+    }
+   ]
+  },
+  {
+   "start": 184.6,
+   "duration": 3.2,
+   "type": "keyword_chip",
+   "text": "Clinic not on the list? Test twice.",
+   "side": "left"
+  },
+  {
+   "start": 188.5,
+   "duration": 5.9,
+   "type": "flow_diagram",
+   "text": "Running late?",
+   "items": [
+    {
+     "label": "Tell the recruiter",
+     "sublabel": "before the deadline"
+    },
+    {
+     "label": "Ask for more days",
+     "sublabel": "politely"
+    },
+    {
+     "label": "Give the reason",
+     "sublabel": "in writing"
+    }
+   ]
+  },
+  {
+   "start": 195,
+   "duration": 6,
+   "type": "side_note",
+   "text": "Silence is the real mistake. Message before the deadline.",
+   "side": "right"
+  },
+  {
+   "start": 201.36,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "This week",
+   "eyebrow": "Do it now",
+   "numeral": "4",
+   "section": 0
+  },
+  {
+   "start": 204.9,
+   "duration": 8.7,
+   "type": "checklist",
+   "text": "Start here",
+   "items": [
+    {
+     "label": "Find the medical line in the email",
+     "state": "yes"
+    },
+    {
+     "label": "Note the document and last date",
+     "state": "yes"
+    },
+    {
+     "label": "Book the doctor",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 214.2,
+   "duration": 6.5,
+   "type": "checklist",
+   "text": "Then finish",
+   "items": [
+    {
+     "label": "Fill it honestly, scan it",
+     "state": "yes"
+    },
+    {
+     "label": "Save a copy with the offer letter",
+     "state": "yes"
+    },
+    {
+     "label": "Send it, keep the confirmation",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 221.3,
+   "duration": 3.7,
+   "type": "side_note",
+   "text": "One clean folder now",
+   "side": "right"
+  },
+  {
+   "start": 225.4,
+   "duration": 3,
+   "type": "keyword_chip",
+   "text": "Saves a bad morning later",
+   "side": "left"
+  },
+  {
+   "start": 228.9,
+   "duration": 6.1,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "READ",
+     "sublabel": "exactly what is asked"
+    },
+    {
+     "label": "HONEST",
+     "sublabel": "and keep copies"
+    },
+    {
+     "label": "PLAN",
+     "sublabel": "before the deadline"
+    }
+   ]
+  },
+  {
+   "start": 235.5,
+   "duration": 6.9,
+   "type": "quote_pull",
+   "text": "Which joining document confused you the most?",
+   "eyebrow": "Comment below"
+  },
+  {
+   "start": 242.6,
+   "duration": 3.4,
+   "type": "keyword_chip",
+   "text": "Subscribe + share",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/doctor.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 4.14,
+   "index": 0
+  },
+  {
+   "start": 4.14,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 11.16,
+   "index": 1
+  },
+  {
+   "start": 11.16,
+   "kind": "broll",
+   "src": "assets/broll/laptop.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 18,
+   "index": 2
+  },
+  {
+   "start": 18,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "3 STEPS",
+    "label": "before you sign"
+   },
+   "end": 27.45,
+   "index": 3
+  },
+  {
+   "start": 27.45,
+   "kind": "broll",
+   "src": "assets/broll/office.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 39.29,
+   "index": 4
+  },
+  {
+   "start": 39.29,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 48.81,
+   "index": 5
+  },
+  {
+   "start": 48.81,
+   "kind": "broll",
+   "src": "assets/broll/clip.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 59.84,
+   "index": 6
+  },
+  {
+   "start": 59.84,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "YOUR EMAIL",
+    "label": "read it, not a friend's"
+   },
+   "end": 64.63,
+   "index": 7
+  },
+  {
+   "start": 64.63,
+   "kind": "broll",
+   "src": "assets/broll/consult.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 72.65,
+   "index": 8
+  },
+  {
+   "start": 72.65,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 78.13,
+   "index": 9
+  },
+  {
+   "start": 78.13,
+   "kind": "broll",
+   "src": "assets/broll/files.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 88.42,
+   "index": 10
+  },
+  {
+   "start": 88.42,
+   "kind": "broll",
+   "src": "assets/broll/sign.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 92.89,
+   "index": 11
+  },
+  {
+   "start": 92.89,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 103.67,
+   "index": 12
+  },
+  {
+   "start": 103.67,
+   "kind": "broll",
+   "src": "assets/broll/phone.mp4",
+   "media_start": 7,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 108.93,
+   "index": 13
+  },
+  {
+   "start": 108.93,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SCAM?",
+    "label": "paying for a medical test"
+   },
+   "end": 119.64,
+   "index": 14
+  },
+  {
+   "start": 119.64,
+   "kind": "broll",
+   "src": "assets/broll/bp.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 128.96,
+   "index": 15
+  },
+  {
+   "start": 128.96,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 137.71,
+   "index": 16
+  },
+  {
+   "start": 137.71,
+   "kind": "broll",
+   "src": "assets/broll/bp.mp4",
+   "media_start": 10,
+   "motion": "ken_out",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 143.11,
+   "index": 17
+  },
+  {
+   "start": 143.11,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "TRUTH",
+    "label": "in the form's own words"
+   },
+   "end": 148.6,
+   "index": 18
+  },
+  {
+   "start": 148.6,
+   "kind": "broll",
+   "src": "assets/broll/scan.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 157.56,
+   "index": 19
+  },
+  {
+   "start": 157.56,
+   "kind": "broll",
+   "src": "assets/broll/folders.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 162.2,
+   "index": 20
+  },
+  {
+   "start": 162.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 165.91,
+   "index": 21
+  },
+  {
+   "start": 165.91,
+   "kind": "broll",
+   "src": "assets/broll/plan.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 175.19,
+   "index": 22
+  },
+  {
+   "start": 175.19,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ASK EARLY",
+    "label": "the week the email lands"
+   },
+   "end": 179.2,
+   "index": 23
+  },
+  {
+   "start": 179.2,
+   "kind": "broll",
+   "src": "assets/broll/clip.mp4",
+   "media_start": 9.5,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 188.02,
+   "index": 24
+  },
+  {
+   "start": 188.02,
+   "kind": "broll",
+   "src": "assets/broll/consult.mp4",
+   "media_start": 7,
+   "motion": "ken_in",
+   "grade": "neutral",
+   "transition": "cut",
+   "end": 194.54,
+   "index": 25
+  },
+  {
+   "start": 194.54,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "MESSAGE",
+    "label": "before the deadline"
+   },
+   "end": 201.36,
+   "index": 26
+  },
+  {
+   "start": 201.36,
+   "kind": "broll",
+   "src": "assets/broll/plan.mp4",
+   "media_start": 9.5,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 210.96,
+   "index": 27
+  },
+  {
+   "start": 210.96,
+   "kind": "broll",
+   "src": "assets/broll/sign.mp4",
+   "media_start": 8,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 220.91,
+   "index": 28
+  },
+  {
+   "start": 220.91,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SEND",
+    "label": "keep the confirmation"
+   },
+   "end": 228.63,
+   "index": 29
+  },
+  {
+   "start": 228.63,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 235.19,
+   "index": 30
+  },
+  {
+   "start": 235.19,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "COMMENT",
+    "label": "your confusing document"
+   },
+   "end": 246.3,
+   "index": 31
+  }
+ ],
+ "camera_moves": []
+}
