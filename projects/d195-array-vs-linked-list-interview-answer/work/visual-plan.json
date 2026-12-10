@@ -1,0 +1,658 @@
+{
+ "style": "blueprint",
+ "rail": true,
+ "overlays": [
+  {
+   "start": 0.05,
+   "duration": 2.95,
+   "type": "title_slide",
+   "text": "Array vs linked list?",
+   "eyebrow": "Crack IT · Day 195",
+   "style_hint": "3 steps for the interview answer"
+  },
+  {
+   "start": 3.3,
+   "duration": 3.8,
+   "type": "quote_pull",
+   "text": "Array is fixed, linked list is dynamic",
+   "eyebrow": "The common answer"
+  },
+  {
+   "start": 7.5,
+   "duration": 3.8,
+   "type": "side_note",
+   "text": "Incomplete",
+   "side": "right"
+  },
+  {
+   "start": 11.6,
+   "duration": 2.4,
+   "type": "keyword_chip",
+   "text": "The missing part",
+   "side": "left"
+  },
+  {
+   "start": 14.4,
+   "duration": 7.2,
+   "type": "fact_band",
+   "side": "right",
+   "items": [
+    {
+     "label": "1 · Sentence + cost",
+     "sublabel": "the short answer"
+    },
+    {
+     "label": "2 · Real life",
+     "sublabel": "cinema, treasure hunt"
+    },
+    {
+     "label": "3 · When to use",
+     "sublabel": "index, node, trade off"
+    }
+   ]
+  },
+  {
+   "start": 22.15,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Why they ask",
+   "eyebrow": "Section 01",
+   "numeral": "1",
+   "section": 0
+  },
+  {
+   "start": 25.5,
+   "duration": 4.1,
+   "type": "keyword_chip",
+   "text": "Lists are everywhere",
+   "side": "right"
+  },
+  {
+   "start": 30.3,
+   "duration": 4.3,
+   "type": "keyword_chip",
+   "text": "Trade off, not definition",
+   "side": "right"
+  },
+  {
+   "start": 35.2,
+   "duration": 11.3,
+   "type": "flow_diagram",
+   "text": "The real difference",
+   "items": [
+    {
+     "label": "Array",
+     "sublabel": "items side by side"
+    },
+    {
+     "label": "Linked list",
+     "sublabel": "boxes + next address"
+    },
+    {
+     "label": "Reach an item",
+     "sublabel": "and the cost to add"
+    }
+   ]
+  },
+  {
+   "start": 46.85,
+   "duration": 5.95,
+   "type": "big_statement",
+   "text": "Not fixed vs dynamic. Reach and cost.",
+   "eyebrow": "cost"
+  },
+  {
+   "start": 53.05,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "One sentence",
+   "eyebrow": "Step 01",
+   "numeral": "1",
+   "section": 1
+  },
+  {
+   "start": 56.5,
+   "duration": 7.9,
+   "type": "comparison",
+   "side": "right",
+   "text": "One sentence answer",
+   "left": {
+    "label": "Array",
+    "text": "Items next to each other: jump by position"
+   },
+   "right": {
+    "label": "Linked list",
+    "text": "Connected nodes: follow the links"
+   }
+  },
+  {
+   "start": 64.85,
+   "duration": 11.15,
+   "type": "data_table",
+   "text": "Add the cost",
+   "columns": [
+    "Task",
+    "Array",
+    "Linked list"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Read by index",
+      "O(1)",
+      "O(n)"
+     ],
+     "at": 3.4
+    },
+    {
+     "cells": [
+      "Why",
+      "jump straight",
+      "walk the nodes"
+     ],
+     "at": 7.5
+    }
+   ],
+   "footer": "freshers forget this",
+   "footer_at": 9.5
+  },
+  {
+   "start": 76.3,
+   "duration": 3.9,
+   "type": "side_note",
+   "text": "Big O = work vs data size",
+   "side": "left"
+  },
+  {
+   "start": 80.4,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "Real life",
+   "eyebrow": "Step 02",
+   "numeral": "2",
+   "section": 2
+  },
+  {
+   "start": 83.8,
+   "duration": 2.9,
+   "type": "keyword_chip",
+   "text": "Cinema + treasure hunt",
+   "side": "right"
+  },
+  {
+   "start": 86.95,
+   "duration": 5.25,
+   "type": "number_roll",
+   "value": 12,
+   "prefix": "Seat ",
+   "text": "Walk straight to it",
+   "decimals": 0
+  },
+  {
+   "start": 92.4,
+   "duration": 4.9,
+   "type": "keyword_chip",
+   "text": "Insert = everyone shifts",
+   "side": "left"
+  },
+  {
+   "start": 97.55,
+   "duration": 12.65,
+   "type": "flow_diagram",
+   "text": "Treasure hunt = linked list",
+   "items": [
+    {
+     "label": "Clue 1",
+     "sublabel": "points to 2"
+    },
+    {
+     "label": "Clue 2",
+     "sublabel": "points to 3"
+    },
+    {
+     "label": "Clue 3",
+     "sublabel": "points to 4"
+    },
+    {
+     "label": "Clue 4",
+     "sublabel": "points to 5"
+    },
+    {
+     "label": "Clue 5",
+     "sublabel": "follow first four"
+    }
+   ]
+  },
+  {
+   "start": 110.4,
+   "duration": 8.4,
+   "type": "data_table",
+   "text": "The trade off",
+   "columns": [
+    "Operation",
+    "Array",
+    "Linked list"
+   ],
+   "rows": [
+    {
+     "cells": [
+      "Read",
+      "quick",
+      "slow"
+     ],
+     "at": 1.5
+    },
+    {
+     "cells": [
+      "Insert middle",
+      "shift items",
+      "change 2 links"
+     ],
+     "at": 4.8
+    }
+   ],
+   "footer": "once you are at the right place",
+   "footer_at": 6.8
+  },
+  {
+   "start": 119.05,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "When to use",
+   "eyebrow": "Step 03",
+   "numeral": "3",
+   "section": 3
+  },
+  {
+   "start": 122.3,
+   "duration": 9.2,
+   "type": "checklist",
+   "text": "Pick by usage",
+   "items": [
+    {
+     "label": "Read often, size steady → array",
+     "state": "yes"
+    },
+    {
+     "label": "Insert and delete often → linked list",
+     "state": "yes"
+    }
+   ]
+  },
+  {
+   "start": 131.85,
+   "duration": 12.05,
+   "type": "comparison",
+   "side": "left",
+   "text": "Memory",
+   "left": {
+    "label": "Linked list",
+    "text": "Extra memory: every node stores a link"
+   },
+   "right": {
+    "label": "Array",
+    "text": "No extra; items sit together, cache friendly"
+   }
+  },
+  {
+   "start": 144.2,
+   "duration": 7.2,
+   "type": "matrix_grid",
+   "text": "Say these three words",
+   "items": [
+    {
+     "label": "index"
+    },
+    {
+     "label": "node"
+    },
+    {
+     "label": "trade off"
+    }
+   ]
+  },
+  {
+   "start": 151.7,
+   "duration": 3.1,
+   "type": "chapter_open",
+   "text": "The follow-up",
+   "eyebrow": "Section 05",
+   "numeral": "5",
+   "section": 4
+  },
+  {
+   "start": 154.95,
+   "duration": 4.45,
+   "type": "quote_pull",
+   "text": "So is a linked list always better for inserting?",
+   "eyebrow": "Do not say yes"
+  },
+  {
+   "start": 160.8,
+   "duration": 6.6,
+   "type": "flow_diagram",
+   "text": "Only if you hold the node",
+   "items": [
+    {
+     "label": "Find the place",
+     "sublabel": "walk the list"
+    },
+    {
+     "label": "Insert",
+     "sublabel": "change two links"
+    }
+   ]
+  },
+  {
+   "start": 167.7,
+   "duration": 6.7,
+   "type": "side_note",
+   "text": "Arrays often win: simple access, cache",
+   "side": "left"
+  },
+  {
+   "start": 174.8,
+   "duration": 11.6,
+   "type": "checklist",
+   "text": "Two mistakes",
+   "items": [
+    {
+     "label": "Array can never grow",
+     "state": "no"
+    },
+    {
+     "label": "Linked list is always faster",
+     "state": "no"
+    }
+   ]
+  },
+  {
+   "start": 186.7,
+   "duration": 12.6,
+   "type": "flow_diagram",
+   "text": "Recap",
+   "items": [
+    {
+     "label": "One sentence",
+     "sublabel": "plus cost of reading"
+    },
+    {
+     "label": "Real life",
+     "sublabel": "cinema vs treasure hunt"
+    },
+    {
+     "label": "Three words",
+     "sublabel": "index, node, trade off"
+    },
+    {
+     "label": "It depends",
+     "sublabel": "what runs most often"
+    }
+   ]
+  },
+  {
+   "start": 199.55,
+   "duration": 6.35,
+   "type": "quote_pull",
+   "text": "Which data structure question did you get?",
+   "eyebrow": "Comment it below"
+  },
+  {
+   "start": 206.4,
+   "duration": 6,
+   "type": "keyword_chip",
+   "text": "Subscribe · next video",
+   "side": "right"
+  }
+ ],
+ "scenes": [
+  {
+   "start": 0,
+   "kind": "broll",
+   "src": "assets/broll/desk.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 7.32,
+   "index": 0
+  },
+  {
+   "start": 7.32,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "INCOMPLETE",
+    "label": "fixed vs dynamic is half the answer"
+   },
+   "end": 14.23,
+   "index": 1
+  },
+  {
+   "start": 14.23,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "3 STEPS",
+    "label": "one answer, one example, one follow-up"
+   },
+   "end": 22.13,
+   "index": 2
+  },
+  {
+   "start": 22.13,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 0,
+   "motion": "ken_out",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 30.16,
+   "index": 3
+  },
+  {
+   "start": 30.16,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 35.13,
+   "index": 4
+  },
+  {
+   "start": 35.13,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "ARRAY | LIST",
+    "label": "how you reach an item"
+   },
+   "end": 46.81,
+   "index": 5
+  },
+  {
+   "start": 46.81,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "REACH + COST",
+    "label": "what the interviewer wants"
+   },
+   "end": 53.02,
+   "index": 6
+  },
+  {
+   "start": 53.02,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 64.79,
+   "index": 7
+  },
+  {
+   "start": 64.79,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "O(1) vs O(n)",
+    "label": "cost of reading by position"
+   },
+   "end": 72,
+   "index": 8
+  },
+  {
+   "start": 72,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "O(n)",
+    "label": "walk the nodes"
+   },
+   "end": 76.2,
+   "index": 9
+  },
+  {
+   "start": 76.2,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 80.37,
+   "index": 10
+  },
+  {
+   "start": 80.37,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "SEAT 12",
+    "label": "cinema row = array"
+   },
+   "end": 97.44,
+   "index": 11
+  },
+  {
+   "start": 97.44,
+   "kind": "broll",
+   "src": "assets/broll/map.mp4",
+   "media_start": 0,
+   "motion": "ken_in",
+   "grade": "warm",
+   "transition": "cut",
+   "end": 110.31,
+   "index": 12
+  },
+  {
+   "start": 110.31,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 119,
+   "index": 13
+  },
+  {
+   "start": 119,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 124,
+   "index": 14
+  },
+  {
+   "start": 124,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "USAGE",
+    "label": "decides the structure"
+   },
+   "end": 131.73,
+   "index": 15
+  },
+  {
+   "start": 131.73,
+   "kind": "broll",
+   "src": "assets/broll/code.mp4",
+   "media_start": 1,
+   "motion": "ken_in",
+   "grade": "cool",
+   "transition": "cut",
+   "end": 144.08,
+   "index": 16
+  },
+  {
+   "start": 144.08,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "INDEX NODE TRADE-OFF",
+    "label": "the three words"
+   },
+   "end": 151.65,
+   "index": 17
+  },
+  {
+   "start": 151.65,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "ALWAYS?",
+    "label": "is a linked list always better?"
+   },
+   "end": 160.74,
+   "index": 18
+  },
+  {
+   "start": 160.74,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 167.7,
+   "index": 19
+  },
+  {
+   "start": 167.7,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CACHE",
+    "label": "arrays sit together in memory"
+   },
+   "end": 174.66,
+   "index": 20
+  },
+  {
+   "start": 174.66,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "2 MISTAKES",
+    "label": "to avoid"
+   },
+   "end": 186.64,
+   "index": 21
+  },
+  {
+   "start": 186.64,
+   "kind": "graphic",
+   "grade": "cool",
+   "end": 193,
+   "index": 22
+  },
+  {
+   "start": 193,
+   "kind": "graphic",
+   "grade": "warm",
+   "card": {
+    "value": "IT DEPENDS",
+    "label": "on what the program does most"
+   },
+   "end": 199.46,
+   "index": 23
+  },
+  {
+   "start": 199.46,
+   "kind": "graphic",
+   "grade": "cool",
+   "card": {
+    "value": "CRACK IT",
+    "label": "subscribe for the next one"
+   },
+   "end": 212.53,
+   "index": 24
+  }
+ ],
+ "camera_moves": []
+}

@@ -1,0 +1,146 @@
+{
+ "music_cues": [],
+ "sfx_policy": {
+  "rmsBelowDb": 3
+ },
+ "sfx_events": [
+  {
+   "time": 0.1,
+   "sfx": "impact",
+   "gain": 1,
+   "reason": "title_slide: Array vs linked list?"
+  },
+  {
+   "time": 3.35,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "quote_pull: Array is fixed, linked list is dynamic"
+  },
+  {
+   "time": 14.45,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "fact_band: "
+  },
+  {
+   "time": 22.1,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Why they ask"
+  },
+  {
+   "time": 35.25,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: The real difference"
+  },
+  {
+   "time": 46.9,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "big_statement: Not fixed vs dynamic. Reach and cost."
+  },
+  {
+   "time": 53,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: One sentence"
+  },
+  {
+   "time": 56.55,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "comparison: One sentence answer"
+  },
+  {
+   "time": 64.9,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: Add the cost"
+  },
+  {
+   "time": 80.35,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: Real life"
+  },
+  {
+   "time": 87,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "number_roll: Walk straight to it"
+  },
+  {
+   "time": 97.6,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Treasure hunt = linked list"
+  },
+  {
+   "time": 110.45,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "data_table: The trade off"
+  },
+  {
+   "time": 119,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: When to use"
+  },
+  {
+   "time": 122.35,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "checklist: Pick by usage"
+  },
+  {
+   "time": 131.9,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "comparison: Memory"
+  },
+  {
+   "time": 144.25,
+   "sfx": "typing",
+   "gain": 1,
+   "reason": "matrix_grid: Say these three words"
+  },
+  {
+   "time": 151.65,
+   "sfx": "sub_drop",
+   "gain": 1,
+   "reason": "chapter_open: The follow-up"
+  },
+  {
+   "time": 155,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "quote_pull: So is a linked list always better for inserting?"
+  },
+  {
+   "time": 160.85,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Only if you hold the node"
+  },
+  {
+   "time": 174.85,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "checklist: Two mistakes"
+  },
+  {
+   "time": 186.75,
+   "sfx": "reveal",
+   "gain": 1,
+   "reason": "flow_diagram: Recap"
+  },
+  {
+   "time": 199.6,
+   "sfx": "click",
+   "gain": 1,
+   "reason": "quote_pull: Which data structure question did you get?"
+  }
+ ]
+}
